@@ -1,0 +1,275 @@
+{
+  "created": "2026-11-02 15:32:23",
+  "python": "3.11.14",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "versions": {
+    "xgboost": "3.1.3",
+    "sklearn": "1.5.2",
+    "numpy": "2.4.1",
+    "pandas": "2.3.3",
+    "scipy": "1.17.0",
+    "catboost": "1.2.8"
+  },
+  "protocol": {
+    "label": "XGBoost, main protocol, tuned once on the seed-7 development set",
+    "cv": "six-fold KFold (unshuffled) on the seed-7 development set; ten random-search draws (ParameterSampler, random_state 7) from fb_common.REG_DIST; score = mean over outputs of the fold RMSE on z-standardised targets; lowest mean fold score wins",
+    "final_fits": "best draw refitted without re-tuning on the training part of each split (seeds 7, 17, 27, 37, 47 for the pilot panel; seed 7 for archive pairs)",
+    "multi_output": "multi_strategy=multi_output_tree, tree_method=hist, n_jobs=1, random_state=7; targets standardised so that outputs weigh equally",
+    "individual_main": "XGB_single settings from Single_target/outputs/test regression methods/surrogate_run_log.csv on raw targets, refitted on each split",
+    "individual_retuned_control": "same tuning procedure as the joint arms applied to single outputs (standardised target)",
+    "metrics": "NMAE = mean |error| / training std; NRMSE = RMSE / training std; violation = share of test scenarios with use - k * stock > 1e-6 * max(1, |use|)"
+  },
+  "jobs_done": {
+    "cv": 2244,
+    "final": 137,
+    "indmain": 104
+  },
+  "e2_control_jobs_done": {
+    "cv": 1440,
+    "final": 24,
+    "indmain": 0
+  },
+  "e2_control": "individual XGBoost retuned with the joint tuning procedure (standardised target, same candidates, six-fold CV) on the outputs of the completed E2 pairs, single-threaded driver in joint_v2_work_e2ind, seed-7 split only",
+  "e2_control_driver_logs": {
+    "driver_0.log": [
+      "12:57:09 driver part 0/1",
+      "15:08:43 driver part 0 exit; pending without a finished pair 10"
+    ],
+    "driver_1.log": [
+      "15:02:02 driver part 1/6",
+      "15:11:47 driver part 1 exit; pending without a finished pair 10"
+    ],
+    "driver_2.log": [
+      "15:02:35 driver part 2/6",
+      "15:22:38 driver part 2 exit; pending without a finished pair 9"
+    ],
+    "driver_3.log": [
+      "15:02:02 driver part 3/6",
+      "15:24:08 driver part 3 exit; pending without a finished pair 9"
+    ],
+    "driver_4.log": [
+      "15:02:02 driver part 4/6",
+      "15:24:23 driver part 4 exit; pending without a finished pair 9"
+    ],
+    "driver_5.log": [
+      "15:02:02 driver part 5/6",
+      "15:21:38 driver part 5 exit; pending without a finished pair 9"
+    ]
+  },
+  "tuned_models_complete": [
+    "ctrl_techStocks_2050_Amm01_02",
+    "ctrl_techStocks_2050_ICH01_17",
+    "ctrl_techStocks_2050_ICH01_41",
+    "ctrl_techStocks_2050_LTN01_03",
+    "ctrl_techStocks_2050_LTS01_10",
+    "ctrl_techStocks_2050_PEU01_03",
+    "ctrl_techStocks_2050_PNL06_01",
+    "ctrl_techStocks_2050_RFB02_02",
+    "ctrl_techStocks_2050_Res01_01",
+    "ctrl_techStocks_2050_Ser02_03",
+    "ctrl_techStocks_2050_Ser02_05",
+    "ctrl_techStocks_2050_neE01_04",
+    "ctrl_techUseNet_2050_Amm01_02",
+    "ctrl_techUseNet_2050_ICH01_17",
+    "ctrl_techUseNet_2050_ICH01_41",
+    "ctrl_techUseNet_2050_LTN01_03",
+    "ctrl_techUseNet_2050_LTS01_10",
+    "ctrl_techUseNet_2050_PEU01_03",
+    "ctrl_techUseNet_2050_PNL06_01",
+    "ctrl_techUseNet_2050_RFB02_02",
+    "ctrl_techUseNet_2050_Res01_01",
+    "ctrl_techUseNet_2050_Ser02_03",
+    "ctrl_techUseNet_2050_Ser02_05",
+    "ctrl_techUseNet_2050_neE01_04",
+    "pair_g002",
+    "pair_g044",
+    "pair_g048",
+    "pair_g067",
+    "pair_g077",
+    "pair_g078",
+    "pair_g093",
+    "pair_g094",
+    "pair_g106",
+    "pair_g114",
+    "pair_g115",
+    "pair_g138",
+    "pilot_all16",
+    "pilot_ind_techStocks_2050_FHI01_06",
+    "pilot_ind_techStocks_2050_Gas01_04",
+    "pilot_ind_techStocks_2050_Gas04_01",
+    "pilot_ind_techStocks_2050_HTI01_02",
+    "pilot_ind_techStocks_2050_IBM01_08",
+    "pilot_ind_techStocks_2050_IGS01_03",
+    "pilot_ind_techStocks_2050_IOC01_03",
+    "pilot_ind_techStocks_2050_PNL01_06",
+    "pilot_ind_techUseNet_2050_FHI01_06",
+    "pilot_ind_techUseNet_2050_Gas01_04",
+    "pilot_ind_techUseNet_2050_Gas04_01",
+    "pilot_ind_techUseNet_2050_HTI01_02",
+    "pilot_ind_techUseNet_2050_IBM01_08",
+    "pilot_ind_techUseNet_2050_IGS01_03",
+    "pilot_ind_techUseNet_2050_IOC01_03",
+    "pilot_ind_techUseNet_2050_PNL01_06",
+    "pilot_pair_FHI01_06",
+    "pilot_pair_Gas01_04",
+    "pilot_pair_Gas04_01",
+    "pilot_pair_HTI01_02",
+    "pilot_pair_IBM01_08",
+    "pilot_pair_IGS01_03",
+    "pilot_pair_IOC01_03",
+    "pilot_pair_PNL01_06"
+  ],
+  "archive_pairs_completed": [
+    2,
+    44,
+    48,
+    67,
+    77,
+    78,
+    93,
+    94,
+    106,
+    114,
+    115,
+    138
+  ],
+  "n_archive_pairs_completed": 12,
+  "archive_pairs_planned": [
+    "048",
+    "106",
+    "093",
+    "067",
+    "138",
+    "114",
+    "094",
+    "002",
+    "115",
+    "077",
+    "078",
+    "044",
+    "032",
+    "135",
+    "096",
+    "100",
+    "065",
+    "031",
+    "060",
+    "083",
+    "040",
+    "001",
+    "079",
+    "127",
+    "091",
+    "057",
+    "017",
+    "099",
+    "035",
+    "010",
+    "139",
+    "143",
+    "004",
+    "047",
+    "058",
+    "129",
+    "110",
+    "133",
+    "012",
+    "014"
+  ],
+  "e2_scope": "seeded random subset of the 119 development-validated stock/use pairs (all have logged main-results settings for both outputs)",
+  "e2_pool": {
+    "stock_use_pairs": 145,
+    "stock_use_pairs_with_settings_for_both_outputs": 144,
+    "validated_pairs": 119,
+    "validated_pairs_with_settings_for_both_outputs": 119,
+    "electricity_pairs_not_run": 22
+  },
+  "launches": [
+    {
+      "workers": 5,
+      "first_id": 0,
+      "jobs": [
+        "timing"
+      ],
+      "start": 1793610587.0291226,
+      "pids": [
+        12548,
+        19080,
+        12660,
+        9188,
+        9964
+      ],
+      "launcher_pid": 3608,
+      "end": 1793611321.373843
+    },
+    {
+      "workers": 5,
+      "first_id": 10,
+      "jobs": [
+        "e1",
+        "e1_indtuned",
+        "e2"
+      ],
+      "start": 1793611419.1525142,
+      "pids": [
+        30300,
+        29476,
+        24768,
+        27516,
+        28660
+      ],
+      "launcher_pid": 22040,
+      "end": 1793628161.5188575
+    }
+  ],
+  "e2_individual_refit_vs_log": {
+    "outputs": 24,
+    "reproduced_within_1e-4": 23,
+    "not_reproduced": {
+      "techUseNet 2050 LTN01_03": {
+        "nmae_refit": 0.12994414740641821,
+        "nmae_log": 0.1043013668873414,
+        "nrmse_refit": 0.811654247398133,
+        "nrmse_log": 0.2357829498379157,
+        "dev_std_here": 0.5189176020724661,
+        "dev_std_in_log": 0.5504312515258789,
+        "dev_distinct_values_here": 11,
+        "dev_distinct_values_in_log": 13
+      }
+    },
+    "note": "the logged main-results run of a non-reproduced output used a training target with different statistics (different row set or split; cause not investigated); all arms here share the same data, so the comparison inside this pipeline is unaffected"
+  },
+  "peak_concurrent_queue_worker_jobs": 5,
+  "peak_concurrent_jobs_including_e2_control_driver": 6,
+  "worker_seconds_total": 99220.92481684685,
+  "first_job_start": "2026-11-02 10:08:53",
+  "last_job_end": "2026-11-02 15:24:23",
+  "wall_hours_first_to_last_job": 5.258318035205205,
+  "own_analysis_scripts": "single-threaded; started only while at most five other compute processes (queue workers or control parts) were alive, so at most six processes computed at any time; the idle launcher process is not counted",
+  "e3": "not run: the E1 control and E2 with its control filled the time box; no timing pilot was made for E3",
+  "files": [
+    "joint_v2_figure_numbers.csv",
+    "joint_v2_manifest.json",
+    "joint_v2_mixed_case_bins.csv",
+    "joint_v2_mixed_case_correlations.csv",
+    "joint_v2_mixed_case_stats.csv",
+    "joint_v2_pairs_electricity_22.csv",
+    "joint_v2_pairs_stockuse_145.csv",
+    "joint_v2_pilot_split_tail_stats.csv",
+    "joint_v2_targets_pilot16.csv",
+    "joint_v2_timing_pilot.csv",
+    "joint_v2_verification.csv",
+    "joint_v2_xgb_individual_check_vs_log.csv",
+    "joint_v2_xgb_pairs_metrics.csv",
+    "joint_v2_xgb_pairs_summary.csv",
+    "joint_v2_xgb_pilot_metrics.csv",
+    "joint_v2_xgb_pilot_per_output.csv",
+    "joint_v2_xgb_pilot_summary.csv",
+    "joint_v2_xgb_tuning_cv.csv",
+    "joint_v2_manifest.json",
+    "figures/fig_joint_archive_pairs.png",
+    "figures/fig_joint_pairs_xgboost.png",
+    "figures/fig_joint_pilot_five_splits.png",
+    "figures/fig_joint_pilot_xgboost.png"
+  ]
+}

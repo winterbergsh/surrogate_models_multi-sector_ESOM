@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-11-02T13:52:01.064622+00:00",
+  "targets": 80,
+  "tasks_in_final_results": 287,
+  "tasks_executed_including_superseded": 296,
+  "same_as_direct_rows": 33,
+  "workers": 6,
+  "threads_per_worker": 1,
+  "peak_worker_overlap": 6,
+  "sessions": [
+    {
+      "wall_seconds": 11914.788362026215,
+      "tasks_started": 287,
+      "note": "first run: stored main-results settings reused wherever they existed"
+    },
+    {
+      "wall_seconds": 934.95583319664,
+      "tasks_started": 9,
+      "note": "resumed run: tasks missing for the current plan (targets whose main-results training rows differ were tuned afresh)"
+    }
+  ],
+  "wall_seconds_total_of_sessions": 12849.744195222855,
+  "wall_seconds_this_session": 934.95583319664,
+  "sum_task_seconds_final_results": 75683.7230152,
+  "sum_task_seconds_all_executed": 75771.87141250004,
+  "settings_counts": {
+    "classreg:reuse": 61,
+    "classreg:same_as_direct": 1,
+    "classreg:tune": 18,
+    "direct:reuse": 74,
+    "direct:tune": 6,
+    "hurdle:same_as_direct": 32,
+    "hurdle:tune": 48,
+    "quantile:tune": 80
+  },
+  "reuse_rule": "stored main-results settings are reused only if the logged std_target equals the development-set standard deviation (relative tolerance 1e-5) and, for the classifier, the stored categories equal the threshold-20 recurring values; otherwise the target is tuned afresh",
+  "protocol": "P2: RandomizedSearchCV, 10 random draws, 6-fold CV, random_state 7, REG_DIST/CLF_DIST of fb_common; RMSE scoring for regressors, accuracy for classifiers, pinball loss (alpha 0.5) for the quantile median model",
+  "uses_test_data_in_tuning": false,
+  "versions": {
+    "xgboost": "3.1.3",
+    "scikit-learn": "1.5.2",
+    "numpy": "2.4.1",
+    "pandas": "2.3.3",
+    "scipy": "1.17.0",
+    "pyarrow": "22.0.0"
+  },
+  "python": "3.11.14",
+  "cpu_count_logical": 96
+}

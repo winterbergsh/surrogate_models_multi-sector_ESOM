@@ -1,0 +1,25 @@
+method,component,settings_source,targets
+direct,regressor,"main protocol, tuned once on the seed-7 development set",7
+direct,regressor,main-results log,336
+hurdle,classifier,"main protocol, tuned once on the seed-7 development set",289
+hurdle,regressor,"fallback: generic configuration of the earlier ten-split run (fewer than six training rows, not tunable)",17
+hurdle,regressor,"main protocol, tuned once on the seed-7 development set",272
+hurdle,regressor,main-results log,54
+classreg,classifier,"main protocol, tuned once on the seed-7 development set",123
+classreg,classifier,main-results log,219
+classreg,regressor,"fallback: generic configuration of the earlier ten-split run (fewer than six training rows, not tunable)",30
+classreg,regressor,"main protocol, tuned once on the seed-7 development set",93
+classreg,regressor,main-results log,220
+quantile,regressor,"main protocol, tuned once on the seed-7 development set",343
+direct,all components,every component from main-results log,336
+direct,all components,at least one component tuned once (seed 7),7
+direct,all components,at least one component generic fallback,0
+hurdle,all components,every component from main-results log,54
+hurdle,all components,at least one component tuned once (seed 7),289
+hurdle,all components,at least one component generic fallback,17
+classreg,all components,every component from main-results log,220
+classreg,all components,at least one component tuned once (seed 7),123
+classreg,all components,at least one component generic fallback,30
+quantile,all components,every component from main-results log,0
+quantile,all components,at least one component tuned once (seed 7),343
+quantile,all components,at least one component generic fallback,0

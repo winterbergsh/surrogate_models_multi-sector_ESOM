@@ -1,0 +1,10 @@
+activity_balance,aligned_informed_technologies,aligned_technologies_with_nonzero_balance_coefficient,technology_ids_with_nonzero_coefficient,interpretation
+Buses,82,0,,balance remains a full-vector check; overlap count is descriptive only
+Ceramics production -ETS Industry,82,2,ICS01_01;ICS01_02,balance remains a full-vector check; overlap count is descriptive only
+Emitted neGHG - Agriculture - CH4,82,3,neE01_04;neE02_10;neE02_12,balance remains a full-vector check; overlap count is descriptive only
+Emitted neGHG - Agriculture - N2O,82,2,neE01_05;neE02_17,balance remains a full-vector check; overlap count is descriptive only
+Glass production - ETS Industry,82,0,,balance remains a full-vector check; overlap count is descriptive only
+Machinery - Agriculture,82,0,,balance remains a full-vector check; overlap count is descriptive only
+Machinery - Industry,82,2,IMM01_01;IMM01_03,balance remains a full-vector check; overlap count is descriptive only
+Other non-ETS - Industry,82,0,,balance remains a full-vector check; overlap count is descriptive only
+Solar Energy,82,0,,balance remains a full-vector check; overlap count is descriptive only

@@ -1,0 +1,482 @@
+target,group,type,stratum,included,draw_rank,type_detail,recurring_values_dev
+comPrices 2050 Buses,Commodity prices,continuous,Commodity prices | continuous,True,1,continuous,0
+comPrices 2050 Ammonia,Commodity prices,continuous,Commodity prices | continuous,True,2,continuous,0
+comPrices 2050 Houses - Residential Dwellings,Commodity prices,continuous,Commodity prices | continuous,True,3,continuous,0
+comPrices 2050 Propylene production - Chemical Industry,Commodity prices,continuous,Commodity prices | continuous,True,4,continuous,0
+comPrices 2050 Heat LT Services,Commodity prices,continuous,Commodity prices | continuous,True,5,continuous,0
+comPrices 2050 neGHG - Industry - CH4 ,Commodity prices,continuous,Commodity prices | continuous,True,6,continuous,0
+comPrices 2050 neGHG - Industry - Other - CO2,Commodity prices,continuous,Commodity prices | continuous,True,7,continuous,0
+comPrices 2050 Grasscrops,Commodity prices,continuous,Commodity prices | continuous,True,8,continuous,0
+comPrices 2050 Rail,Commodity prices,continuous,Commodity prices | continuous,True,9,continuous,0
+comPrices 2050 Food production - non-ETS Industry,Commodity prices,continuous,Commodity prices | continuous,True,10,continuous,0
+comPrices 2050 Electricity demand - Residential,Commodity prices,continuous,Commodity prices | continuous,False,11,continuous,0
+comPrices 2050 Steel production - Basic Metals Industry,Commodity prices,continuous,Commodity prices | continuous,False,12,continuous,0
+comPrices 2050 Nitric Acid production - Fertilizers Industry,Commodity prices,continuous,Commodity prices | continuous,False,13,continuous,0
+comPrices 2050 Other Ammonia based fertilizers - Fertilizers Industry,Commodity prices,continuous,Commodity prices | continuous,False,14,continuous,0
+comPrices 2050 neGHG - Agriculture - CH4,Commodity prices,continuous,Commodity prices | continuous,False,15,continuous,0
+comPrices 2050 Electricity demand - Services,Commodity prices,continuous,Commodity prices | continuous,False,16,continuous,0
+comPrices 2050 Chlorine production - Chemical Industry,Commodity prices,continuous,Commodity prices | continuous,False,17,continuous,0
+comPrices 2050 Wood,Commodity prices,continuous,Commodity prices | continuous,False,18,continuous,0
+comPrices 2050 Natural Gas LNG,Commodity prices,continuous,Commodity prices | continuous,False,19,continuous,0
+comPrices 2050 neGHG - Agriculture - N2O,Commodity prices,continuous,Commodity prices | continuous,False,20,continuous,0
+comPrices 2050 Motorcycles,Commodity prices,continuous,Commodity prices | continuous,False,21,continuous,0
+comPrices 2050 neGHG - Industry - Chemical - CO2,Commodity prices,continuous,Commodity prices | continuous,False,22,continuous,0
+comPrices 2050 Houses - Residential Flats,Commodity prices,continuous,Commodity prices | continuous,False,23,continuous,0
+comPrices 2050 Other non-ETS - Industry,Commodity prices,continuous,Commodity prices | continuous,False,24,continuous,0
+comPrices 2050 Houses - Residential Terrace,Commodity prices,continuous,Commodity prices | continuous,False,25,continuous,0
+comPrices 2050 Heat HT Industry,Commodity prices,continuous,Commodity prices | continuous,False,26,continuous,0
+comPrices 2050 Machinery - Agriculture,Commodity prices,continuous,Commodity prices | continuous,False,27,continuous,0
+comPrices 2050 Space - Services,Commodity prices,continuous,Commodity prices | continuous,False,28,continuous,0
+comPrices 2050 Starch,Commodity prices,continuous,Commodity prices | continuous,False,29,continuous,0
+comPrices 2050 Bio Kerosene,Commodity prices,continuous,Commodity prices | continuous,False,30,continuous,0
+comPrices 2050 Paper production - ETS Industry,Commodity prices,continuous,Commodity prices | continuous,False,31,continuous,0
+comPrices 2050 Heat LT Agriculture,Commodity prices,continuous,Commodity prices | continuous,False,32,continuous,0
+comPrices 2050 Passenger Cars,Commodity prices,continuous,Commodity prices | continuous,False,33,continuous,0
+"comPrices 2050 Heat LT Houses A+,A,B",Commodity prices,continuous,Commodity prices | continuous,False,34,continuous,0
+comPrices 2050 Light-Duty Vehicles,Commodity prices,continuous,Commodity prices | continuous,False,35,continuous,0
+comPrices 2050 Heat LT Houses C-G,Commodity prices,continuous,Commodity prices | continuous,False,36,continuous,0
+comPrices 2050 Dry organic matter,Commodity prices,continuous,Commodity prices | continuous,False,37,continuous,0
+comPrices 2050 Domestic Navigation,Commodity prices,continuous,Commodity prices | continuous,False,38,continuous,0
+comPrices 2050 Bunker Aviation,Commodity prices,continuous,Commodity prices | continuous,False,39,continuous,0
+comPrices 2050 Bio Ethanol,Commodity prices,continuous,Commodity prices | continuous,False,40,continuous,0
+comPrices 2050 Ethylene production - Chemical Industry,Commodity prices,continuous,Commodity prices | continuous,False,41,continuous,0
+comPrices 2050 Board production - ETS Industry,Commodity prices,continuous,Commodity prices | continuous,False,42,continuous,0
+comPrices 2050 Biomass,Commodity prices,continuous,Commodity prices | continuous,False,43,continuous,0
+comPrices 2050 Other Transport,Commodity prices,continuous,Commodity prices | continuous,False,44,continuous,0
+comPrices 2050 Bio Naphtha,Commodity prices,continuous,Commodity prices | continuous,False,45,continuous,0
+comPrices 2050 Furnace Heat Industry,Commodity prices,continuous,Commodity prices | continuous,False,46,continuous,0
+comPrices 2050 Urea production - Fertilizers Industry,Commodity prices,continuous,Commodity prices | continuous,False,47,continuous,0
+comPrices 2050 Electricity demand - Agricuture,Commodity prices,continuous,Commodity prices | continuous,False,48,continuous,0
+comPrices 2050 Other ETS chemicals - Chemical Industry,Commodity prices,continuous,Commodity prices | continuous,False,49,continuous,0
+comPrices 2050 Bio Diesel,Commodity prices,continuous,Commodity prices | continuous,False,50,continuous,0
+comPrices 2050 Heat LT Industry,Commodity prices,continuous,Commodity prices | continuous,False,51,continuous,0
+comPrices 2050 Heavy-Duty Vehicles,Commodity prices,continuous,Commodity prices | continuous,False,52,continuous,0
+comPrices 2050 neGHG - LULUCF,Commodity prices,continuous,Commodity prices | continuous,False,53,continuous,0
+comPrices 2050 Other ETS - Industry,Commodity prices,continuous,Commodity prices | continuous,False,54,continuous,0
+comPrices 2050 Bunker Navigation,Commodity prices,continuous,Commodity prices | continuous,False,55,continuous,0
+comPrices 2050 Heat demand - Agriculture,Commodity prices,continuous,Commodity prices | continuous,False,56,continuous,0
+comPrices 2050 Machinery - Industry,Commodity prices,continuous,Commodity prices | continuous,False,57,continuous,0
+comPrices 2050 neGHG - Industry - N2O,Commodity prices,continuous,Commodity prices | continuous,False,58,continuous,0
+comPrices 2050 Ceramics production -ETS Industry,Commodity prices,continuous,Commodity prices | continuous,False,59,continuous,0
+comPrices 2050 Glass production - ETS Industry,Commodity prices,continuous,Commodity prices | continuous,False,60,continuous,0
+comPrices 2050 Vegetable Oil,Commodity prices,semi-continuous,Commodity prices | semi-continuous,True,1,semi-continuous,2
+comPrices 2050 Kerosene,Commodity prices,semi-continuous,Commodity prices | semi-continuous,True,2,semi-continuous,1
+comPrices 2050 Naphtha,Commodity prices,semi-continuous,Commodity prices | semi-continuous,True,3,semi-continuous,1
+comPrices 2050 Manure,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,4,semi-continuous,1
+comPrices 2050 Blast Furnace Gas,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,5,semi-continuous,1
+comPrices 2050 Butadiene production - Chemical Industry,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,6,semi-continuous,2
+comPrices 2050 neGHG - Services - CH4 ,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,7,discrete,61
+comPrices 2050 Road Fuel,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,8,semi-continuous,1
+comPrices 2050 Natural Gas LD,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,9,semi-continuous,1
+comPrices 2050 neGHG - Residential - CO2 ,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,10,discrete,61
+comPrices 2050 neGHG - Transport - CH4,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,11,discrete,61
+comPrices 2050 neGHG - Agriculture - CO2 ,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,12,discrete,61
+comPrices 2050 Fuel Oil,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,13,semi-continuous,1
+comPrices 2050 neGHG - Industry - F-gas,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,14,discrete,61
+comPrices 2050 BTX aromatics production - Chemical Industry,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,15,semi-continuous,1
+comPrices 2050 Other Oil Products,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,16,semi-continuous,2
+comPrices 2050 neGHG - Transport - N2O,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,17,discrete,61
+comPrices 2050 LPG,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,18,semi-continuous,2
+comPrices 2050 Coal,Commodity prices,semi-continuous,Commodity prices | semi-continuous,False,19,semi-continuous,1
+Electricity capacity_Carrier_sum 2050 Solar PV,Other outputs,continuous,Other outputs | continuous,True,1,continuous,0
+Electricity generation_Renewable_sum 2050 Renewable,Other outputs,continuous,Other outputs | continuous,True,2,continuous,0
+Daily Flexibility Capacity 2050,Other outputs,continuous,Other outputs | continuous,True,3,continuous,0
+Biomass Imports 2050,Other outputs,continuous,Other outputs | continuous,True,4,continuous,0
+Electricity capacity_Carrier_share 2050 Solar PV,Other outputs,continuous,Other outputs | continuous,False,5,continuous,0
+Imported Energy 2050,Other outputs,continuous,Other outputs | continuous,False,6,continuous,0
+Electricity generation_Carrier_share 2050 Solar PV,Other outputs,continuous,Other outputs | continuous,False,7,continuous,0
+Electricity capacity_Carrier_share 2050 Wind offshore,Other outputs,continuous,Other outputs | continuous,False,8,continuous,0
+Electricity generation_Carrier_sum 2050 Wind offshore,Other outputs,continuous,Other outputs | continuous,False,9,continuous,0
+BioEnergy Imports 2050,Other outputs,continuous,Other outputs | continuous,False,10,continuous,0
+CO2 Storage 2050,Other outputs,continuous,Other outputs | continuous,False,11,continuous,0
+Electricity capacity_Carrier_sum 2050 Wind offshore,Other outputs,continuous,Other outputs | continuous,False,12,continuous,0
+Electricity generation_Carrier_sum 2050 Wind onshore,Other outputs,continuous,Other outputs | continuous,False,13,continuous,0
+totalCosts,Other outputs,continuous,Other outputs | continuous,False,14,continuous,0
+Electricity generation_Carrier_sum 2050 Solar PV,Other outputs,continuous,Other outputs | continuous,False,15,continuous,0
+Electricity capacity_Renewable_sum 2050 Renewable,Other outputs,continuous,Other outputs | continuous,False,16,continuous,0
+CO2_Price 2050,Other outputs,continuous,Other outputs | continuous,False,17,continuous,0
+Flexibility Capacity 2050,Other outputs,continuous,Other outputs | continuous,False,18,continuous,0
+BioFuel Production 2050,Other outputs,continuous,Other outputs | continuous,False,19,continuous,0
+Electricity generation_Carrier_share 2050 Wind offshore,Other outputs,continuous,Other outputs | continuous,False,20,continuous,0
+Electricity generation_Carrier_share 2050 Nuclear,Other outputs,semi-continuous,Other outputs | semi-continuous,True,1,semi-continuous,1
+Electricity capacity_Carrier_sum 2050 Gas,Other outputs,semi-continuous,Other outputs | semi-continuous,True,2,semi-continuous,1
+Electricity capacity_Carrier_share 2050 Gas,Other outputs,semi-continuous,Other outputs | semi-continuous,True,3,semi-continuous,15
+Storage Flexibility Capacity 2050,Other outputs,semi-continuous,Other outputs | semi-continuous,True,4,semi-continuous,1
+Electricity capacity_Fossil_share 2050 Fossil,Other outputs,semi-continuous,Other outputs | semi-continuous,True,5,semi-continuous,15
+Electricity generation_Carrier_share 2050 Gas,Other outputs,semi-continuous,Other outputs | semi-continuous,True,6,semi-continuous,23
+Electricity capacity_Carrier_sum 2050 Hydro,Other outputs,semi-continuous,Other outputs | semi-continuous,True,7,semi-continuous,2
+Electricity generation_Carrier_sum 2050 Hydro,Other outputs,semi-continuous,Other outputs | semi-continuous,False,8,semi-continuous,1
+Electricity generation_Carrier_sum 2050 Gas,Other outputs,semi-continuous,Other outputs | semi-continuous,False,9,semi-continuous,1
+Electricity generation_Carrier_share 2050 Hydro,Other outputs,semi-continuous,Other outputs | semi-continuous,False,10,discrete,4
+Electricity generation_Carrier_sum 2050 Nuclear,Other outputs,semi-continuous,Other outputs | semi-continuous,False,11,semi-continuous,1
+Electricity capacity_Fossil_sum 2050 Fossil,Other outputs,semi-continuous,Other outputs | semi-continuous,False,12,semi-continuous,1
+Electricity capacity_Dispatch_sum 2050 Dispatch,Other outputs,semi-continuous,Other outputs | semi-continuous,False,13,semi-continuous,1
+Electricity generation_Fossil_share 2050 Fossil,Other outputs,semi-continuous,Other outputs | semi-continuous,False,14,semi-continuous,23
+Shedding Flexibility Capacity 2050,Other outputs,semi-continuous,Other outputs | semi-continuous,False,15,semi-continuous,1
+Electricity generation_Carrier_sum 2050 Hydrogen,Other outputs,semi-continuous,Other outputs | semi-continuous,False,16,semi-continuous,3
+Electricity generation_Dispatch_sum 2050 Dispatch,Other outputs,semi-continuous,Other outputs | semi-continuous,False,17,semi-continuous,1
+Electricity capacity_Carrier_share 2050 Biomass,Other outputs,semi-continuous,Other outputs | semi-continuous,False,18,semi-continuous,1
+Electricity capacity_Carrier_sum 2050 Biomass,Other outputs,semi-continuous,Other outputs | semi-continuous,False,19,semi-continuous,2
+Hourly Flexibility Capacity 2050,Other outputs,semi-continuous,Other outputs | semi-continuous,False,20,semi-continuous,1
+Electricity capacity_Carrier_sum 2050 Wind onshore,Other outputs,semi-continuous,Other outputs | semi-continuous,False,21,semi-continuous,2
+Electricity generation_Renewable_share 2050 Renewable,Other outputs,semi-continuous,Other outputs | semi-continuous,False,22,semi-continuous,2
+SynFuel Production 2050,Other outputs,semi-continuous,Other outputs | semi-continuous,False,23,semi-continuous,2
+Electricity capacity_Dispatch_share 2050 Dispatch,Other outputs,semi-continuous,Other outputs | semi-continuous,False,24,semi-continuous,13
+Electricity generation_Carrier_sum 2050 Biomass,Other outputs,semi-continuous,Other outputs | semi-continuous,False,25,semi-continuous,1
+Electricity generation_Carrier_share 2050 Hydrogen,Other outputs,semi-continuous,Other outputs | semi-continuous,False,26,semi-continuous,1
+Electricity capacity_Carrier_share 2050 Nuclear,Other outputs,semi-continuous,Other outputs | semi-continuous,False,27,semi-continuous,2
+Electricity capacity_Carrier_share 2050 Wind onshore,Other outputs,semi-continuous,Other outputs | semi-continuous,False,28,semi-continuous,108
+Weekly Flexibility Capacity 2050,Other outputs,semi-continuous,Other outputs | semi-continuous,False,29,semi-continuous,1
+DR Flexibility Capacity 2050,Other outputs,semi-continuous,Other outputs | semi-continuous,False,30,semi-continuous,1
+Electricity capacity_Renewable_share 2050 Renewable,Other outputs,semi-continuous,Other outputs | semi-continuous,False,31,semi-continuous,6
+Electricity generation_Carrier_share 2050 Wind onshore,Other outputs,semi-continuous,Other outputs | semi-continuous,False,32,semi-continuous,101
+Seasonal Flexibility Capacity 2050,Other outputs,semi-continuous,Other outputs | semi-continuous,False,33,semi-continuous,1
+Electricity generation_Carrier_share 2050 Biomass,Other outputs,semi-continuous,Other outputs | semi-continuous,False,34,semi-continuous,1
+Methanol Production 2050,Other outputs,semi-continuous,Other outputs | semi-continuous,False,35,semi-continuous,2
+Electricity capacity_Carrier_sum 2050 Hydrogen,Other outputs,semi-continuous,Other outputs | semi-continuous,False,36,semi-continuous,1
+Electricity capacity_Carrier_sum 2050 Nuclear,Other outputs,semi-continuous,Other outputs | semi-continuous,False,37,semi-continuous,1
+BioFuel Imports 2050,Other outputs,semi-continuous,Other outputs | semi-continuous,False,38,semi-continuous,2
+Electricity generation_Fossil_sum 2050 Fossil,Other outputs,semi-continuous,Other outputs | semi-continuous,False,39,semi-continuous,1
+Hydrogen Production 2050,Other outputs,semi-continuous,Other outputs | semi-continuous,False,40,semi-continuous,1
+Electricity capacity_Carrier_share 2050 Hydro,Other outputs,semi-continuous,Other outputs | semi-continuous,False,41,semi-continuous,3
+Hydrogen Imports 2050,Other outputs,semi-continuous,Other outputs | semi-continuous,False,42,semi-continuous,1
+Electricity generation_Dispatch_share 2050 Dispatch,Other outputs,semi-continuous,Other outputs | semi-continuous,False,43,semi-continuous,4
+Electricity capacity_Carrier_share 2050 Hydrogen,Other outputs,semi-continuous,Other outputs | semi-continuous,False,44,semi-continuous,1
+techStocks 2050 TAI01_02,Technology stock,continuous,Technology stock | continuous,True,1,continuous,0
+techStocks 2050 IFP01_01,Technology stock,continuous,Technology stock | continuous,True,2,continuous,0
+techStocks 2050 TNB01_07,Technology stock,continuous,Technology stock | continuous,True,3,continuous,0
+techStocks 2050 IFG01_01,Technology stock,continuous,Technology stock | continuous,True,4,continuous,0
+techStocks 2050 Hyd03_01,Technology stock,continuous,Technology stock | continuous,False,5,continuous,0
+techStocks 2050 PNL06_01,Technology stock,continuous,Technology stock | continuous,False,6,continuous,0
+techStocks 2050 PNL01_15,Technology stock,continuous,Technology stock | continuous,False,7,continuous,0
+techStocks 2050 Amm01_07,Technology stock,continuous,Technology stock | continuous,False,8,continuous,0
+techStocks 2050 neE01_04,Technology stock,continuous,Technology stock | continuous,False,9,continuous,0
+techStocks 2050 IFL01_01,Technology stock,continuous,Technology stock | continuous,False,10,continuous,0
+techStocks 2050 LTN01_05,Technology stock,continuous,Technology stock | continuous,False,11,continuous,0
+techStocks 2050 EPB01_02,Technology stock,continuous,Technology stock | continuous,False,12,continuous,0
+techStocks 2050 ICH01_39,Technology stock,continuous,Technology stock | continuous,False,13,continuous,0
+techStocks 2050 IFP01_02,Technology stock,continuous,Technology stock | continuous,False,14,continuous,0
+techStocks 2050 Emi01_01,Technology stock,continuous,Technology stock | continuous,False,15,continuous,0
+techStocks 2050 LTN01_01,Technology stock,continuous,Technology stock | continuous,False,16,continuous,0
+techStocks 2050 LTI01_03,Technology stock,continuous,Technology stock | continuous,False,17,continuous,0
+techStocks 2050 PNL01_16,Technology stock,continuous,Technology stock | continuous,False,18,continuous,0
+techStocks 2050 IFC01_01,Technology stock,continuous,Technology stock | continuous,False,19,continuous,0
+techStocks 2050 TRC01_08,Technology stock,continuous,Technology stock | continuous,False,20,continuous,0
+techStocks 2050 PNL01_17,Technology stock,continuous,Technology stock | continuous,False,21,continuous,0
+techStocks 2050 ICH01_17,Technology stock,continuous,Technology stock | continuous,False,22,continuous,0
+techStocks 2050 neE01_05,Technology stock,continuous,Technology stock | continuous,False,23,continuous,0
+techStocks 2050 ICH01_40,Technology stock,continuous,Technology stock | continuous,False,24,continuous,0
+techStocks 2050 ICH01_12,Technology stock,continuous,Technology stock | continuous,False,25,continuous,0
+techStocks 2050 IFH01_01,Technology stock,continuous,Technology stock | continuous,False,26,continuous,0
+techStocks 2050 Ser02_03,Technology stock,semi-continuous,Technology stock | semi-continuous,True,1,semi-continuous,2
+techStocks 2050 LTN01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,True,2,semi-continuous,1
+techStocks 2050 Res03_05,Technology stock,semi-continuous,Technology stock | semi-continuous,True,3,semi-continuous,235
+techStocks 2050 RFS03_01,Technology stock,semi-continuous,Technology stock | semi-continuous,True,4,semi-continuous,2
+techStocks 2050 FHI01_06,Technology stock,semi-continuous,Technology stock | semi-continuous,True,5,semi-continuous,1
+techStocks 2050 TNB01_04,Technology stock,semi-continuous,Technology stock | semi-continuous,True,6,semi-continuous,1
+techStocks 2050 IMM01_03,Technology stock,semi-continuous,Technology stock | semi-continuous,True,7,semi-continuous,3
+techStocks 2050 RFB03_01,Technology stock,semi-continuous,Technology stock | semi-continuous,True,8,semi-continuous,1
+techStocks 2050 LTN01_06,Technology stock,semi-continuous,Technology stock | semi-continuous,True,9,semi-continuous,1
+techStocks 2050 Emi01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,True,10,semi-continuous,2
+techStocks 2050 IFH01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,True,11,semi-continuous,1
+techStocks 2050 ICS01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,True,12,semi-continuous,3
+techStocks 2050 Res04_04,Technology stock,semi-continuous,Technology stock | semi-continuous,True,13,semi-continuous,1
+techStocks 2050 IBM01_08,Technology stock,semi-continuous,Technology stock | semi-continuous,True,14,semi-continuous,1
+techStocks 2050 LTS01_06,Technology stock,semi-continuous,Technology stock | semi-continuous,True,15,semi-continuous,1
+techStocks 2050 LTN01_03,Technology stock,semi-continuous,Technology stock | semi-continuous,True,16,semi-continuous,1
+techStocks 2050 PNL03_03,Technology stock,semi-continuous,Technology stock | semi-continuous,True,17,semi-continuous,1
+techStocks 2050 IBM01_09,Technology stock,semi-continuous,Technology stock | semi-continuous,True,18,semi-continuous,1
+techStocks 2050 PNL01_13,Technology stock,semi-continuous,Technology stock | semi-continuous,True,19,semi-continuous,1
+techStocks 2050 LTN01_07,Technology stock,semi-continuous,Technology stock | semi-continuous,True,20,semi-continuous,2
+techStocks 2050 Res01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,True,21,semi-continuous,235
+techStocks 2050 Agr04_01,Technology stock,semi-continuous,Technology stock | semi-continuous,True,22,semi-continuous,2
+techStocks 2050 TAI01_05,Technology stock,semi-continuous,Technology stock | semi-continuous,False,23,semi-continuous,1
+techStocks 2050 RFB03_03,Technology stock,semi-continuous,Technology stock | semi-continuous,False,24,semi-continuous,2
+techStocks 2050 LTR01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,25,semi-continuous,1
+techStocks 2050 RFS03_05,Technology stock,semi-continuous,Technology stock | semi-continuous,False,26,semi-continuous,1
+techStocks 2050 HTI01_07,Technology stock,semi-continuous,Technology stock | semi-continuous,False,27,semi-continuous,1
+techStocks 2050 neE02_20,Technology stock,semi-continuous,Technology stock | semi-continuous,False,28,semi-continuous,2
+techStocks 2050 Ser01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,29,semi-continuous,235
+techStocks 2050 Hyd04_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,30,semi-continuous,1
+techStocks 2050 TRH01_08,Technology stock,semi-continuous,Technology stock | semi-continuous,False,31,semi-continuous,1
+techStocks 2050 neE02_10,Technology stock,semi-continuous,Technology stock | semi-continuous,False,32,semi-continuous,2
+techStocks 2050 TRH01_06,Technology stock,semi-continuous,Technology stock | semi-continuous,False,33,semi-continuous,1
+techStocks 2050 HTI01_15,Technology stock,semi-continuous,Technology stock | semi-continuous,False,34,semi-continuous,1
+techStocks 2050 IBM01_06,Technology stock,semi-continuous,Technology stock | semi-continuous,False,35,semi-continuous,1
+techStocks 2050 neE02_12,Technology stock,semi-continuous,Technology stock | semi-continuous,False,36,semi-continuous,2
+techStocks 2050 IFG01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,37,semi-continuous,13
+techStocks 2050 ICH01_03,Technology stock,semi-continuous,Technology stock | semi-continuous,False,38,semi-continuous,1
+techStocks 2050 EPR01_04,Technology stock,semi-continuous,Technology stock | semi-continuous,False,39,semi-continuous,1
+techStocks 2050 LTN01_04,Technology stock,semi-continuous,Technology stock | semi-continuous,False,40,semi-continuous,1
+techStocks 2050 HTI01_08,Technology stock,semi-continuous,Technology stock | semi-continuous,False,41,semi-continuous,1
+techStocks 2050 HTI01_10,Technology stock,semi-continuous,Technology stock | semi-continuous,False,42,semi-continuous,1
+techStocks 2050 ICH01_05,Technology stock,semi-continuous,Technology stock | semi-continuous,False,43,semi-continuous,1
+techStocks 2050 PNL01_10,Technology stock,semi-continuous,Technology stock | semi-continuous,False,44,semi-continuous,1
+techStocks 2050 PNL01_06,Technology stock,semi-continuous,Technology stock | semi-continuous,False,45,semi-continuous,1
+techStocks 2050 Amm01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,46,semi-continuous,1
+techStocks 2050 FHI01_05,Technology stock,semi-continuous,Technology stock | semi-continuous,False,47,semi-continuous,1
+techStocks 2050 RFS02_04,Technology stock,semi-continuous,Technology stock | semi-continuous,False,48,semi-continuous,1
+techStocks 2050 TNI01_07,Technology stock,semi-continuous,Technology stock | semi-continuous,False,49,semi-continuous,5
+techStocks 2050 Emi01_03,Technology stock,semi-continuous,Technology stock | semi-continuous,False,50,semi-continuous,1
+techStocks 2050 HTI01_17,Technology stock,semi-continuous,Technology stock | semi-continuous,False,51,semi-continuous,1
+techStocks 2050 ICH01_38,Technology stock,semi-continuous,Technology stock | semi-continuous,False,52,semi-continuous,1
+techStocks 2050 Gas05_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,53,semi-continuous,6
+techStocks 2050 TRB01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,54,semi-continuous,2
+techStocks 2050 PNL03_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,55,semi-continuous,1
+techStocks 2050 Res04_03,Technology stock,semi-continuous,Technology stock | semi-continuous,False,56,semi-continuous,2
+techStocks 2050 PNL04_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,57,semi-continuous,1
+techStocks 2050 RFS01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,58,semi-continuous,1
+techStocks 2050 TRH01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,59,semi-continuous,1
+techStocks 2050 IGS01_03,Technology stock,semi-continuous,Technology stock | semi-continuous,False,60,semi-continuous,1
+techStocks 2050 ICS01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,61,semi-continuous,3
+techStocks 2050 HTI01_16,Technology stock,semi-continuous,Technology stock | semi-continuous,False,62,semi-continuous,1
+techStocks 2050 IGS01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,63,semi-continuous,2
+techStocks 2050 RFS03_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,64,semi-continuous,1
+techStocks 2050 IOC01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,65,semi-continuous,1
+techStocks 2050 Amm01_08,Technology stock,semi-continuous,Technology stock | semi-continuous,False,66,semi-continuous,1
+techStocks 2050 PNL01_04,Technology stock,semi-continuous,Technology stock | semi-continuous,False,67,semi-continuous,1
+techStocks 2050 PNL01_12,Technology stock,semi-continuous,Technology stock | semi-continuous,False,68,semi-continuous,2
+techStocks 2050 ICH01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,69,semi-continuous,4
+techStocks 2050 PNL01_11,Technology stock,semi-continuous,Technology stock | semi-continuous,False,70,semi-continuous,1
+techStocks 2050 LTR01_03,Technology stock,semi-continuous,Technology stock | semi-continuous,False,71,semi-continuous,1
+techStocks 2050 IBM01_10,Technology stock,semi-continuous,Technology stock | semi-continuous,False,72,semi-continuous,1
+techStocks 2050 TOT01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,73,semi-continuous,2
+techStocks 2050 LTR02_04,Technology stock,semi-continuous,Technology stock | semi-continuous,False,74,semi-continuous,1
+techStocks 2050 ION01_03,Technology stock,semi-continuous,Technology stock | semi-continuous,False,75,semi-continuous,1
+techStocks 2050 RFB02_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,76,semi-continuous,1
+techStocks 2050 TAI01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,77,semi-continuous,35
+techStocks 2050 TRB01_07,Technology stock,semi-continuous,Technology stock | semi-continuous,False,78,semi-continuous,1
+techStocks 2050 Ser02_05,Technology stock,semi-continuous,Technology stock | semi-continuous,False,79,semi-continuous,36
+techStocks 2050 TNB01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,80,semi-continuous,3
+techStocks 2050 LTR01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,81,semi-continuous,1
+techStocks 2050 TRB01_06,Technology stock,semi-continuous,Technology stock | semi-continuous,False,82,semi-continuous,2
+techStocks 2050 ICH01_41,Technology stock,semi-continuous,Technology stock | semi-continuous,False,83,semi-continuous,2
+techStocks 2050 TNI01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,84,semi-continuous,8
+techStocks 2050 IBM01_07,Technology stock,semi-continuous,Technology stock | semi-continuous,False,85,semi-continuous,1
+techStocks 2050 Hyd01_04,Technology stock,semi-continuous,Technology stock | semi-continuous,False,86,semi-continuous,1
+techStocks 2050 TNI01_03,Technology stock,semi-continuous,Technology stock | semi-continuous,False,87,semi-continuous,7
+techStocks 2050 Amm01_05,Technology stock,semi-continuous,Technology stock | semi-continuous,False,88,semi-continuous,1
+techStocks 2050 neE02_09,Technology stock,semi-continuous,Technology stock | semi-continuous,False,89,semi-continuous,1
+techStocks 2050 PEU01_03,Technology stock,semi-continuous,Technology stock | semi-continuous,False,90,semi-continuous,1
+techStocks 2050 PNL01_14,Technology stock,semi-continuous,Technology stock | semi-continuous,False,91,semi-continuous,2
+techStocks 2050 IBM01_15,Technology stock,semi-continuous,Technology stock | semi-continuous,False,92,semi-continuous,1
+techStocks 2050 RFS04_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,93,semi-continuous,2
+techStocks 2050 RFS04_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,94,semi-continuous,1
+techStocks 2050 TNI01_06,Technology stock,semi-continuous,Technology stock | semi-continuous,False,95,semi-continuous,6
+techStocks 2050 FHI01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,96,semi-continuous,1
+techStocks 2050 ICH01_42,Technology stock,semi-continuous,Technology stock | semi-continuous,False,97,semi-continuous,1
+techStocks 2050 Hyd01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,98,semi-continuous,1
+techStocks 2050 PNL03_04,Technology stock,semi-continuous,Technology stock | semi-continuous,False,99,semi-continuous,1
+techStocks 2050 ICL01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,100,semi-continuous,1
+techStocks 2050 Gas01_04,Technology stock,semi-continuous,Technology stock | semi-continuous,False,101,semi-continuous,1
+techStocks 2050 LTS01_03,Technology stock,semi-continuous,Technology stock | semi-continuous,False,102,semi-continuous,36
+techStocks 2050 IGS01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,103,semi-continuous,2
+techStocks 2050 Res04_05,Technology stock,semi-continuous,Technology stock | semi-continuous,False,104,semi-continuous,230
+techStocks 2050 Hyd01_06,Technology stock,semi-continuous,Technology stock | semi-continuous,False,105,semi-continuous,1
+techStocks 2050 IOC01_03,Technology stock,semi-continuous,Technology stock | semi-continuous,False,106,semi-continuous,1
+techStocks 2050 PNL01_18,Technology stock,semi-continuous,Technology stock | semi-continuous,False,107,semi-continuous,2
+techStocks 2050 PNL01_08,Technology stock,semi-continuous,Technology stock | semi-continuous,False,108,semi-continuous,1
+techStocks 2050 ICH01_04,Technology stock,semi-continuous,Technology stock | semi-continuous,False,109,semi-continuous,1
+techStocks 2050 ICH01_11,Technology stock,semi-continuous,Technology stock | semi-continuous,False,110,semi-continuous,2
+techStocks 2050 TNB01_06,Technology stock,semi-continuous,Technology stock | semi-continuous,False,111,semi-continuous,1
+techStocks 2050 RFP03_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,112,semi-continuous,12
+techStocks 2050 neE02_17,Technology stock,semi-continuous,Technology stock | semi-continuous,False,113,semi-continuous,2
+techStocks 2050 LTS01_10,Technology stock,semi-continuous,Technology stock | semi-continuous,False,114,semi-continuous,1
+techStocks 2050 IOC01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,115,semi-continuous,6
+techStocks 2050 ION01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,116,semi-continuous,1
+techStocks 2050 HTI01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,117,semi-continuous,1
+techStocks 2050 TNB01_03,Technology stock,semi-continuous,Technology stock | semi-continuous,False,118,semi-continuous,1
+techStocks 2050 ICH01_14,Technology stock,semi-continuous,Technology stock | semi-continuous,False,119,semi-continuous,1
+techStocks 2050 TNB01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,120,semi-continuous,3
+techStocks 2050 IMM01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,121,semi-continuous,3
+techStocks 2050 FHI01_04,Technology stock,semi-continuous,Technology stock | semi-continuous,False,122,semi-continuous,1
+techStocks 2050 PNL01_03,Technology stock,semi-continuous,Technology stock | semi-continuous,False,123,semi-continuous,1
+techStocks 2050 Agr04_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,124,semi-continuous,2
+techStocks 2050 RFS03_04,Technology stock,semi-continuous,Technology stock | semi-continuous,False,125,semi-continuous,2
+techStocks 2050 Gas03_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,126,semi-continuous,2
+techStocks 2050 Res02_05,Technology stock,semi-continuous,Technology stock | semi-continuous,False,127,semi-continuous,235
+techStocks 2050 ICH01_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,128,semi-continuous,3
+techStocks 2050 TOT01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,129,semi-continuous,2
+techStocks 2050 ION01_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,130,semi-continuous,1
+techStocks 2050 Ser02_02,Technology stock,semi-continuous,Technology stock | semi-continuous,False,131,semi-continuous,2
+techStocks 2050 Gas04_01,Technology stock,semi-continuous,Technology stock | semi-continuous,False,132,semi-continuous,3
+techUseNet 2050 PNL01_15,Technology use,continuous,Technology use | continuous,True,1,continuous,0
+techUseNet 2050 neE01_05,Technology use,continuous,Technology use | continuous,True,2,continuous,0
+techUseNet 2050 PEU01_02,Technology use,continuous,Technology use | continuous,True,3,continuous,0
+techUseNet 2050 LTI01_03,Technology use,continuous,Technology use | continuous,True,4,continuous,0
+techUseNet 2050 TRC01_08,Technology use,continuous,Technology use | continuous,False,5,continuous,0
+techUseNet 2050 TAI01_02,Technology use,continuous,Technology use | continuous,False,6,continuous,0
+techUseNet 2050 Emi01_01,Technology use,continuous,Technology use | continuous,False,7,continuous,0
+techUseNet 2050 PEU01_03,Technology use,continuous,Technology use | continuous,False,8,continuous,0
+techUseNet 2050 PNL01_16,Technology use,continuous,Technology use | continuous,False,9,continuous,0
+techUseNet 2050 neE01_04,Technology use,continuous,Technology use | continuous,False,10,continuous,0
+techUseNet 2050 Gas01_03,Technology use,continuous,Technology use | continuous,False,11,continuous,0
+techUseNet 2050 TNB01_07,Technology use,continuous,Technology use | continuous,False,12,continuous,0
+techUseNet 2050 PNL01_14,Technology use,continuous,Technology use | continuous,False,13,continuous,0
+techUseNet 2050 EPR01_02,Technology use,continuous,Technology use | continuous,False,14,continuous,0
+techUseNet 2050 PNL01_17,Technology use,continuous,Technology use | continuous,False,15,continuous,0
+techUseNet 2050 Bio01_01,Technology use,continuous,Technology use | continuous,False,16,continuous,0
+techUseNet 2050 EPB01_02,Technology use,continuous,Technology use | continuous,False,17,continuous,0
+techUseNet 2050 PNL04_01,Technology use,continuous,Technology use | continuous,False,18,continuous,0
+techUseNet 2050 PNL06_01,Technology use,continuous,Technology use | continuous,False,19,continuous,0
+techUseNet 2050 ICH01_40,Technology use,continuous,Technology use | continuous,False,20,continuous,0
+techUseNet 2050 neE02_07,Technology use,continuous,Technology use | continuous,False,21,continuous,0
+techUseNet 2050 LTN01_01,Technology use,continuous,Technology use | continuous,False,22,continuous,0
+techUseNet 2050 ICL01_01,Technology use,continuous,Technology use | continuous,False,23,continuous,0
+techUseNet 2050 neE02_14,Technology use,continuous,Technology use | continuous,False,24,continuous,0
+techUseNet 2050 EPR01_03,Technology use,continuous,Technology use | continuous,False,25,continuous,0
+techUseNet 2050 HTI01_02,Technology use,semi-continuous,Technology use | semi-continuous,True,1,semi-continuous,1
+techUseNet 2050 Amm01_05,Technology use,semi-continuous,Technology use | semi-continuous,True,2,semi-continuous,1
+techUseNet 2050 LTS01_08,Technology use,semi-continuous,Technology use | semi-continuous,True,3,semi-continuous,1
+techUseNet 2050 HTI01_08,Technology use,semi-continuous,Technology use | semi-continuous,True,4,semi-continuous,1
+techUseNet 2050 TRB01_06,Technology use,semi-continuous,Technology use | semi-continuous,True,5,semi-continuous,2
+techUseNet 2050 Ser01_01,Technology use,semi-continuous,Technology use | semi-continuous,True,6,semi-continuous,235
+techUseNet 2050 neE02_10,Technology use,semi-continuous,Technology use | semi-continuous,True,7,semi-continuous,2
+techUseNet 2050 TNB01_03,Technology use,semi-continuous,Technology use | semi-continuous,True,8,semi-continuous,1
+techUseNet 2050 IOC01_01,Technology use,semi-continuous,Technology use | semi-continuous,True,9,semi-continuous,6
+techUseNet 2050 ICS01_02,Technology use,semi-continuous,Technology use | semi-continuous,True,10,semi-continuous,3
+techUseNet 2050 Agr04_01,Technology use,semi-continuous,Technology use | semi-continuous,True,11,semi-continuous,2
+techUseNet 2050 ION01_01,Technology use,semi-continuous,Technology use | semi-continuous,True,12,semi-continuous,1
+techUseNet 2050 ICH01_12,Technology use,semi-continuous,Technology use | semi-continuous,True,13,semi-continuous,2
+techUseNet 2050 Gas04_01,Technology use,semi-continuous,Technology use | semi-continuous,True,14,semi-continuous,3
+techUseNet 2050 Hyd01_04,Technology use,semi-continuous,Technology use | semi-continuous,True,15,semi-continuous,1
+techUseNet 2050 TNI01_06,Technology use,semi-continuous,Technology use | semi-continuous,True,16,semi-continuous,6
+techUseNet 2050 HTI01_16,Technology use,semi-continuous,Technology use | semi-continuous,True,17,semi-continuous,1
+techUseNet 2050 EPR01_04,Technology use,semi-continuous,Technology use | semi-continuous,True,18,semi-continuous,1
+techUseNet 2050 Amm01_07,Technology use,semi-continuous,Technology use | semi-continuous,True,19,semi-continuous,1
+techUseNet 2050 LTN01_04,Technology use,semi-continuous,Technology use | semi-continuous,True,20,semi-continuous,1
+techUseNet 2050 Gas05_01,Technology use,semi-continuous,Technology use | semi-continuous,True,21,semi-continuous,7
+techUseNet 2050 LTS01_03,Technology use,semi-continuous,Technology use | semi-continuous,True,22,semi-continuous,36
+techUseNet 2050 FHI01_04,Technology use,semi-continuous,Technology use | semi-continuous,True,23,semi-continuous,1
+techUseNet 2050 LTN01_05,Technology use,semi-continuous,Technology use | semi-continuous,True,24,semi-continuous,1
+techUseNet 2050 ICH01_39,Technology use,semi-continuous,Technology use | semi-continuous,True,25,semi-continuous,1
+techUseNet 2050 EPB01_01,Technology use,semi-continuous,Technology use | semi-continuous,True,26,semi-continuous,1
+techUseNet 2050 TNI01_07,Technology use,semi-continuous,Technology use | semi-continuous,False,27,semi-continuous,5
+techUseNet 2050 Amm01_02,Technology use,semi-continuous,Technology use | semi-continuous,False,28,semi-continuous,1
+techUseNet 2050 PNL01_11,Technology use,semi-continuous,Technology use | semi-continuous,False,29,semi-continuous,1
+techUseNet 2050 EPM01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,30,semi-continuous,1
+techUseNet 2050 ICH01_38,Technology use,semi-continuous,Technology use | semi-continuous,False,31,semi-continuous,1
+techUseNet 2050 ICH01_16,Technology use,semi-continuous,Technology use | semi-continuous,False,32,semi-continuous,1
+techUseNet 2050 TRH01_08,Technology use,semi-continuous,Technology use | semi-continuous,False,33,semi-continuous,1
+techUseNet 2050 TAI01_05,Technology use,semi-continuous,Technology use | semi-continuous,False,34,semi-continuous,1
+techUseNet 2050 Agr05_01,Technology use,semi-continuous,Technology use | semi-continuous,False,35,semi-continuous,1
+techUseNet 2050 RFS03_03,Technology use,semi-continuous,Technology use | semi-continuous,False,36,semi-continuous,1
+techUseNet 2050 Res04_03,Technology use,semi-continuous,Technology use | semi-continuous,False,37,semi-continuous,2
+techUseNet 2050 Res03_05,Technology use,semi-continuous,Technology use | semi-continuous,False,38,semi-continuous,235
+techUseNet 2050 TOT01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,39,semi-continuous,2
+techUseNet 2050 Ser02_02,Technology use,semi-continuous,Technology use | semi-continuous,False,40,semi-continuous,2
+techUseNet 2050 EPF01_02,Technology use,semi-continuous,Technology use | semi-continuous,False,41,semi-continuous,12
+techUseNet 2050 RFB03_04,Technology use,semi-continuous,Technology use | semi-continuous,False,42,semi-continuous,2
+techUseNet 2050 TNB01_04,Technology use,semi-continuous,Technology use | semi-continuous,False,43,semi-continuous,1
+techUseNet 2050 RFB03_01,Technology use,semi-continuous,Technology use | semi-continuous,False,44,semi-continuous,1
+techUseNet 2050 FHI01_06,Technology use,semi-continuous,Technology use | semi-continuous,False,45,semi-continuous,1
+techUseNet 2050 Gas03_01,Technology use,semi-continuous,Technology use | semi-continuous,False,46,semi-continuous,2
+techUseNet 2050 Res01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,47,semi-continuous,235
+techUseNet 2050 FHI01_05,Technology use,semi-continuous,Technology use | semi-continuous,False,48,semi-continuous,1
+techUseNet 2050 PNL01_08,Technology use,semi-continuous,Technology use | semi-continuous,False,49,semi-continuous,4
+techUseNet 2050 neE02_12,Technology use,semi-continuous,Technology use | semi-continuous,False,50,semi-continuous,2
+techUseNet 2050 PNL01_06,Technology use,semi-continuous,Technology use | semi-continuous,False,51,semi-continuous,1
+techUseNet 2050 TNB01_02,Technology use,semi-continuous,Technology use | semi-continuous,False,52,semi-continuous,3
+techUseNet 2050 TRH01_06,Technology use,semi-continuous,Technology use | semi-continuous,False,53,semi-continuous,1
+techUseNet 2050 Gas01_04,Technology use,semi-continuous,Technology use | semi-continuous,False,54,semi-continuous,1
+techUseNet 2050 IGS01_02,Technology use,semi-continuous,Technology use | semi-continuous,False,55,semi-continuous,2
+techUseNet 2050 RFS04_01,Technology use,semi-continuous,Technology use | semi-continuous,False,56,semi-continuous,2
+techUseNet 2050 IMM01_03,Technology use,semi-continuous,Technology use | semi-continuous,False,57,semi-continuous,3
+techUseNet 2050 IBM01_10,Technology use,semi-continuous,Technology use | semi-continuous,False,58,semi-continuous,1
+techUseNet 2050 neE02_09,Technology use,semi-continuous,Technology use | semi-continuous,False,59,semi-continuous,1
+techUseNet 2050 HTI01_17,Technology use,semi-continuous,Technology use | semi-continuous,False,60,semi-continuous,1
+techUseNet 2050 Res04_05,Technology use,semi-continuous,Technology use | semi-continuous,False,61,semi-continuous,230
+techUseNet 2050 Hyd04_01,Technology use,semi-continuous,Technology use | semi-continuous,False,62,semi-continuous,1
+techUseNet 2050 Agr04_02,Technology use,semi-continuous,Technology use | semi-continuous,False,63,semi-continuous,2
+techUseNet 2050 LTS01_09,Technology use,semi-continuous,Technology use | semi-continuous,False,64,semi-continuous,1
+techUseNet 2050 TRB01_07,Technology use,semi-continuous,Technology use | semi-continuous,False,65,semi-continuous,1
+techUseNet 2050 IOC01_02,Technology use,semi-continuous,Technology use | semi-continuous,False,66,semi-continuous,1
+techUseNet 2050 ION01_03,Technology use,semi-continuous,Technology use | semi-continuous,False,67,semi-continuous,1
+techUseNet 2050 EPB01_07,Technology use,semi-continuous,Technology use | semi-continuous,False,68,semi-continuous,3
+techUseNet 2050 TOT01_02,Technology use,semi-continuous,Technology use | semi-continuous,False,69,semi-continuous,2
+techUseNet 2050 ICH01_42,Technology use,semi-continuous,Technology use | semi-continuous,False,70,semi-continuous,1
+techUseNet 2050 RFP01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,71,semi-continuous,8
+techUseNet 2050 RFS03_05,Technology use,semi-continuous,Technology use | semi-continuous,False,72,semi-continuous,1
+techUseNet 2050 ICH01_06,Technology use,semi-continuous,Technology use | semi-continuous,False,73,semi-continuous,1
+techUseNet 2050 EPF01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,74,semi-continuous,1
+techUseNet 2050 IMM01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,75,semi-continuous,3
+techUseNet 2050 PNL01_18,Technology use,semi-continuous,Technology use | semi-continuous,False,76,semi-continuous,1
+techUseNet 2050 IBM01_09,Technology use,semi-continuous,Technology use | semi-continuous,False,77,semi-continuous,1
+techUseNet 2050 RFB03_03,Technology use,semi-continuous,Technology use | semi-continuous,False,78,semi-continuous,2
+techUseNet 2050 EPR01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,79,semi-continuous,1
+techUseNet 2050 TNI01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,80,semi-continuous,8
+techUseNet 2050 RFS03_02,Technology use,semi-continuous,Technology use | semi-continuous,False,81,semi-continuous,1
+techUseNet 2050 RFS04_02,Technology use,semi-continuous,Technology use | semi-continuous,False,82,semi-continuous,1
+techUseNet 2050 RFP04_01,Technology use,semi-continuous,Technology use | semi-continuous,False,83,semi-continuous,9
+techUseNet 2050 LTR01_02,Technology use,semi-continuous,Technology use | semi-continuous,False,84,semi-continuous,1
+techUseNet 2050 ICH01_05,Technology use,semi-continuous,Technology use | semi-continuous,False,85,semi-continuous,1
+techUseNet 2050 Ser02_05,Technology use,semi-continuous,Technology use | semi-continuous,False,86,semi-continuous,36
+techUseNet 2050 neE02_17,Technology use,semi-continuous,Technology use | semi-continuous,False,87,semi-continuous,2
+techUseNet 2050 TRH01_02,Technology use,semi-continuous,Technology use | semi-continuous,False,88,semi-continuous,1
+techUseNet 2050 Bio01_03,Technology use,semi-continuous,Technology use | semi-continuous,False,89,semi-continuous,2
+techUseNet 2050 PNL01_10,Technology use,semi-continuous,Technology use | semi-continuous,False,90,semi-continuous,1
+techUseNet 2050 Res04_04,Technology use,semi-continuous,Technology use | semi-continuous,False,91,semi-continuous,1
+techUseNet 2050 PNL01_12,Technology use,semi-continuous,Technology use | semi-continuous,False,92,semi-continuous,1
+techUseNet 2050 EPB01_10,Technology use,semi-continuous,Technology use | semi-continuous,False,93,semi-continuous,2
+techUseNet 2050 IBM01_11,Technology use,semi-continuous,Technology use | semi-continuous,False,94,semi-continuous,1
+techUseNet 2050 IBM01_06,Technology use,semi-continuous,Technology use | semi-continuous,False,95,semi-continuous,1
+techUseNet 2050 LTR01_03,Technology use,semi-continuous,Technology use | semi-continuous,False,96,semi-continuous,1
+techUseNet 2050 RFS03_04,Technology use,semi-continuous,Technology use | semi-continuous,False,97,semi-continuous,2
+techUseNet 2050 HTI01_15,Technology use,semi-continuous,Technology use | semi-continuous,False,98,semi-continuous,1
+techUseNet 2050 ICH01_02,Technology use,semi-continuous,Technology use | semi-continuous,False,99,semi-continuous,3
+techUseNet 2050 PNL01_07,Technology use,semi-continuous,Technology use | semi-continuous,False,100,semi-continuous,2
+techUseNet 2050 ICH01_07,Technology use,semi-continuous,Technology use | semi-continuous,False,101,semi-continuous,1
+techUseNet 2050 Ser02_03,Technology use,semi-continuous,Technology use | semi-continuous,False,102,semi-continuous,2
+techUseNet 2050 ICH01_04,Technology use,semi-continuous,Technology use | semi-continuous,False,103,semi-continuous,1
+techUseNet 2050 FHI01_02,Technology use,semi-continuous,Technology use | semi-continuous,False,104,semi-continuous,1
+techUseNet 2050 Emi01_02,Technology use,semi-continuous,Technology use | semi-continuous,False,105,semi-continuous,2
+techUseNet 2050 PNL01_04,Technology use,semi-continuous,Technology use | semi-continuous,False,106,semi-continuous,1
+techUseNet 2050 Hyd04_02,Technology use,semi-continuous,Technology use | semi-continuous,False,107,semi-continuous,1
+techUseNet 2050 EPO01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,108,semi-continuous,2
+techUseNet 2050 TAI01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,109,semi-continuous,35
+techUseNet 2050 ICH01_14,Technology use,semi-continuous,Technology use | semi-continuous,False,110,semi-continuous,1
+techUseNet 2050 PNL01_13,Technology use,semi-continuous,Technology use | semi-continuous,False,111,semi-continuous,1
+techUseNet 2050 RFP03_01,Technology use,semi-continuous,Technology use | semi-continuous,False,112,semi-continuous,12
+techUseNet 2050 TNB01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,113,semi-continuous,3
+techUseNet 2050 LTR02_04,Technology use,semi-continuous,Technology use | semi-continuous,False,114,semi-continuous,1
+techUseNet 2050 Res02_05,Technology use,semi-continuous,Technology use | semi-continuous,False,115,semi-continuous,235
+techUseNet 2050 IBM01_07,Technology use,semi-continuous,Technology use | semi-continuous,False,116,semi-continuous,1
+techUseNet 2050 ICH01_41,Technology use,semi-continuous,Technology use | semi-continuous,False,117,semi-continuous,2
+techUseNet 2050 neE02_20,Technology use,semi-continuous,Technology use | semi-continuous,False,118,semi-continuous,2
+techUseNet 2050 PNL_UD,Technology use,semi-continuous,Technology use | semi-continuous,False,119,semi-continuous,1
+techUseNet 2050 Emi01_03,Technology use,semi-continuous,Technology use | semi-continuous,False,120,semi-continuous,1
+techUseNet 2050 LTS01_06,Technology use,semi-continuous,Technology use | semi-continuous,False,121,semi-continuous,1
+techUseNet 2050 LTN01_07,Technology use,semi-continuous,Technology use | semi-continuous,False,122,semi-continuous,7
+techUseNet 2050 IGS01_03,Technology use,semi-continuous,Technology use | semi-continuous,False,123,semi-continuous,1
+techUseNet 2050 TNI01_03,Technology use,semi-continuous,Technology use | semi-continuous,False,124,semi-continuous,7
+techUseNet 2050 TNB01_06,Technology use,semi-continuous,Technology use | semi-continuous,False,125,semi-continuous,1
+techUseNet 2050 ICS01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,126,semi-continuous,3
+techUseNet 2050 EPB01_11,Technology use,semi-continuous,Technology use | semi-continuous,False,127,semi-continuous,2
+techUseNet 2050 Hyd01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,128,semi-continuous,1
+techUseNet 2050 ICH01_17,Technology use,semi-continuous,Technology use | semi-continuous,False,129,semi-continuous,1
+techUseNet 2050 Hyd03_01,Technology use,semi-continuous,Technology use | semi-continuous,False,130,semi-continuous,1
+techUseNet 2050 RFB02_02,Technology use,semi-continuous,Technology use | semi-continuous,False,131,semi-continuous,1
+techUseNet 2050 IBM01_15,Technology use,semi-continuous,Technology use | semi-continuous,False,132,semi-continuous,1
+techUseNet 2050 RFS01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,133,semi-continuous,1
+techUseNet 2050 LTR02_01,Technology use,semi-continuous,Technology use | semi-continuous,False,134,semi-continuous,1
+techUseNet 2050 IGS01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,135,semi-continuous,2
+techUseNet 2050 EPB01_05,Technology use,semi-continuous,Technology use | semi-continuous,False,136,semi-continuous,2
+techUseNet 2050 LTN01_03,Technology use,semi-continuous,Technology use | semi-continuous,False,137,semi-continuous,1
+techUseNet 2050 TRB01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,138,semi-continuous,2
+techUseNet 2050 IOC01_03,Technology use,semi-continuous,Technology use | semi-continuous,False,139,semi-continuous,1
+techUseNet 2050 Amm01_08,Technology use,semi-continuous,Technology use | semi-continuous,False,140,semi-continuous,1
+techUseNet 2050 ICH01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,141,semi-continuous,4
+techUseNet 2050 HTI01_07,Technology use,semi-continuous,Technology use | semi-continuous,False,142,semi-continuous,1
+techUseNet 2050 LTN01_02,Technology use,semi-continuous,Technology use | semi-continuous,False,143,semi-continuous,1
+techUseNet 2050 HTI01_10,Technology use,semi-continuous,Technology use | semi-continuous,False,144,semi-continuous,2
+techUseNet 2050 LTR01_01,Technology use,semi-continuous,Technology use | semi-continuous,False,145,semi-continuous,1
+techUseNet 2050 ION01_02,Technology use,semi-continuous,Technology use | semi-continuous,False,146,semi-continuous,1
+techUseNet 2050 RFS02_04,Technology use,semi-continuous,Technology use | semi-continuous,False,147,semi-continuous,1
+techUseNet 2050 Hyd01_06,Technology use,semi-continuous,Technology use | semi-continuous,False,148,semi-continuous,1
+techUseNet 2050 RFS03_01,Technology use,semi-continuous,Technology use | semi-continuous,False,149,semi-continuous,2
+techUseNet 2050 RFP06_01,Technology use,semi-continuous,Technology use | semi-continuous,False,150,semi-continuous,1
+techUseNet 2050 PNL01_03,Technology use,semi-continuous,Technology use | semi-continuous,False,151,semi-continuous,1
+techUseNet 2050 Gas06_01,Technology use,semi-continuous,Technology use | semi-continuous,False,152,semi-continuous,1
+techUseNet 2050 LTS01_10,Technology use,semi-continuous,Technology use | semi-continuous,False,153,semi-continuous,1
+techUseNet 2050 IBM01_08,Technology use,semi-continuous,Technology use | semi-continuous,False,154,semi-continuous,1
+techUseNet 2050 ICH01_03,Technology use,semi-continuous,Technology use | semi-continuous,False,155,semi-continuous,1

@@ -1,0 +1,236 @@
+target,seed,flag,detail
+Electricity capacity_Carrier_share 2050 Gas,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 15, 17: 13, 27: 13, 37: 12, 47: 13}"
+Electricity capacity_Carrier_share 2050 Nuclear,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 2, 17: 2, 27: 1, 37: 2, 47: 1}"
+Electricity capacity_Carrier_sum 2050 Hydrogen,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 1, 17: 1, 27: 1, 37: 2, 47: 1}"
+Electricity capacity_Dispatch_share 2050 Dispatch,7,accuracy_below_majority_class_baseline,accuracy 0.9707 < baseline 0.9714
+Electricity capacity_Dispatch_share 2050 Dispatch,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 13, 17: 6, 27: 10, 37: 9, 47: 14}"
+Electricity capacity_Fossil_share 2050 Fossil,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 15, 17: 13, 27: 13, 37: 12, 47: 13}"
+Electricity capacity_Renewable_share 2050 Renewable,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 6, 17: 6, 27: 7, 37: 7, 47: 9}"
+Electricity generation_Carrier_share 2050 Gas,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 23, 17: 28, 27: 21, 37: 20, 47: 24}"
+Electricity generation_Carrier_sum 2050 Hydrogen,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 3, 17: 4, 27: 3, 37: 3, 47: 2}"
+Electricity generation_Dispatch_share 2050 Dispatch,7,accuracy_below_majority_class_baseline,accuracy 0.9807 < baseline 0.9814
+Electricity generation_Dispatch_share 2050 Dispatch,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 4, 17: 4, 27: 3, 37: 4, 47: 4}"
+Electricity generation_Fossil_share 2050 Fossil,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 23, 17: 28, 27: 21, 37: 20, 47: 24}"
+Electricity generation_Renewable_share 2050 Renewable,7,accuracy_below_majority_class_baseline,accuracy 0.9786 < baseline 0.9800
+Electricity generation_Renewable_share 2050 Renewable,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 2, 17: 3, 27: 3, 37: 3, 47: 3}"
+Hydrogen Imports 2050,all,main_run_rows_differ_from_cohort,"9330 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1400 (cohort: 1,400) and a different test set; see sensitivity file"
+Hydrogen Imports 2050,27,accuracy_below_majority_class_baseline,accuracy 0.9964 < baseline 0.9971
+techStocks 2050 IBM01_09,all,main_run_rows_differ_from_cohort,"9330 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1400 (cohort: 1,400) and a different test set; see sensitivity file"
+techStocks 2050 ICH01_04,all,main_run_rows_differ_from_cohort,"9330 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1400 (cohort: 1,400) and a different test set; see sensitivity file"
+techStocks 2050 IFG01_02,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 13, 17: 12, 27: 13, 37: 12, 47: 11}"
+techStocks 2050 LTN01_04,all,main_run_rows_differ_from_cohort,"9330 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1400 (cohort: 1,400) and a different test set; see sensitivity file"
+techStocks 2050 LTN01_07,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 2, 17: 1, 27: 2, 37: 2, 47: 2}"
+techStocks 2050 LTS01_03,47,accuracy_below_majority_class_baseline,accuracy 0.9629 < baseline 0.9643
+techStocks 2050 LTS01_03,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 36, 17: 21, 27: 28, 37: 26, 47: 30}"
+techStocks 2050 PNL01_08,all,main_run_rows_differ_from_cohort,"9330 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1400 (cohort: 1,400) and a different test set; see sensitivity file"
+techStocks 2050 Res01_01,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 235, 17: 245, 27: 233, 37: 232, 47: 220}"
+techStocks 2050 Res01_01,7,very_many_classes,236 classes incl. non-recurring
+techStocks 2050 Res02_05,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 235, 17: 245, 27: 233, 37: 232, 47: 220}"
+techStocks 2050 Res02_05,7,very_many_classes,236 classes incl. non-recurring
+techStocks 2050 Res03_05,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 235, 17: 245, 27: 233, 37: 232, 47: 220}"
+techStocks 2050 Res03_05,7,very_many_classes,236 classes incl. non-recurring
+techStocks 2050 Res04_05,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 230, 17: 237, 27: 229, 37: 228, 47: 217}"
+techStocks 2050 Res04_05,7,very_many_classes,231 classes incl. non-recurring
+techStocks 2050 RFS04_01,all,main_run_rows_differ_from_cohort,"9330 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1400 (cohort: 1,400) and a different test set; see sensitivity file"
+techStocks 2050 Ser01_01,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 235, 17: 245, 27: 233, 37: 232, 47: 220}"
+techStocks 2050 Ser01_01,7,very_many_classes,236 classes incl. non-recurring
+techStocks 2050 Ser02_05,47,accuracy_below_majority_class_baseline,accuracy 0.9629 < baseline 0.9643
+techStocks 2050 Ser02_05,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 36, 17: 21, 27: 29, 37: 26, 47: 30}"
+techStocks 2050 TAI01_01,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 35, 17: 28, 27: 30, 37: 38, 47: 40}"
+techStocks 2050 TNB01_01,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 3, 17: 3, 27: 3, 37: 2, 47: 3}"
+techStocks 2050 TOT01_01,17,non_recurring_class_below_10_training_rows,"9 rows; main code would lower the threshold to 10 and retune, threshold 20 kept here"
+techStocks 2050 TOT01_02,17,non_recurring_class_below_10_training_rows,"9 rows; main code would lower the threshold to 10 and retune, threshold 20 kept here"
+techUseNet 2050 Amm01_08,all,main_run_rows_differ_from_cohort,"9329 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1399 (cohort: 1,400) and a different test set; see sensitivity file"
+techUseNet 2050 Gas05_01,all,main_run_rows_differ_from_cohort,"9330 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1400 (cohort: 1,400) and a different test set; see sensitivity file"
+techUseNet 2050 Gas05_01,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 7, 17: 7, 27: 7, 37: 6, 47: 6}"
+techUseNet 2050 HTI01_15,all,main_run_rows_differ_from_cohort,"9327 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1399 (cohort: 1,400) and a different test set; see sensitivity file"
+techUseNet 2050 Hyd01_04,all,main_run_rows_differ_from_cohort,"9328 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1399 (cohort: 1,400) and a different test set; see sensitivity file"
+techUseNet 2050 Hyd03_01,all,main_run_rows_differ_from_cohort,"9330 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1400 (cohort: 1,400) and a different test set; see sensitivity file"
+techUseNet 2050 Hyd03_01,27,accuracy_below_majority_class_baseline,accuracy 0.9964 < baseline 0.9971
+techUseNet 2050 IBM01_09,all,main_run_rows_differ_from_cohort,"9330 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1400 (cohort: 1,400) and a different test set; see sensitivity file"
+techUseNet 2050 IBM01_10,all,main_run_rows_differ_from_cohort,"9323 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1398 (cohort: 1,400) and a different test set; see sensitivity file"
+techUseNet 2050 ICH01_04,all,main_run_rows_differ_from_cohort,"9330 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1400 (cohort: 1,400) and a different test set; see sensitivity file"
+techUseNet 2050 LTN01_02,all,main_run_rows_differ_from_cohort,"9325 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1399 (cohort: 1,400) and a different test set; see sensitivity file"
+techUseNet 2050 LTN01_04,all,main_run_rows_differ_from_cohort,"9318 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1398 (cohort: 1,400) and a different test set; see sensitivity file"
+techUseNet 2050 LTN01_07,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 7, 17: 7, 27: 7, 37: 7, 47: 8}"
+techUseNet 2050 LTS01_03,47,accuracy_below_majority_class_baseline,accuracy 0.9629 < baseline 0.9643
+techUseNet 2050 LTS01_03,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 36, 17: 21, 27: 28, 37: 26, 47: 30}"
+techUseNet 2050 PNL01_08,all,main_run_rows_differ_from_cohort,"9323 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1398 (cohort: 1,400) and a different test set; see sensitivity file"
+techUseNet 2050 PNL01_08,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 2, 17: 4, 27: 3, 37: 3, 47: 2}"
+techUseNet 2050 Res01_01,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 235, 17: 245, 27: 233, 37: 232, 47: 220}"
+techUseNet 2050 Res01_01,7,very_many_classes,236 classes incl. non-recurring
+techUseNet 2050 Res02_05,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 235, 17: 245, 27: 233, 37: 232, 47: 220}"
+techUseNet 2050 Res02_05,7,very_many_classes,236 classes incl. non-recurring
+techUseNet 2050 Res03_05,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 235, 17: 245, 27: 233, 37: 232, 47: 220}"
+techUseNet 2050 Res03_05,7,very_many_classes,236 classes incl. non-recurring
+techUseNet 2050 Res04_05,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 230, 17: 237, 27: 229, 37: 228, 47: 217}"
+techUseNet 2050 Res04_05,7,very_many_classes,231 classes incl. non-recurring
+techUseNet 2050 RFS04_01,all,main_run_rows_differ_from_cohort,"9330 scenarios with an explicit result (cohort: 9,331 zero-filled); n_test 1400 (cohort: 1,400) and a different test set; see sensitivity file"
+techUseNet 2050 Ser01_01,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 235, 17: 245, 27: 233, 37: 232, 47: 220}"
+techUseNet 2050 Ser01_01,7,very_many_classes,236 classes incl. non-recurring
+techUseNet 2050 Ser02_05,47,accuracy_below_majority_class_baseline,accuracy 0.9629 < baseline 0.9643
+techUseNet 2050 Ser02_05,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 36, 17: 21, 27: 29, 37: 26, 47: 30}"
+techUseNet 2050 TAI01_01,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 35, 17: 28, 27: 30, 37: 38, 47: 40}"
+techUseNet 2050 TNB01_01,all,number_of_recurring_values_changes_across_splits,"n recurring values by seed {7: 3, 17: 3, 27: 3, 37: 2, 47: 3}"
+techUseNet 2050 TOT01_01,17,non_recurring_class_below_10_training_rows,"9 rows; main code would lower the threshold to 10 and retune, threshold 20 kept here"
+techUseNet 2050 TOT01_02,17,non_recurring_class_below_10_training_rows,"9 rows; main code would lower the threshold to 10 and retune, threshold 20 kept here"
+BioFuel Imports 2050,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 ICH01_41; techUseNet 2050 ICH01_41; techUseNet 2050 RFB03_04
+techStocks 2050 ICH01_41,all,identical_accuracy_pattern_as_other_targets,BioFuel Imports 2050; techUseNet 2050 ICH01_41; techUseNet 2050 RFB03_04
+techUseNet 2050 ICH01_41,all,identical_accuracy_pattern_as_other_targets,BioFuel Imports 2050; techStocks 2050 ICH01_41; techUseNet 2050 RFB03_04
+techUseNet 2050 RFB03_04,all,identical_accuracy_pattern_as_other_targets,BioFuel Imports 2050; techStocks 2050 ICH01_41; techUseNet 2050 ICH01_41
+DR Flexibility Capacity 2050,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 LTR02_04; techUseNet 2050 LTR02_04
+techStocks 2050 LTR02_04,all,identical_accuracy_pattern_as_other_targets,DR Flexibility Capacity 2050; techUseNet 2050 LTR02_04
+techUseNet 2050 LTR02_04,all,identical_accuracy_pattern_as_other_targets,DR Flexibility Capacity 2050; techStocks 2050 LTR02_04
+Electricity capacity_Carrier_share 2050 Gas,all,identical_accuracy_pattern_as_other_targets,Electricity capacity_Fossil_share 2050 Fossil
+Electricity capacity_Fossil_share 2050 Fossil,all,identical_accuracy_pattern_as_other_targets,Electricity capacity_Carrier_share 2050 Gas
+Electricity capacity_Carrier_sum 2050 Gas,all,identical_accuracy_pattern_as_other_targets,Electricity capacity_Fossil_sum 2050 Fossil; Electricity generation_Carrier_sum 2050 Gas; Electricity generation_Fossil_sum 2050 Fossil
+Electricity capacity_Fossil_sum 2050 Fossil,all,identical_accuracy_pattern_as_other_targets,Electricity capacity_Carrier_sum 2050 Gas; Electricity generation_Carrier_sum 2050 Gas; Electricity generation_Fossil_sum 2050 Fossil
+Electricity generation_Carrier_sum 2050 Gas,all,identical_accuracy_pattern_as_other_targets,Electricity capacity_Carrier_sum 2050 Gas; Electricity capacity_Fossil_sum 2050 Fossil; Electricity generation_Fossil_sum 2050 Fossil
+Electricity generation_Fossil_sum 2050 Fossil,all,identical_accuracy_pattern_as_other_targets,Electricity capacity_Carrier_sum 2050 Gas; Electricity capacity_Fossil_sum 2050 Fossil; Electricity generation_Carrier_sum 2050 Gas
+Electricity capacity_Carrier_sum 2050 Nuclear,all,identical_accuracy_pattern_as_other_targets,Electricity generation_Carrier_sum 2050 Nuclear
+Electricity generation_Carrier_sum 2050 Nuclear,all,identical_accuracy_pattern_as_other_targets,Electricity capacity_Carrier_sum 2050 Nuclear
+Electricity capacity_Carrier_sum 2050 Wind onshore,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 PNL01_14
+techStocks 2050 PNL01_14,all,identical_accuracy_pattern_as_other_targets,Electricity capacity_Carrier_sum 2050 Wind onshore
+Electricity capacity_Dispatch_sum 2050 Dispatch,all,identical_accuracy_pattern_as_other_targets,Electricity generation_Dispatch_sum 2050 Dispatch
+Electricity generation_Dispatch_sum 2050 Dispatch,all,identical_accuracy_pattern_as_other_targets,Electricity capacity_Dispatch_sum 2050 Dispatch
+Electricity generation_Carrier_share 2050 Gas,all,identical_accuracy_pattern_as_other_targets,Electricity generation_Fossil_share 2050 Fossil
+Electricity generation_Fossil_share 2050 Fossil,all,identical_accuracy_pattern_as_other_targets,Electricity generation_Carrier_share 2050 Gas
+Hourly Flexibility Capacity 2050,all,identical_accuracy_pattern_as_other_targets,Shedding Flexibility Capacity 2050
+Shedding Flexibility Capacity 2050,all,identical_accuracy_pattern_as_other_targets,Hourly Flexibility Capacity 2050
+Hydrogen Imports 2050,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 Hyd03_01
+techUseNet 2050 Hyd03_01,all,identical_accuracy_pattern_as_other_targets,Hydrogen Imports 2050
+techStocks 2050 Amm01_02,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 Amm01_02
+techUseNet 2050 Amm01_02,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Amm01_02
+techStocks 2050 Amm01_05,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 Amm01_05
+techUseNet 2050 Amm01_05,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Amm01_05
+techStocks 2050 Emi01_02,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 Emi01_02
+techUseNet 2050 Emi01_02,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Emi01_02
+techStocks 2050 FHI01_02,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 FHI01_02
+techUseNet 2050 FHI01_02,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 FHI01_02
+techStocks 2050 FHI01_04,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 FHI01_04
+techUseNet 2050 FHI01_04,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 FHI01_04
+techStocks 2050 FHI01_06,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 FHI01_06
+techUseNet 2050 FHI01_06,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 FHI01_06
+techStocks 2050 HTI01_02,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 HTI01_02
+techUseNet 2050 HTI01_02,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 HTI01_02
+techStocks 2050 HTI01_07,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 HTI01_07
+techUseNet 2050 HTI01_07,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 HTI01_07
+techStocks 2050 HTI01_16,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 HTI01_16
+techUseNet 2050 HTI01_16,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 HTI01_16
+techStocks 2050 Hyd01_01,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 Hyd01_01
+techUseNet 2050 Hyd01_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Hyd01_01
+techStocks 2050 IBM01_06,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 IBM01_06
+techUseNet 2050 IBM01_06,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 IBM01_06
+techStocks 2050 IBM01_07,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 IBM01_07
+techUseNet 2050 IBM01_07,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 IBM01_07
+techStocks 2050 IBM01_08,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 IBM01_08
+techUseNet 2050 IBM01_08,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 IBM01_08
+techStocks 2050 IBM01_09,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 IBM01_09
+techUseNet 2050 IBM01_09,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 IBM01_09
+techStocks 2050 ICH01_01,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 ICH01_01
+techUseNet 2050 ICH01_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 ICH01_01
+techStocks 2050 ICH01_02,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 ICH01_02
+techUseNet 2050 ICH01_02,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 ICH01_02
+techStocks 2050 ICH01_03,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 ICH01_03
+techUseNet 2050 ICH01_03,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 ICH01_03
+techStocks 2050 ICH01_04,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 ICH01_04
+techUseNet 2050 ICH01_04,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 ICH01_04
+techStocks 2050 ICH01_14,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 ICH01_14
+techUseNet 2050 ICH01_14,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 ICH01_14
+techStocks 2050 ICH01_38,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 ICH01_38
+techUseNet 2050 ICH01_38,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 ICH01_38
+techStocks 2050 ICH01_42,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 ICH01_42
+techUseNet 2050 ICH01_42,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 ICH01_42
+techStocks 2050 ICS01_01,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 ICS01_01
+techUseNet 2050 ICS01_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 ICS01_01
+techStocks 2050 ICS01_02,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 ICS01_02
+techUseNet 2050 ICS01_02,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 ICS01_02
+techStocks 2050 IMM01_01,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 IMM01_01
+techUseNet 2050 IMM01_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 IMM01_01
+techStocks 2050 IMM01_03,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 IMM01_03
+techUseNet 2050 IMM01_03,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 IMM01_03
+techStocks 2050 IOC01_01,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 IOC01_01
+techUseNet 2050 IOC01_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 IOC01_01
+techStocks 2050 IOC01_02,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 IOC01_02
+techUseNet 2050 IOC01_02,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 IOC01_02
+techStocks 2050 LTR01_03,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 LTR01_03; techUseNet 2050 LTR02_01
+techUseNet 2050 LTR01_03,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 LTR01_03; techUseNet 2050 LTR02_01
+techUseNet 2050 LTR02_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 LTR01_03; techUseNet 2050 LTR01_03
+techStocks 2050 LTS01_03,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 LTS01_03
+techUseNet 2050 LTS01_03,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 LTS01_03
+techStocks 2050 neE02_10,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 neE02_10
+techUseNet 2050 neE02_10,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 neE02_10
+techStocks 2050 neE02_12,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 neE02_12
+techUseNet 2050 neE02_12,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 neE02_12
+techStocks 2050 neE02_17,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 neE02_17
+techUseNet 2050 neE02_17,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 neE02_17
+techStocks 2050 PEU01_03,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 PNL04_01
+techStocks 2050 PNL04_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 PEU01_03
+techStocks 2050 PNL01_03,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 PNL01_03
+techUseNet 2050 PNL01_03,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 PNL01_03
+techStocks 2050 PNL01_10,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 PNL01_10
+techUseNet 2050 PNL01_10,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 PNL01_10
+techStocks 2050 PNL01_11,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 PNL01_11
+techUseNet 2050 PNL01_11,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 PNL01_11
+techStocks 2050 Res01_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Res02_05; techStocks 2050 Res03_05; techStocks 2050 Ser01_01; techUseNet 2050 Res01_01; techUseNet 2050 Res02_05; techUseNet 2050 Res03_05; techUseNet 2050 Ser01_01
+techStocks 2050 Res02_05,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Res01_01; techStocks 2050 Res03_05; techStocks 2050 Ser01_01; techUseNet 2050 Res01_01; techUseNet 2050 Res02_05; techUseNet 2050 Res03_05; techUseNet 2050 Ser01_01
+techStocks 2050 Res03_05,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Res01_01; techStocks 2050 Res02_05; techStocks 2050 Ser01_01; techUseNet 2050 Res01_01; techUseNet 2050 Res02_05; techUseNet 2050 Res03_05; techUseNet 2050 Ser01_01
+techStocks 2050 Ser01_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Res01_01; techStocks 2050 Res02_05; techStocks 2050 Res03_05; techUseNet 2050 Res01_01; techUseNet 2050 Res02_05; techUseNet 2050 Res03_05; techUseNet 2050 Ser01_01
+techUseNet 2050 Res01_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Res01_01; techStocks 2050 Res02_05; techStocks 2050 Res03_05; techStocks 2050 Ser01_01; techUseNet 2050 Res02_05; techUseNet 2050 Res03_05; techUseNet 2050 Ser01_01
+techUseNet 2050 Res02_05,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Res01_01; techStocks 2050 Res02_05; techStocks 2050 Res03_05; techStocks 2050 Ser01_01; techUseNet 2050 Res01_01; techUseNet 2050 Res03_05; techUseNet 2050 Ser01_01
+techUseNet 2050 Res03_05,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Res01_01; techStocks 2050 Res02_05; techStocks 2050 Res03_05; techStocks 2050 Ser01_01; techUseNet 2050 Res01_01; techUseNet 2050 Res02_05; techUseNet 2050 Ser01_01
+techUseNet 2050 Ser01_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Res01_01; techStocks 2050 Res02_05; techStocks 2050 Res03_05; techStocks 2050 Ser01_01; techUseNet 2050 Res01_01; techUseNet 2050 Res02_05; techUseNet 2050 Res03_05
+techStocks 2050 Res04_05,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 Res04_05
+techUseNet 2050 Res04_05,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Res04_05
+techStocks 2050 RFB02_02,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 RFB02_02
+techUseNet 2050 RFB02_02,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 RFB02_02
+techStocks 2050 RFB03_01,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 RFB03_01
+techUseNet 2050 RFB03_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 RFB03_01
+techStocks 2050 RFP03_01,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 EPF01_02; techUseNet 2050 RFP03_01
+techUseNet 2050 EPF01_02,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 RFP03_01; techUseNet 2050 RFP03_01
+techUseNet 2050 RFP03_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 RFP03_01; techUseNet 2050 EPF01_02
+techStocks 2050 RFS02_04,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 TAI01_05; techUseNet 2050 RFS02_04; techUseNet 2050 TAI01_05
+techStocks 2050 TAI01_05,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 RFS02_04; techUseNet 2050 RFS02_04; techUseNet 2050 TAI01_05
+techUseNet 2050 RFS02_04,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 RFS02_04; techStocks 2050 TAI01_05; techUseNet 2050 TAI01_05
+techUseNet 2050 TAI01_05,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 RFS02_04; techStocks 2050 TAI01_05; techUseNet 2050 RFS02_04
+techStocks 2050 RFS03_01,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 RFS03_01
+techUseNet 2050 RFS03_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 RFS03_01
+techStocks 2050 RFS03_04,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 RFS03_04
+techUseNet 2050 RFS03_04,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 RFS03_04
+techStocks 2050 RFS04_01,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 RFS04_01
+techUseNet 2050 RFS04_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 RFS04_01
+techStocks 2050 Ser02_03,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 Ser02_03
+techUseNet 2050 Ser02_03,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Ser02_03
+techStocks 2050 Ser02_05,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 Ser02_05
+techUseNet 2050 Ser02_05,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 Ser02_05
+techStocks 2050 TAI01_01,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 TAI01_01
+techUseNet 2050 TAI01_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 TAI01_01
+techStocks 2050 TNB01_01,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 TNB01_01
+techUseNet 2050 TNB01_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 TNB01_01
+techStocks 2050 TNB01_02,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 TNB01_02
+techUseNet 2050 TNB01_02,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 TNB01_02
+techStocks 2050 TNB01_03,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 TNB01_03
+techUseNet 2050 TNB01_03,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 TNB01_03
+techStocks 2050 TNB01_04,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 TNB01_04
+techUseNet 2050 TNB01_04,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 TNB01_04
+techStocks 2050 TNB01_06,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 TNB01_06
+techUseNet 2050 TNB01_06,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 TNB01_06
+techStocks 2050 TNI01_01,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 TNI01_01
+techUseNet 2050 TNI01_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 TNI01_01
+techStocks 2050 TNI01_03,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 TNI01_03
+techUseNet 2050 TNI01_03,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 TNI01_03
+techStocks 2050 TNI01_06,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 TNI01_06
+techUseNet 2050 TNI01_06,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 TNI01_06
+techStocks 2050 TNI01_07,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 TNI01_07
+techUseNet 2050 TNI01_07,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 TNI01_07
+techStocks 2050 TOT01_01,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 TOT01_01
+techUseNet 2050 TOT01_01,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 TOT01_01
+techStocks 2050 TOT01_02,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 TOT01_02
+techUseNet 2050 TOT01_02,all,identical_accuracy_pattern_as_other_targets,techStocks 2050 TOT01_02
+techUseNet 2050 EPR01_04,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 LTN01_05
+techUseNet 2050 LTN01_05,all,identical_accuracy_pattern_as_other_targets,techUseNet 2050 EPR01_04
+techUseNet 2050 TNB01_02,all,duplicate_rows_in_2fold_performance_csv,2 rows; Correlations.xlsx row (latest timestamp) used
+comPrices 2050 Blast Furnace Gas,all,duplicate_rows_in_2fold_performance_csv,2 rows; Correlations.xlsx row (latest timestamp) used
+Electricity capacity_Carrier_share 2050 Wind onshore,n/a,not_in_roster_but_main_run_fitted_classifier,"typed Continuous (CLAS_cat = 0: no test scenario predicted as a recurring value); 108 recurring classes, logged accuracy 0.3600"
+Electricity generation_Carrier_share 2050 Wind onshore,n/a,not_in_roster_but_main_run_fitted_classifier,"typed Continuous (CLAS_cat = 0: no test scenario predicted as a recurring value); 101 recurring classes, logged accuracy 0.4157"
+Storage Flexibility Capacity 2050,n/a,not_in_roster_but_main_run_fitted_classifier,"typed Continuous (CLAS_cat = 0: no test scenario predicted as a recurring value); 1 recurring classes, logged accuracy 0.9864"

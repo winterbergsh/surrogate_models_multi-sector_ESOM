@@ -1,0 +1,61 @@
+label,model,feature,gain
+costs,accuracy,CCS potential,4.625302791595459
+costs,accuracy,WACC,4.21962833404541
+costs,accuracy,Chemical Production,3.994993209838867
+costs,accuracy,Ammonia Import Potential,3.2817819118499756
+costs,accuracy,Bunker Emission Reduction,2.625612497329712
+costs,accuracy,Buildings demand,2.6145198345184326
+costs,accuracy,Biomass Import Potential,2.1374874114990234
+costs,accuracy,Electricity Trade Volume,1.8892788887023926
+costs,accuracy,Wind offshore Costs,1.7617743015289307
+costs,accuracy,Bunker navigation,1.7316099405288696
+costs,weighted_ap,WACC,108.2899398803711
+costs,weighted_ap,CCS potential,102.22126007080078
+costs,weighted_ap,Chemical Production,89.09078216552734
+costs,weighted_ap,Ammonia Import Potential,64.50337982177734
+costs,weighted_ap,Bunker Emission Reduction,46.92101287841797
+costs,weighted_ap,Buildings demand,42.73469161987305
+costs,weighted_ap,Bunker navigation,34.659610748291016
+costs,weighted_ap,Biomass Import Potential,32.951107025146484
+costs,weighted_ap,Electricity Trade Volume,30.915470123291016
+costs,weighted_ap,Wind offshore Potential,25.45856475830078
+co2,accuracy,Bunker Emission Reduction,11.370800971984863
+co2,accuracy,Chemical Production,10.167969703674316
+co2,accuracy,Biomass Import Potential,5.160251140594482
+co2,accuracy,CCS potential,4.742379665374756
+co2,accuracy,Ammonia Import Potential,4.415482997894287
+co2,accuracy,Wind offshore Potential,3.1558713912963867
+co2,accuracy,WACC,3.1052639484405518
+co2,accuracy,Hydrogen Import Potential,2.6800763607025146
+co2,accuracy,Hydrogen Import Price,1.9896365404129028
+co2,accuracy,Nuclear Costs,1.800757884979248
+co2,weighted_ap,Bunker Emission Reduction,59.90452194213867
+co2,weighted_ap,Chemical Production,49.90855026245117
+co2,weighted_ap,CCS potential,33.3814582824707
+co2,weighted_ap,Biomass Import Potential,27.19935417175293
+co2,weighted_ap,Ammonia Import Potential,27.174901962280273
+co2,weighted_ap,Wind offshore Potential,15.932748794555664
+co2,weighted_ap,Hydrogen Import Potential,15.45543384552002
+co2,weighted_ap,WACC,14.771658897399902
+co2,weighted_ap,Hydrogen Import Price,8.228334426879883
+co2,weighted_ap,Nuclear Costs,7.9051103591918945
+unserved,accuracy,Biomass Import Potential,5.522677898406982
+unserved,accuracy,Ammonia Import Potential,5.2586894035339355
+unserved,accuracy,CCS potential,4.414488792419434
+unserved,accuracy,Hydrogen Import Potential,4.17581033706665
+unserved,accuracy,Wind offshore Potential,4.044121265411377
+unserved,accuracy,Chemical Production,2.8523876667022705
+unserved,accuracy,Electricity Trade Volume,2.8316164016723633
+unserved,accuracy,Electricity Trade Ratio,2.5558102130889893
+unserved,accuracy,Nuclear Potential,2.2886126041412354
+unserved,accuracy,Wind offshore Costs,1.4402894973754883
+unserved,weighted_ap,Ammonia Import Potential,258.8594055175781
+unserved,weighted_ap,CCS potential,216.39871215820312
+unserved,weighted_ap,Wind offshore Potential,102.33975219726562
+unserved,weighted_ap,Steel Production,97.11473083496094
+unserved,weighted_ap,Hydrogen Import Potential,81.6030502319336
+unserved,weighted_ap,Chemical Production,71.4289779663086
+unserved,weighted_ap,Biomass Import Potential,69.62210083007812
+unserved,weighted_ap,Electricity Trade Volume,62.138824462890625
+unserved,weighted_ap,Solar PV Costs,22.517301559448242
+unserved,weighted_ap,Electricity Trade Ratio,22.479482650756836

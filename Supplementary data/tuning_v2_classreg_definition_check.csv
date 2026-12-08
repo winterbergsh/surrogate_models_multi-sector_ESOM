@@ -1,0 +1,81 @@
+target,recurring_values_threshold_20_development,rows_outside_recurring_values,stored_main_results_entry,stored_threshold,stored_class_set_equals_recurring_values,stored_setting_matches_definition,reason_stored_setting_not_matching,main_results_training_rows_match,final_p2_settings_source,rest_regressor_main_results_rule,rest_regressor_p1_rule,p1_and_main_results_rule_differ
+comPrices 2050 Buses,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+comPrices 2050 Ammonia,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+comPrices 2050 Houses - Residential Dwellings,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+comPrices 2050 Propylene production - Chemical Industry,0,7931,none,,,False,no stored XGB_HYBRID_tuned setting,True,same_as_direct,xgboost,xgboost,False
+comPrices 2050 Heat LT Services,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+comPrices 2050 neGHG - Industry - CH4 ,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+comPrices 2050 neGHG - Industry - Other - CO2,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+comPrices 2050 Grasscrops,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+comPrices 2050 Rail,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+comPrices 2050 Food production - non-ETS Industry,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+comPrices 2050 Vegetable Oil,2,5164,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+comPrices 2050 Kerosene,1,597,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+comPrices 2050 Naphtha,1,1150,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+Electricity capacity_Carrier_sum 2050 Solar PV,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+Electricity generation_Renewable_sum 2050 Renewable,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+Daily Flexibility Capacity 2050,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+Biomass Imports 2050,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+Electricity generation_Carrier_share 2050 Nuclear,1,3286,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+Electricity capacity_Carrier_sum 2050 Gas,1,7594,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+Electricity capacity_Carrier_share 2050 Gas,15,7297,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+Storage Flexibility Capacity 2050,1,7780,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+Electricity capacity_Fossil_share 2050 Fossil,15,7297,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+Electricity generation_Carrier_share 2050 Gas,23,7125,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+Electricity capacity_Carrier_sum 2050 Hydro,2,3,none,,,False,no stored XGB_HYBRID_tuned setting,True,tuned_new,mean of the rest rows,xgboost,True
+techStocks 2050 TAI01_02,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 IFP01_01,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 TNB01_07,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 IFG01_01,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 Ser02_03,2,37,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 LTN01_02,1,3171,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 Res03_05,235,2925,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 RFS03_01,2,852,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 FHI01_06,1,900,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 TNB01_04,1,7842,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 IMM01_03,3,209,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 RFB03_01,1,4048,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 LTN01_06,1,10,none,,,False,no stored XGB_HYBRID_tuned setting,True,tuned_new,xgboost,xgboost,False
+techStocks 2050 Emi01_02,2,4274,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 IFH01_02,1,29,none,,,False,no stored XGB_HYBRID_tuned setting,True,tuned_new,xgboost,xgboost,False
+techStocks 2050 ICS01_02,3,28,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 Res04_04,1,7,none,,,False,no stored XGB_HYBRID_tuned setting,True,tuned_new,mean of the rest rows,xgboost,True
+techStocks 2050 IBM01_08,1,677,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 LTS01_06,1,76,none,,,False,no stored XGB_HYBRID_tuned setting,True,tuned_new,xgboost,xgboost,False
+techStocks 2050 LTN01_03,1,10,none,,,False,no stored XGB_HYBRID_tuned setting,True,tuned_new,xgboost,xgboost,False
+techStocks 2050 PNL03_03,1,6254,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 IBM01_09,1,1049,classifier,20.0,True,True,,False,tuned_new,xgboost,xgboost,False
+techStocks 2050 PNL01_13,1,8,none,,,False,no stored XGB_HYBRID_tuned setting,True,tuned_new,mean of the rest rows,xgboost,True
+techStocks 2050 LTN01_07,2,3907,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 Res01_01,235,2925,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techStocks 2050 Agr04_01,2,26,none,,,False,no stored XGB_HYBRID_tuned setting,True,tuned_new,xgboost,xgboost,False
+techUseNet 2050 PNL01_15,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 neE01_05,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 PEU01_02,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 LTI01_03,0,7931,pure_regression,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 HTI01_02,1,2264,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 Amm01_05,1,1129,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 LTS01_08,1,24,none,,,False,no stored XGB_HYBRID_tuned setting,True,tuned_new,xgboost,xgboost,False
+techUseNet 2050 HTI01_08,1,379,none,,,False,no stored XGB_HYBRID_tuned setting,True,tuned_new,xgboost,xgboost,False
+techUseNet 2050 TRB01_06,2,16,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 Ser01_01,235,2925,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 neE02_10,2,54,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 TNB01_03,1,1196,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 IOC01_01,6,2255,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 ICS01_02,3,28,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 Agr04_01,2,26,none,,,False,no stored XGB_HYBRID_tuned setting,True,tuned_new,xgboost,xgboost,False
+techUseNet 2050 ION01_01,1,3,none,,,False,no stored XGB_HYBRID_tuned setting,True,tuned_new,mean of the rest rows,xgboost,True
+techUseNet 2050 ICH01_12,2,1848,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 Gas04_01,3,48,none,,,False,no stored XGB_HYBRID_tuned setting,True,tuned_new,xgboost,xgboost,False
+techUseNet 2050 Hyd01_04,1,3763,classifier,20.0,True,True,,False,tuned_new,xgboost,xgboost,False
+techUseNet 2050 TNI01_06,6,219,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 HTI01_16,1,1855,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 EPR01_04,1,6905,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 Amm01_07,1,7656,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 LTN01_04,1,2863,classifier,20.0,True,True,,False,tuned_new,xgboost,xgboost,False
+techUseNet 2050 Gas05_01,7,292,classifier,20.0,True,True,,False,tuned_new,xgboost,xgboost,False
+techUseNet 2050 LTS01_03,36,7195,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 FHI01_04,1,4084,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 LTN01_05,1,6905,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 ICH01_39,1,7612,classifier,20.0,True,True,,True,main_results_reused,xgboost,xgboost,False
+techUseNet 2050 EPB01_01,1,8,none,,,False,no stored XGB_HYBRID_tuned setting,True,tuned_new,mean of the rest rows,xgboost,True

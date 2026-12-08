@@ -1,0 +1,13 @@
+{
+  "capacity_rule": "use - K * stock > 1e-4, fixed absolute",
+  "relaxed_capacity_rule": "use - K * stock > 1e-4 + tau * development maximum",
+  "other_inequalities": "original 1e-6 * max(1, abs(bound)) tolerance",
+  "balances": "original relative 1%, 5%, 10% tolerances",
+  "weather": "scenario-specific workbook-verified factors for renewable technologies",
+  "screening": "capacity admission recomputed on development data",
+  "aligned_truth_valid_technologies": 82,
+  "main_truth_valid_technologies": 97,
+  "main_truth_violations_in_9331": 119,
+  "validation": "Original combined scenario flags and all second-panel predictions checked against saved results",
+  "initial_joint_pilot": "Predictions unavailable; original aggregate capacity rates cannot be recalculated"
+}

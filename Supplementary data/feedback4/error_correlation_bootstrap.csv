@@ -1,0 +1,9 @@
+error_type,scope,direction,target_a,target_b,n_scenarios,pearson_r,heavy_ties,bootstrap_replicates,valid_replicates,bootstrap_low,bootstrap_high
+absolute,all_pairs,negative,techUseNet 2050 TNI01_01,techUseNet 2050 neE02_07,1400,-0.25883950030081176,True,1000,1000,-0.2968109701930655,-0.2160203582935036
+absolute,all_pairs,positive,Biomass Imports 2050,techUseNet 2050 EPB01_02,1400,1.0,False,1000,1000,0.9999999999999998,1.0
+absolute,stock_use,negative,techStocks 2050 EPB01_02,techUseNet 2050 EPB01_02,1400,-0.044489828205442186,False,1000,1000,-0.08742185742164853,0.0009631064613824935
+absolute,stock_use,positive,techStocks 2050 Amm01_02,techUseNet 2050 Amm01_02,1400,1.0,False,1000,1000,0.9999999999999998,1.0
+signed,all_pairs,negative,techStocks 2050 TRH01_06,techStocks 2050 TRH01_08,1400,-0.9999999999999993,True,1000,992,-1.0,-0.9999999999999982
+signed,all_pairs,positive,Biomass Imports 2050,techUseNet 2050 EPB01_02,1400,1.0,False,1000,1000,0.9999999999999999,1.0
+signed,stock_use,negative,techStocks 2050 ICL01_01,techUseNet 2050 ICL01_01,1400,-0.008538628394267556,False,1000,1000,-0.05872718844150547,0.04387171563433629
+signed,stock_use,positive,techStocks 2050 Agr04_01,techUseNet 2050 Agr04_01,1400,1.0,True,1000,1000,0.9999999999999998,1.0

@@ -1,0 +1,4 @@
+target,data_type_in_correlations,n_recurring_values_seed7,recurring_values_seed7,logged_main_accuracy,refit_accuracy_seed7,abs_diff_refit_vs_logged,majority_class_baseline_accuracy,rest_share_train,n_test_scenarios_predicted_as_non_recurring_REG_cat,n_test_scenarios_predicted_as_recurring_CLAS_cat
+Electricity capacity_Carrier_share 2050 Wind onshore,Continuous,108,0.0163; 0.0165; 0.0166; 0.0167; 0.0168 ...,0.36,0.36,0.0,0.36,0.34409280040348,1400,0
+Electricity generation_Carrier_share 2050 Wind onshore,Continuous,101,0.0029; 0.003; 0.0031; 0.0032; 0.0033 ...,0.4157142857142857,0.4157142857142857,0.0,0.4157142857142857,0.40650611524397934,1400,0
+Storage Flexibility Capacity 2050,Continuous,1,30,0.9864285714285714,0.9864285714285714,0.0,0.9864285714285714,0.9809607867860295,1400,0

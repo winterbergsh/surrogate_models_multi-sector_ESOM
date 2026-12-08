@@ -1,0 +1,6 @@
+scenario_type,test_scenarios,true_excluded,default_caught,default_share_caught,default_missed,default_share_missed,default_false_alarms,default_share_good_withheld,oof_threshold_caught,oof_threshold_share_caught,oof_threshold_missed,oof_threshold_share_missed,oof_threshold_false_alarms,oof_threshold_share_good_withheld
+costs only,10,True,5,0.5,5,0.5,0,,10,1.0,0,0.0,0,
+CO2 only,68,True,57,0.8382352941176471,11,0.16176470588235295,0,,67,0.9852941176470589,1,0.014705882352941176,0,
+unserved only,0,True,0,,0,,0,,0,,0,,0,
+multiple filters,18,True,18,1.0,0,0.0,0,,18,1.0,0,0.0,0,
+good,1404,False,30,,0,,30,0.021367521367521368,118,,0,,118,0.08404558404558404

@@ -1,0 +1,9 @@
+version,method_set,methods,condition,targets,same_best_method_share
+earlier_tuned_experiment,four_methods_gp_subset,XGB;XGB+classifier;MLP;GP,different_split,12,1.0
+earlier_tuned_experiment,four_methods_gp_subset,XGB;XGB+classifier;MLP;GP,different_pipeline_seed,12,0.9166666666666666
+earlier_tuned_experiment,three_methods,XGB;XGB+classifier;MLP,different_split,120,0.9083333333333333
+earlier_tuned_experiment,three_methods,XGB;XGB+classifier;MLP,different_pipeline_seed,120,0.8833333333333333
+fixed_settings_experiment,four_methods_gp_subset,XGB;XGB+classifier;MLP;GP,different_split,12,1.0
+fixed_settings_experiment,four_methods_gp_subset,XGB;XGB+classifier;MLP;GP,different_pipeline_seed,12,1.0
+fixed_settings_experiment,three_methods,XGB;XGB+classifier;MLP,different_split,120,0.9416666666666667
+fixed_settings_experiment,three_methods,XGB;XGB+classifier;MLP,different_pipeline_seed,120,0.9333333333333333

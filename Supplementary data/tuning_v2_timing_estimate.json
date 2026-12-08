@@ -1,0 +1,98 @@
+{
+  "targets": 80,
+  "tasks": 287,
+  "total_cpu_hours": 23.4099500948865,
+  "wall_hours_6_workers_central": 3.9020109075756197,
+  "wall_hours_6_workers_upper": 5.072614179848306,
+  "upper_factor": 1.3,
+  "longest_task_minutes": 12.25204181625013,
+  "by_method_action": [
+    {
+      "method": "classreg",
+      "action": "reuse",
+      "count": 65.0,
+      "sum": 1523.9241303486133,
+      "max": 157.5442088075324
+    },
+    {
+      "method": "classreg",
+      "action": "same_as_direct",
+      "count": 1.0,
+      "sum": 0.0,
+      "max": 0.0
+    },
+    {
+      "method": "classreg",
+      "action": "tune",
+      "count": 14.0,
+      "sum": 2561.1310941927372,
+      "max": 275.28478627572116
+    },
+    {
+      "method": "direct",
+      "action": "reuse",
+      "count": 79.0,
+      "sum": 1136.8279772381995,
+      "max": 14.39022755997721
+    },
+    {
+      "method": "direct",
+      "action": "tune",
+      "count": 1.0,
+      "sum": 532.8870404500049,
+      "max": 532.8870404500049
+    },
+    {
+      "method": "hurdle",
+      "action": "same_as_direct",
+      "count": 32.0,
+      "sum": 0.0,
+      "max": 0.0
+    },
+    {
+      "method": "hurdle",
+      "action": "tune",
+      "count": 48.0,
+      "sum": 19711.249381361227,
+      "max": 557.0933167241361
+    },
+    {
+      "method": "quantile",
+      "action": "tune",
+      "count": 80.0,
+      "sum": 58809.800718000624,
+      "max": 735.1225089750078
+    }
+  ],
+  "model": {
+    "direct_tuned": [
+      532.8870404500049,
+      0.0
+    ],
+    "direct_refit": 14.39022755997721,
+    "hurdle_classifier": 51.67188263335265,
+    "hurdle_regressor_by_nonzero_rows": [
+      261.6496459869828,
+      0.03074432943672602
+    ],
+    "classreg_tuned_classifier_by_classes": [
+      35.169628696895984,
+      34.88015861240657
+    ],
+    "classreg_tuned_regressor_by_rest_rows": [
+      97.56749862373282,
+      0.06306301053054379
+    ],
+    "classreg_refit_classifier_by_classes": [
+      1.1561228105595398,
+      0.6221855518876805
+    ],
+    "classreg_refit_regressor_by_rest_rows": [
+      3.6083886364436992,
+      0.0020321049965936967
+    ],
+    "quantile": 735.1225089750078
+  },
+  "created_utc": "2026-11-02T10:12:26.880950+00:00",
+  "n_selected": 80
+}

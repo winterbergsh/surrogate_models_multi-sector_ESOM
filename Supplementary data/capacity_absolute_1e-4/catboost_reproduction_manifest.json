@@ -1,0 +1,20 @@
+{
+  "technology_count": 82,
+  "workers": 4,
+  "threads_per_fit": 1,
+  "blas_threads": 1,
+  "observed_peak_overlapping_pairs": 4,
+  "historical_validation": "NMAE, NRMSE and scaled capacity violation rate checked for each target and mode",
+  "model_parameters": {
+    "iterations": 1000,
+    "learning_rate": 0.05,
+    "depth": 6,
+    "random_seed": 7,
+    "thread_count": 1,
+    "verbose": false,
+    "allow_writing_files": false
+  },
+  "absolute_capacity_tolerance": 0.0001,
+  "catboost_version": "1.2.10",
+  "run_prediction_files": "Not retained in this run; per-technology metrics retained. The reproduction script now saves predictions in future runs."
+}

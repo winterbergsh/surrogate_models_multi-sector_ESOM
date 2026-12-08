@@ -705,6 +705,94 @@ function initSupplementarySubchapters() {
   });
 }
 
+async function initSupplementaryDataListing() {
+  const filterInput = document.getElementById("supplementary-data-filter");
+  const statusEl = document.getElementById("supplementary-data-status");
+  const listEl = document.getElementById("supplementary-data-list");
+  if (!filterInput || !statusEl || !listEl) return;
+
+  try {
+    const filePaths = await loadJSON("./supplementary-data-manifest.json");
+    if (!Array.isArray(filePaths)) {
+      throw new Error("The supplementary data manifest must contain a list of file paths.");
+    }
+
+    const groups = new Map();
+    filePaths.forEach((filePath) => {
+      if (typeof filePath !== "string") {
+        throw new Error("The supplementary data manifest contains an invalid file path.");
+      }
+
+      const normalizedPath = filePath.replace(/\\/g, "/");
+      const pathParts = normalizedPath.split("/");
+      if (!normalizedPath || normalizedPath.startsWith("/") || pathParts.some((part) => !part || part === "." || part === "..")) {
+        throw new Error(`Invalid supplementary data path: ${filePath}`);
+      }
+
+      const fileName = pathParts.pop();
+      const folderPath = pathParts.join("/");
+      if (!groups.has(folderPath)) {
+        groups.set(folderPath, []);
+      }
+
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = `./Supplementary%20data/${normalizedPath.split("/").map(encodeURIComponent).join("/")}`;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.textContent = fileName;
+      link.title = normalizedPath;
+      item.append(link);
+      groups.get(folderPath).push(item);
+    });
+
+    const groupElements = [];
+    groups.forEach((items, folderPath) => {
+      const group = document.createElement("details");
+      group.className = "supplementary-data-group";
+
+      const summary = document.createElement("summary");
+      const fileLabel = items.length === 1 ? "file" : "files";
+      summary.textContent = `${folderPath || "Folder root"} (${items.length} ${fileLabel})`;
+      group.append(summary);
+
+      const fileList = document.createElement("ul");
+      fileList.className = "supplementary-data-files";
+      items.forEach((item) => fileList.append(item));
+      group.append(fileList);
+      listEl.append(group);
+      groupElements.push(group);
+    });
+
+    function filterFiles() {
+      const query = filterInput.value.trim().toLowerCase();
+      let visibleFiles = 0;
+
+      groupElements.forEach((group) => {
+        let visibleInGroup = 0;
+        group.querySelectorAll("li").forEach((item) => {
+          const matches = !query || item.textContent.toLowerCase().includes(query) || group.querySelector("summary").textContent.toLowerCase().includes(query);
+          item.hidden = !matches;
+          if (matches) visibleInGroup += 1;
+        });
+        group.hidden = visibleInGroup === 0;
+        if (query && visibleInGroup > 0) group.open = true;
+        visibleFiles += visibleInGroup;
+      });
+
+      statusEl.textContent = query
+        ? `${visibleFiles} of ${filePaths.length} files match "${filterInput.value.trim()}".`
+        : `${filePaths.length} files available.`;
+    }
+
+    filterInput.addEventListener("input", filterFiles);
+    filterFiles();
+  } catch (error) {
+    statusEl.textContent = `Could not load supplementary data files: ${error.message}`;
+    statusEl.classList.add("error");
+  }
+}
+
 function initDataMethodsSubtabs() {
   const buttons = document.querySelectorAll(".data-methods-btn");
   if (!buttons.length) return;
@@ -3212,6 +3300,7 @@ async function main() {
     initInsightsSubchapters();
     initDataMethodsSubtabs();
     initSupplementarySubchapters();
+    initSupplementaryDataListing();
     initConfusionMatrixSection(confusionRows);
     initDatasheetsTab(regSheetRows, clsSheetRows, jointSheetRows);
     initTrainingDataTab(trainingPayload);

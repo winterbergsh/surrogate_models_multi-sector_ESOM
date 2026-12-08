@@ -1,0 +1,9 @@
+﻿estimand,estimate_cr_minus_direct_or_reduction,bootstrap_95pct_low,bootstrap_95pct_high,bootstrap_resamples,bootstrap_seed,resampled_unit,n_targets
+nrmse_all_target_macro_delta,0.017483516824535028,0.0142552161092654,0.020061803903735482,2000,7,"paired test-scenario index, 1,400 draws with replacement; models and classifier mask fixed",331
+nrmse_correct_only_target_macro_delta,-0.10298893747057491,-0.10562747668866869,-0.10063559495648129,2000,7,"paired test-scenario index, 1,400 draws with replacement; models and classifier mask fixed",331
+nrmse_misclassified_only_target_macro_delta,0.445047995606759,0.43000932050171736,0.4599871940480382,2000,7,"paired test-scenario index, 1,400 draws with replacement; models and classifier mask fixed",331
+nrmse_delta_reduction_after_exclusion,0.12047245429510994,0.11723985028300567,0.12312708146824382,2000,7,"paired test-scenario index, 1,400 draws with replacement; models and classifier mask fixed",331
+misclassified_sse_share_target_macro_delta,0.17192041420272675,0.16760427753844195,0.1779797496378876,2000,7,"paired test-scenario index, 1,400 draws with replacement; models and classifier mask fixed",331
+misclassified_sse_share_pooled_normalized_delta,0.27404735028239535,0.2570098962057555,0.28945081463352695,2000,7,"paired test-scenario index, 1,400 draws with replacement; models and classifier mask fixed",331
+top1pct_sse_share_target_macro_delta,0.028839241010168964,0.021433682434174723,0.03601264716748042,2000,7,"paired test-scenario index, 1,400 draws with replacement; models and classifier mask fixed",331
+top1pct_sse_share_pooled_normalized_delta,0.029629636613542176,0.01650347913044829,0.042175649875528215,2000,7,"paired test-scenario index, 1,400 draws with replacement; models and classifier mask fixed",331

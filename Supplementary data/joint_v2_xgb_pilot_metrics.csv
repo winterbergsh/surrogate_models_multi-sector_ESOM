@@ -1,0 +1,601 @@
+seed,arm,arm_label,target,nmae,nrmse,rta5,violation_rate,violation_rate_tol1e-3,violation_rate_tol1e-2
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IGS01_03,0.027515409970841738,0.027515409970841738,0.0,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IGS01_03,0.027515409970841738,0.027515409970841738,0.0,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IOC01_03,0.1526600487586269,1.1132097280282425,0.0007142857142857143,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IOC01_03,0.1526600487586269,1.1132097280282425,0.0007142857142857143,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 Gas01_04,0.1715163626130914,0.707627058076014,0.0,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 Gas01_04,0.0968078210259578,1.1430867095431518,0.0,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 Gas04_01,0.3150459238736793,0.9237243811805379,0.0,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 Gas04_01,0.3150459238736793,0.9237243811805379,0.0,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 PNL01_06,0.22233110136067663,0.7907745836607902,0.0,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 PNL01_06,0.19074764636611105,0.8796342412377377,0.0,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IBM01_08,0.28941285313739173,0.6845628219945745,0.0014285714285714286,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IBM01_08,0.28941285313739173,0.6845628219945745,0.0014285714285714286,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 FHI01_06,0.4900724111321606,0.8245862913245224,0.002142857142857143,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 FHI01_06,0.4900724111321606,0.8245862913245224,0.002142857142857143,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 HTI01_02,0.40687124588360607,0.6632216580710127,0.015714285714285715,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 HTI01_02,0.4068712487915928,0.6632216424120603,0.015714285714285715,,,
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IGS01_03,,,,0.0,0.0,0.0
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IOC01_03,,,,0.0,0.0,0.0
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|Gas01_04,,,,0.5642857142857143,0.5635714285714286,0.5585714285714286
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|Gas04_01,,,,0.0,0.0,0.0
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|PNL01_06,,,,0.49214285714285716,0.48857142857142855,0.48214285714285715
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IBM01_08,,,,0.0,0.0,0.0
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|FHI01_06,,,,0.0,0.0,0.0
+7,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|HTI01_02,,,,0.18571428571428572,0.0,0.0
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IGS01_03,0.02751540997084173,0.02751540997084173,0.0,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IGS01_03,0.02751540997084173,0.02751540997084173,0.0,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IOC01_03,0.10486197715546529,0.40821465821884406,0.0,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IOC01_03,0.10486197715546529,0.40821465821884406,0.0,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 Gas01_04,0.17583784037507952,0.8631938178845997,0.0,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 Gas01_04,0.07207412839895393,0.6105192326865596,0.0,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 Gas04_01,0.2712979209296835,0.7575930167835518,0.0,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 Gas04_01,0.2712979209296835,0.7575930167835518,0.0,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 PNL01_06,0.24878608448453127,1.1187209611165403,0.0,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 PNL01_06,0.21861838103046644,1.1143188927518752,0.0,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IBM01_08,0.2916741738867176,0.6923418971472165,0.002142857142857143,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IBM01_08,0.2916741738867176,0.6923418971472165,0.002142857142857143,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 FHI01_06,0.4815078182742314,0.8015835269094389,0.004285714285714286,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 FHI01_06,0.4815078182742314,0.8015835269094389,0.004285714285714286,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 HTI01_02,0.4028131792386919,0.6631254413103181,0.014285714285714285,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 HTI01_02,0.40676488115547116,0.6644957638778091,0.013571428571428571,,,
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IGS01_03,,,,0.0,0.0,0.0
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IOC01_03,,,,0.0,0.0,0.0
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|Gas01_04,,,,0.6007142857142858,0.6007142857142858,0.5957142857142858
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|Gas04_01,,,,0.0,0.0,0.0
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|PNL01_06,,,,0.4521428571428571,0.4521428571428571,0.44
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IBM01_08,,,,0.0,0.0,0.0
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|FHI01_06,,,,0.0,0.0,0.0
+17,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|HTI01_02,,,,0.5107142857142857,0.5064285714285715,0.4828571428571429
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IGS01_03,0.08602681349074874,1.682728531968353,0.0,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IGS01_03,0.08602681349074874,1.682728531968353,0.0,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IOC01_03,0.20126413454646322,1.653348671971893,0.0,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IOC01_03,0.20126413454646322,1.653348671971893,0.0,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 Gas01_04,0.21354749932484562,1.3621808013248784,0.0,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 Gas01_04,0.08196277070830726,0.7960086741822615,0.0,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 Gas04_01,0.33226625144054406,1.1144494844442219,0.0014285714285714286,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 Gas04_01,0.33226625144054406,1.1144494844442219,0.0014285714285714286,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 PNL01_06,0.27138423959028696,1.3483102276901155,0.0,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 PNL01_06,0.23441718512941537,1.2409646878078384,0.0,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IBM01_08,0.31976072842595105,0.7428303833813341,0.0035714285714285713,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IBM01_08,0.31976072842595105,0.7428303833813341,0.0035714285714285713,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 FHI01_06,0.48354746203423754,0.7951701135670417,0.002857142857142857,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 FHI01_06,0.48354746203423754,0.7951701135670417,0.002857142857142857,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 HTI01_02,0.4291973015907217,0.6776255620741501,0.014285714285714285,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 HTI01_02,0.42919731048090953,0.6776255484761173,0.014285714285714285,,,
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IGS01_03,,,,0.0,0.0,0.0
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IOC01_03,,,,0.0,0.0,0.0
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|Gas01_04,,,,0.5957142857142858,0.5942857142857143,0.5892857142857143
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|Gas04_01,,,,0.0,0.0,0.0
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|PNL01_06,,,,0.48928571428571427,0.48857142857142855,0.4764285714285714
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IBM01_08,,,,0.0,0.0,0.0
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|FHI01_06,,,,0.0,0.0,0.0
+27,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|HTI01_02,,,,0.1757142857142857,0.0,0.0
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IGS01_03,0.027515409970841738,0.027515409970841738,0.0,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IGS01_03,0.027515409970841738,0.027515409970841738,0.0,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IOC01_03,0.12706613382281268,0.7729863163821972,0.0,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IOC01_03,0.12706613382281268,0.7729863163821972,0.0,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 Gas01_04,0.15140105124335668,0.5202605468031636,0.0,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 Gas01_04,0.09844174616671444,1.1222470946357168,0.0,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 Gas04_01,0.29175737971565313,0.868989094738364,0.0007142857142857143,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 Gas04_01,0.29175737971565313,0.868989094738364,0.0007142857142857143,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 PNL01_06,0.22665922990282647,0.8737277760006361,0.0,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 PNL01_06,0.19565562625223382,0.7994110201868405,0.0,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IBM01_08,0.3305623871558772,0.7737374021412564,0.002142857142857143,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IBM01_08,0.3305623871558772,0.7737374021412564,0.002142857142857143,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 FHI01_06,0.481334474883849,0.8088793848417791,0.002142857142857143,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 FHI01_06,0.481334474883849,0.8088793848417791,0.002142857142857143,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 HTI01_02,0.4155902303316513,0.6649609440776505,0.01,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 HTI01_02,0.4155902363938269,0.6649609519512648,0.01,,,
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IGS01_03,,,,0.0,0.0,0.0
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IOC01_03,,,,0.0,0.0,0.0
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|Gas01_04,,,,0.585,0.585,0.5828571428571429
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|Gas04_01,,,,0.0,0.0,0.0
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|PNL01_06,,,,0.495,0.495,0.4828571428571429
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IBM01_08,,,,0.0,0.0,0.0
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|FHI01_06,,,,0.0,0.0,0.0
+37,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|HTI01_02,,,,0.13857142857142857,0.0,0.0
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IGS01_03,0.02751540997084173,0.02751540997084173,0.0,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IGS01_03,0.02751540997084173,0.02751540997084173,0.0,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IOC01_03,0.14302685055960096,0.9585840286452417,0.0,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IOC01_03,0.14302685055960096,0.9585840286452417,0.0,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 Gas01_04,0.17883462419764642,0.842251941655426,0.0,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 Gas01_04,0.0733406658910555,0.7756602649254675,0.0,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 Gas04_01,0.30104209910925306,0.9041862603769641,0.0,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 Gas04_01,0.30104209910925306,0.9041862603769641,0.0,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 PNL01_06,0.22195106954563176,0.8762859579775085,0.0,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 PNL01_06,0.2113378309135134,1.0847267377530996,0.0,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 IBM01_08,0.26655734604258385,0.6464185360779247,0.002142857142857143,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 IBM01_08,0.26655734604258385,0.6464185360779247,0.002142857142857143,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 FHI01_06,0.47129450026352315,0.7901393513718742,0.0007142857142857143,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 FHI01_06,0.47129450026352315,0.7901393513718742,0.0007142857142857143,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techStocks 2050 HTI01_02,0.3856061480034927,0.6237682632977275,0.012857142857142857,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",techUseNet 2050 HTI01_02,0.38560613610927985,0.6237682634362698,0.012857142857142857,,,
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IGS01_03,,,,0.0,0.0,0.0
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IOC01_03,,,,0.0,0.0,0.0
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|Gas01_04,,,,0.585,0.585,0.58
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|Gas04_01,,,,0.0,0.0,0.0
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|PNL01_06,,,,0.48428571428571426,0.4835714285714286,0.4742857142857143
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|IBM01_08,,,,0.0,0.0,0.0
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|FHI01_06,,,,0.0,0.0,0.0
+47,xgb_ind_main,"XGBoost, individual, main-results settings (XGB_single log)",cap|HTI01_02,,,,0.12214285714285714,0.0,0.0
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.07353061460093509,0.2236130886261179,0.0,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.07353061460093509,0.2236130886261179,0.0,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.1509735110154752,1.1087389206696447,0.0,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.1509735110154752,1.1087389206696447,0.0,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.1715163278216028,0.7076270071219007,0.0,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.09680783005870773,1.1430867162870424,0.0,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.3143604816287648,0.924145309764074,0.0,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.3143604816287648,0.924145309764074,0.0,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.22974747215131644,0.808687545700576,0.0,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.20019119652652237,0.8816759676708806,0.0,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.2903931540680312,0.6864750553426396,0.0014285714285714286,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.2903931540680312,0.6864750553426396,0.0014285714285714286,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.4900724140820056,0.8245862859746588,0.002142857142857143,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.4900724140820056,0.8245862859746588,0.002142857142857143,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.4068712437479601,0.66322163888473,0.015714285714285715,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.40687123253418894,0.6632216193882101,0.015714285714285715,,,
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.5642857142857143,0.5635714285714286,0.5585714285714286
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.47785714285714287,0.475,0.46714285714285714
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+7,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.08142857142857143,0.0,0.0
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.08075740706723857,0.23451186916338193,0.0,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.08075740706723857,0.23451186916338193,0.0,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.10387449074857684,0.40057603877327314,0.0,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.10387449074857684,0.40057603877327314,0.0,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.17497735426256242,0.8610181147820128,0.0,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.0720741284615796,0.6105192285210158,0.0,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.2712764362402444,0.7591408748063162,0.0007142857142857143,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.2712764362402444,0.7591408748063162,0.0007142857142857143,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.2637382019276334,1.1249913643227125,0.0,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.22581690645733657,1.1228664270527347,0.0,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.2911279430720313,0.6920038075079986,0.002142857142857143,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.2911279430720313,0.6920038075079986,0.002142857142857143,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.48150781210145915,0.8015835367333952,0.004285714285714286,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.48150781210145915,0.8015835367333952,0.004285714285714286,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.4067648594028859,0.6644957447916738,0.013571428571428571,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.4067648655587718,0.664495744850733,0.013571428571428571,,,
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.6057142857142858,0.6057142857142858,0.6021428571428571
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.46,0.46,0.4521428571428571
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+17,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.09428571428571429,0.0,0.0
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.12883965834992855,1.6842005981362618,0.0,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.12883965834992855,1.6842005981362618,0.0,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.19591130610145333,1.6454166178006087,0.0,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.19591130610145333,1.6454166178006087,0.0,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.2134935039518401,1.3624640552195586,0.0,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.08196276205445961,0.7960085742435001,0.0,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.33226621962214,1.1144493871607588,0.0014285714285714286,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.33226621962214,1.1144493871607588,0.0014285714285714286,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.28572003302787286,1.3285164888159755,0.0,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.2497026157375797,1.2161793385653967,0.0,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.3200792081370176,0.7448261997285616,0.002142857142857143,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.3200792081370176,0.7448261997285616,0.002142857142857143,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.48354743014580676,0.7951701014280932,0.002857142857142857,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.48354743014580676,0.7951701014280932,0.002857142857142857,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.4291972969634952,0.6776255847438378,0.014285714285714285,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.4291973049060927,0.6776255830771519,0.014285714285714285,,,
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.5942857142857143,0.5942857142857143,0.5914285714285714
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.4664285714285714,0.465,0.45357142857142857
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+27,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.1,0.0,0.0
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.07665666399803982,0.22442405965537818,0.0,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.07665666399803982,0.22442405965537818,0.0,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.12863774857755195,0.7810138501584494,0.0,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.12863774857755195,0.7810138501584494,0.0,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.15140106246280255,0.5202606026009359,0.0,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.09844174702722228,1.122247109548158,0.0,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.2917573622613694,0.8689891513250944,0.0007142857142857143,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.2917573622613694,0.8689891513250944,0.0007142857142857143,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.25212897140433194,0.9204790598183801,0.0,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.21048181375018846,0.8250500295687665,0.0,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.32909027012964814,0.7714971433938812,0.002142857142857143,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.32909027012964814,0.7714971433938812,0.002142857142857143,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.48133442616630984,0.8088793773754749,0.002142857142857143,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.48133442616630984,0.8088793773754749,0.002142857142857143,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.4155901874214426,0.6649609327500337,0.01,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.4155902132066128,0.6649609525109027,0.01,,,
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.585,0.585,0.5828571428571429
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.4614285714285714,0.4614285714285714,0.4521428571428571
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+37,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.07428571428571429,0.0,0.0
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.07412566488579198,0.23186138016931224,0.0,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.07412566488579198,0.23186138016931224,0.0,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.14353250929187464,0.9581722107692497,0.0,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.14353250929187464,0.9581722107692497,0.0,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.17883499317431065,0.8422532618153905,0.0,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.07334067112697255,0.7756602512311369,0.0,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.30221454461792857,0.9085026530223271,0.0,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.30221454461792857,0.9085026530223271,0.0,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.23250617579661575,0.8056990938184253,0.0,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.2119126717033112,1.0568467420975969,0.0,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.2668710358584312,0.6494097931298396,0.002857142857142857,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.2668710358584312,0.6494097931298396,0.002857142857142857,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.4712944980289387,0.7901393352735587,0.0007142857142857143,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.4712944980289387,0.7901393352735587,0.0007142857142857143,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.3856061356643853,0.6237682148944074,0.012857142857142857,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.3856061461236488,0.6237682257531452,0.012857142857142857,,,
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.5842857142857143,0.5842857142857143,0.58
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.49,0.48928571428571427,0.4785714285714286
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+47,xgb_ind_retuned,"XGBoost, individual, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.09357142857142857,0.0,0.0
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.06948825279333305,0.26947812416606204,0.0,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.06948825279333305,0.26947812416606204,0.0,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.1488304885114191,1.1149541288050797,0.0,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.1488304885114191,1.1149541288050797,0.0,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.21700858125427275,0.7079951294233576,0.0,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.12621984360851696,1.1403905140713118,0.0,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.306648323718041,0.925144109085042,0.0007142857142857143,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.306648323718041,0.925144109085042,0.0007142857142857143,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.19288621521541952,0.7851180160542244,0.0,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.19945348088619308,0.875456297190347,0.0,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.3315484851902625,0.6932972701401835,0.002857142857142857,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.3315484851902625,0.6932972701401835,0.002857142857142857,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.4830705295974555,0.8242291988492704,0.0014285714285714286,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.4830705295974555,0.8242291988492704,0.0014285714285714286,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.4101381221343313,0.6714363817431714,0.010714285714285714,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.4101381140830375,0.6714363684271085,0.010714285714285714,,,
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.56,0.56,0.5542857142857143
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.5071428571428571,0.5057142857142857,0.49714285714285716
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+7,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.09214285714285714,0.0,0.0
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.08770219622275278,0.39467261867801984,0.0,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.08770219622275278,0.39467261867801984,0.0,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.09653240914961153,0.3824682566269664,0.0,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.09653240914961153,0.3824682566269664,0.0,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.21675982909399483,0.8512727499771984,0.0,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.08502260441296934,0.6235674979686592,0.0,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.2636336208443235,0.7496934355148861,0.0007142857142857143,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.2636336208443235,0.7496934355148861,0.0007142857142857143,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.2149505625186027,1.114576355787926,0.0,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.2254953290174693,1.1212732698391588,0.0,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.3289620647486434,0.6793829515735008,0.002142857142857143,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.3289620647486434,0.6793829515735008,0.002142857142857143,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.47088723273617655,0.7902913166309354,0.002142857142857143,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.47088723273617655,0.7902913166309354,0.002142857142857143,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.4019594940781485,0.6682629391311844,0.011428571428571429,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.40195949215740134,0.6682629243228547,0.011428571428571429,,,
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.5628571428571428,0.5614285714285714,0.5571428571428572
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.5171428571428571,0.5171428571428571,0.5078571428571429
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+17,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.10285714285714286,0.0,0.0
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.11770886229716705,1.6896323887254883,0.0,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.11770886229716705,1.6896323887254883,0.0,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.186447866591597,1.649344381046071,0.0,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.186447866591597,1.649344381046071,0.0,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.25203157188528186,1.353908469840748,0.0,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.10221104193270848,0.752556894695108,0.0,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.33464925653806765,1.1189479723949942,0.0,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.33464925653806765,1.1189479723949942,0.0,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.24518654181216934,1.3306557087932698,0.0,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.24624796668567342,1.2142875130150357,0.0,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.36008866013905877,0.7395011316581397,0.0035714285714285713,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.36008866013905877,0.7395011316581397,0.0035714285714285713,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.47823567457570604,0.7999790843204425,0.002857142857142857,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.47823567457570604,0.7999790843204425,0.002857142857142857,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.42535552223393147,0.6806285931521917,0.011428571428571429,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.4253555327838176,0.6806285999807267,0.011428571428571429,,,
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.5792857142857143,0.5778571428571428,0.5728571428571428
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.5235714285714286,0.5207142857142857,0.5014285714285714
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+27,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.07285714285714286,0.0,0.0
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.07570473309206484,0.2931399066326407,0.0,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.07570473309206484,0.2931399066326407,0.0,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.11783843217456895,0.7749035287021284,0.0,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.11783843217456895,0.7749035287021284,0.0,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.1941013072582499,0.5286212037778841,0.0,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.1334967213670478,1.1401605610226968,0.0,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.281865078285034,0.8710527564360253,0.0,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.281865078285034,0.8710527564360253,0.0,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.20246571303307961,0.8762981867684566,0.0,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.20734592862468013,0.8176469690801069,0.0,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.3712963999917372,0.7608749113890582,0.0014285714285714286,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.3712963999917372,0.7608749113890582,0.0014285714285714286,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.47487407999696113,0.8057350341504222,0.002142857142857143,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.47487407999696113,0.8057350341504222,0.002142857142857143,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.40752476883257177,0.6600941289156217,0.018571428571428572,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.4075247834932447,0.6600941499858461,0.018571428571428572,,,
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.5657142857142857,0.5642857142857143,0.5592857142857143
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.5321428571428571,0.5307142857142857,0.5178571428571429
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+37,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.08714285714285715,0.0,0.0
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.06138239161945637,0.22517838621082836,0.0,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.06138239161945637,0.22517838621082836,0.0,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.14227145598117197,0.9697506340711561,0.0,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.14227145598117197,0.9697506340711561,0.0,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.22918836034167755,0.8302505660392949,0.0,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.09922529049826354,0.7168948834030399,0.0,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.3004279053976449,0.9185024604468864,0.0007142857142857143,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.3004279053976449,0.9185024604468864,0.0007142857142857143,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.18969200009484435,0.83764219637098,0.0,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.2107478679623103,1.0564731090878818,0.0,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.310523482645298,0.6517097066002527,0.0014285714285714286,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.310523482645298,0.6517097066002527,0.0014285714285714286,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.4619914179646995,0.784435530874584,0.002142857142857143,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.4619914179646995,0.784435530874584,0.002142857142857143,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.38094876387587384,0.6257057489284269,0.01,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.3809487750532661,0.6257057633458831,0.01,,,
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.5664285714285714,0.5657142857142857,0.5635714285714286
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.5364285714285715,0.5357142857142857,0.5285714285714286
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+47,xgb_joint_pair,"XGBoost, joint stock + use, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.07357142857142857,0.0,0.0
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.11875037797984532,0.21586642391517957,0.0,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.11875037797984532,0.21586642391517957,0.0,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.1907482165938123,1.1212193647169257,0.0007142857142857143,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.1907482165938123,1.1212193647169257,0.0007142857142857143,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.1898564892791678,0.6665744853334821,0.0,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.13824931310446975,1.1389954274140992,0.0,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.2557741460883798,0.9216527151257381,0.0,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.2557741460883798,0.9216527151257381,0.0,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.2156509071118246,0.7799127740997296,0.0,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.2214600552729355,0.8805092083407972,0.0,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.3060074634541647,0.6793262308607123,0.0007142857142857143,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.3060074634541647,0.6793262308607123,0.0007142857142857143,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.4832150470434931,0.8188299936719928,0.0,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.4832150470434931,0.8188299936719928,0.0,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.42960608789866267,0.6908279022086024,0.007857142857142858,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.4296060777392033,0.6908278835256266,0.007857142857142858,,,
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.5357142857142857,0.5357142857142857,0.5335714285714286
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.46785714285714286,0.46714285714285714,0.46214285714285713
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+7,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.062142857142857146,0.0,0.0
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.12619360643816763,0.22959542013428094,0.0,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.12619360643816763,0.22959542013428094,0.0,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.13474142739813247,0.36372972985280944,0.0,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.13474142739813247,0.36372972985280944,0.0,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.19188625424737538,0.8286359778059216,0.0,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.10210389735674491,0.5897190112324804,0.0,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.22484808396913794,0.7192632616586193,0.0,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.22484808396913794,0.7192632616586193,0.0,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.2327305371388404,1.1061313916187256,0.0,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.24151825418944736,1.1088474639356176,0.0,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.3179985439532113,0.6870931280316392,0.002142857142857143,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.3179985439532113,0.6870931280316392,0.002142857142857143,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.4764939035998479,0.80076525748563,0.0007142857142857143,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.4764939035998479,0.80076525748563,0.0007142857142857143,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.4235793819776938,0.6874830343867199,0.010714285714285714,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.42357938025724967,0.6874830373369306,0.010714285714285714,,,
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.5485714285714286,0.5485714285714286,0.545
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.47785714285714287,0.47785714285714287,0.46714285714285714
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+17,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.06357142857142857,0.0,0.0
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.17650393505623155,1.6814720343509704,0.0,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.17650393505623155,1.6814720343509704,0.0,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.23368183774811976,1.641227840071618,0.0,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.23368183774811976,1.641227840071618,0.0,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.22787183286155688,1.3495000543866196,0.0,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.1132080085221775,0.7533980359054449,0.0,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.29729467028647255,1.1278878518869413,0.0007142857142857143,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.29729467028647255,1.1278878518869413,0.0007142857142857143,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.2692690121168965,1.3577041109888117,0.0,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.2691520706714596,1.242293539379747,0.0,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.3438239226574977,0.7546275118393115,0.002142857142857143,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.3438239226574977,0.7546275118393115,0.002142857142857143,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.48284976148321546,0.8102543550870337,0.0,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.48284976148321546,0.8102543550870337,0.0,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.44761731951234285,0.6950633641441825,0.009285714285714286,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.44761731806771965,0.6950633699004861,0.009285714285714286,,,
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.5807142857142857,0.58,0.5757142857142857
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.4742857142857143,0.4735714285714286,0.45571428571428574
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+27,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.05785714285714286,0.0,0.0
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.12190939346113706,0.2054817660524696,0.0,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.12190939346113706,0.2054817660524696,0.0,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.1733451070866996,0.7524505245284959,0.0,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.1733451070866996,0.7524505245284959,0.0,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.1748177755622925,0.481148522788571,0.0,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.1368534535867508,1.0952145679173477,0.0007142857142857143,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.24281496309812847,0.8494536713300115,0.0,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.24281496309812847,0.8494536713300115,0.0,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.22126296258301512,0.8653730649037589,0.0,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.22505105210629786,0.808428816687836,0.0,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.3441709665289417,0.7624782072682088,0.002857142857142857,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.3441709665289417,0.7624782072682088,0.002857142857142857,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.48879768515071204,0.8218297385424047,0.0007142857142857143,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.48879768515071204,0.8218297385424047,0.0007142857142857143,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.4295609301659044,0.6824068083809965,0.011428571428571429,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.4295609462379238,0.682406822589978,0.011428571428571429,,,
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.5671428571428572,0.5671428571428572,0.5657142857142857
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.48642857142857143,0.48428571428571426,0.475
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+37,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.07285714285714286,0.0,0.0
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IGS01_03,0.114530200141996,0.19857965110265813,0.0,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IGS01_03,0.114530200141996,0.19857965110265813,0.0,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IOC01_03,0.17960072581724848,0.9405269021174159,0.0007142857142857143,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IOC01_03,0.17960072581724848,0.9405269021174159,0.0007142857142857143,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas01_04,0.2058482852567382,0.8032441913304692,0.0,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas01_04,0.11716086216780508,0.7560577702651219,0.0,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 Gas04_01,0.2581037309400222,0.9208203354625747,0.0,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 Gas04_01,0.2581037309400222,0.9208203354625747,0.0,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 PNL01_06,0.21361620237139706,0.8683136828399804,0.0,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 PNL01_06,0.23222290115437824,1.0701153799114036,0.0,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 IBM01_08,0.28947959757863706,0.6339656271338605,0.0014285714285714286,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 IBM01_08,0.28947959757863706,0.6339656271338605,0.0014285714285714286,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 FHI01_06,0.4742958050181242,0.7998336752564548,0.0007142857142857143,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 FHI01_06,0.4742958050181242,0.7998336752564548,0.0007142857142857143,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techStocks 2050 HTI01_02,0.4015305069876151,0.637615332123702,0.01,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",techUseNet 2050 HTI01_02,0.4015305115544744,0.6376153332975175,0.01,,,
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IGS01_03,,,,0.0,0.0,0.0
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IOC01_03,,,,0.0,0.0,0.0
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|Gas01_04,,,,0.5657142857142857,0.5657142857142857,0.5621428571428572
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|Gas04_01,,,,0.0,0.0,0.0
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|PNL01_06,,,,0.43857142857142856,0.43714285714285717,0.42714285714285716
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|IBM01_08,,,,0.0,0.0,0.0
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|FHI01_06,,,,0.0,0.0,0.0
+47,xgb_joint_all16,"XGBoost, joint all 16 outputs, main protocol, tuned once on the seed-7 development set",cap|HTI01_02,,,,0.07,0.0,0.0
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IGS01_03,0.0927340644758514,0.3585710551464208,0.0,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IGS01_03,0.0927340644758514,0.3585710551464208,0.0,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IOC01_03,0.1862087965138005,1.138362785907141,0.0,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IOC01_03,0.1862087965138005,1.138362785907141,0.0,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 Gas01_04,0.2054571917435426,0.7320660985455237,0.0,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 Gas01_04,0.1211903964023612,1.201365997819702,0.0,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 Gas04_01,0.2590540932854813,0.943138275231776,0.0007142857142857,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 Gas04_01,0.2590540932854813,0.943138275231776,0.0007142857142857,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 PNL01_06,0.2282431536747219,0.8255264072011701,0.0,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 PNL01_06,0.2339075452040314,0.8907582771469801,0.0,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IBM01_08,0.3066518680147658,0.6868955112164574,0.0021428571428571,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IBM01_08,0.3066518680147658,0.6868955112164574,0.0021428571428571,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 FHI01_06,0.4900077645386597,0.8281113422665037,0.0007142857142857,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 FHI01_06,0.4900077645386597,0.8281113422665037,0.0007142857142857,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 HTI01_02,0.4176823562027245,0.6682319893613042,0.01,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 HTI01_02,0.4176823555926555,0.668231969073747,0.01,,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IGS01_03,,,,0.0,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IOC01_03,,,,0.0,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|Gas01_04,,,,0.5671428571428572,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|Gas04_01,,,,0.0,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|PNL01_06,,,,0.5285714285714286,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IBM01_08,,,,0.0,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|FHI01_06,,,,0.0,,
+7,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|HTI01_02,,,,0.1042857142857142,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IGS01_03,0.119926847779661,0.4506640186054441,0.0,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IGS01_03,0.119926847779661,0.4506640186054441,0.0,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IOC01_03,0.1292511264568395,0.4874397293069976,0.0,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IOC01_03,0.1292511264568395,0.4874397293069976,0.0,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 Gas01_04,0.2055064240934764,0.8962139622205766,0.0,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 Gas01_04,0.0783901942260615,0.6370788983098324,0.0,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 Gas04_01,0.2117142312411352,0.7437846418023174,0.0,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 Gas04_01,0.2117142312411352,0.7437846418023174,0.0,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 PNL01_06,0.2456176616348789,1.1159539141867767,0.0,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 PNL01_06,0.2612032651094154,1.1160177334420094,0.0,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IBM01_08,0.3133633531117535,0.7034097688542323,0.0007142857142857,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IBM01_08,0.3133633531117535,0.7034097688542323,0.0007142857142857,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 FHI01_06,0.4836810418349762,0.8053666964032264,0.0,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 FHI01_06,0.4836810418349762,0.8053666964032264,0.0,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 HTI01_02,0.4129114835442649,0.666937210104839,0.0157142857142857,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 HTI01_02,0.4129114756273507,0.6669371989979027,0.0157142857142857,,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IGS01_03,,,,0.0,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IOC01_03,,,,0.0,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|Gas01_04,,,,0.5935714285714285,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|Gas04_01,,,,0.0,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|PNL01_06,,,,0.535,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IBM01_08,,,,0.0,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|FHI01_06,,,,0.0,,
+17,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|HTI01_02,,,,0.1071428571428571,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IGS01_03,0.1358851568436277,1.6765901585353626,0.0,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IGS01_03,0.1358851568436277,1.6765901585353626,0.0,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IOC01_03,0.2161467720555502,1.6870639802240426,0.0,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IOC01_03,0.2161467720555502,1.6870639802240426,0.0,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 Gas01_04,0.2448455779711398,1.363019722187098,0.0,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 Gas01_04,0.1042751588856968,0.812593271776392,0.0,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 Gas04_01,0.2862521000054248,1.146949179457626,0.0,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 Gas04_01,0.2862521000054248,1.146949179457626,0.0,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 PNL01_06,0.2784534768100258,1.33635755337023,0.0,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 PNL01_06,0.2844642641426083,1.2426884072187774,0.0,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IBM01_08,0.3406194464073168,0.7500927493554942,0.0014285714285714,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IBM01_08,0.3406194464073168,0.7500927493554942,0.0014285714285714,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 FHI01_06,0.4831640610503009,0.7993505232909912,0.0007142857142857,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 FHI01_06,0.4831640610503009,0.7993505232909912,0.0007142857142857,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 HTI01_02,0.4411708805795072,0.6924799287054488,0.0085714285714285,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 HTI01_02,0.4411708845704887,0.6924799328673655,0.0085714285714285,,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IGS01_03,,,,0.0,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IOC01_03,,,,0.0,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|Gas01_04,,,,0.5714285714285714,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|Gas04_01,,,,0.0,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|PNL01_06,,,,0.5335714285714286,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IBM01_08,,,,0.0,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|FHI01_06,,,,0.0,,
+27,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|HTI01_02,,,,0.0921428571428571,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IGS01_03,0.0788283957362645,0.2596798129515304,0.0,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IGS01_03,0.0788283957362645,0.2596798129515304,0.0,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IOC01_03,0.1425433032435502,0.8049264683328999,0.0,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IOC01_03,0.1425433032435502,0.8049264683328999,0.0,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 Gas01_04,0.1836270031907096,0.5498598608675223,0.0,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 Gas01_04,0.1329911367259056,1.2063322973626682,0.0,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 Gas04_01,0.220604045952254,0.8797606609255072,0.0,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 Gas04_01,0.220604045952254,0.8797606609255072,0.0,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 PNL01_06,0.2401288074129487,0.9021263521066546,0.0007142857142857,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 PNL01_06,0.2441117152566292,0.8425983038332501,0.0,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IBM01_08,0.3437040170648556,0.7660626053619289,0.0014285714285714,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IBM01_08,0.3437040170648556,0.7660626053619289,0.0014285714285714,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 FHI01_06,0.4862427055631766,0.8163043198959306,0.0014285714285714,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 FHI01_06,0.4862427055631766,0.8163043198959306,0.0014285714285714,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 HTI01_02,0.4217746110657981,0.6703972780201596,0.0121428571428571,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 HTI01_02,0.4217746227819467,0.6703972950867134,0.0121428571428571,,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IGS01_03,,,,0.0,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IOC01_03,,,,0.0,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|Gas01_04,,,,0.5692857142857143,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|Gas04_01,,,,0.0,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|PNL01_06,,,,0.5571428571428572,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IBM01_08,,,,0.0,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|FHI01_06,,,,0.0,,
+37,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|HTI01_02,,,,0.0785714285714285,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IGS01_03,0.0792312466192337,0.2940477613503465,0.0,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IGS01_03,0.0792312466192337,0.2940477613503465,0.0,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IOC01_03,0.1520096522517506,0.95557355484175,0.0,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IOC01_03,0.1520096522517506,0.95557355484175,0.0,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 Gas01_04,0.2102219261520292,0.8820404665439188,0.0,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 Gas01_04,0.0922552092993339,0.7058279272048543,0.0,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 Gas04_01,0.2416400654245427,0.9120062593167514,0.0,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 Gas04_01,0.2416400654245427,0.9120062593167514,0.0,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 PNL01_06,0.2265979835347884,0.8481526509512162,0.0,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 PNL01_06,0.2401970379057398,1.051784286566683,0.0,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 IBM01_08,0.290314883546237,0.660065313518102,0.0035714285714285,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 IBM01_08,0.290314883546237,0.660065313518102,0.0035714285714285,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 FHI01_06,0.4649821809442178,0.7875173878828974,0.0007142857142857,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 FHI01_06,0.4649821809442178,0.7875173878828974,0.0007142857142857,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techStocks 2050 HTI01_02,0.3952867480320742,0.6315374841094284,0.0121428571428571,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",techUseNet 2050 HTI01_02,0.3952867533309075,0.6315374870967899,0.0121428571428571,,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IGS01_03,,,,0.0,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IOC01_03,,,,0.0,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|Gas01_04,,,,0.5828571428571429,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|Gas04_01,,,,0.0,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|PNL01_06,,,,0.5371428571428571,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|IBM01_08,,,,0.0,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|FHI01_06,,,,0.0,,
+47,xgb_ind_fixed_pilot,"XGBoost, individual, fixed configuration of the existing pilot (existing numbers)",cap|HTI01_02,,,,0.1057142857142857,,

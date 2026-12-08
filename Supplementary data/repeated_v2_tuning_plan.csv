@@ -1,0 +1,1072 @@
+problem_id,target,output_group,kind,family,n_rows,n_classes,serves,cost_proxy
+techUseNet 2050 neE02_20::quantile_median_mae::2ee37e664ad0,techUseNet 2050 neE02_20,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 neE02_17::quantile_median_mae::47092c72d782,techUseNet 2050 neE02_17,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 neE02_12::quantile_median_mae::69aadaa3359f,techUseNet 2050 neE02_12,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+BioFuel Imports 2050::quantile_median_mae::382b5052b5e0,BioFuel Imports 2050,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+DR Flexibility Capacity 2050::quantile_median_mae::cfbc64a1bc38,DR Flexibility Capacity 2050,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TRH01_02::quantile_median_mae::fefeecc7c792,techUseNet 2050 TRH01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TRB01_07::quantile_median_mae::08f5333412b5,techUseNet 2050 TRB01_07,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TRB01_06::quantile_median_mae::3b61d61fe71b,techUseNet 2050 TRB01_06,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TRB01_01::quantile_median_mae::4cffb312a5a5,techUseNet 2050 TRB01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Carrier_sum 2050 Hydrogen::quantile_median_mae::fa9ffec784b8,Electricity capacity_Carrier_sum 2050 Hydrogen,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Carrier_sum 2050 Hydro::quantile_median_mae::3f5c875496ad,Electricity capacity_Carrier_sum 2050 Hydro,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Carrier_sum 2050 Gas::quantile_median_mae::2ff199d6ebcd,Electricity capacity_Carrier_sum 2050 Gas,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Carrier_sum 2050 Biomass::quantile_median_mae::254de692d959,Electricity capacity_Carrier_sum 2050 Biomass,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Carrier_share 2050 Wind onshore::quantile_median_mae::fbae5071b45d,Electricity capacity_Carrier_share 2050 Wind onshore,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TOT01_02::quantile_median_mae::175800bf880e,techUseNet 2050 TOT01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TOT01_01::quantile_median_mae::82a0187f0048,techUseNet 2050 TOT01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TNI01_07::quantile_median_mae::bbd122a366fa,techUseNet 2050 TNI01_07,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TNI01_06::quantile_median_mae::1f40218b2435,techUseNet 2050 TNI01_06,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TNI01_03::quantile_median_mae::03e81795b11c,techUseNet 2050 TNI01_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TNI01_01::quantile_median_mae::8725c5a107b9,techUseNet 2050 TNI01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TNB01_06::quantile_median_mae::0d52953771a6,techUseNet 2050 TNB01_06,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TNB01_04::quantile_median_mae::d88b9030153b,techUseNet 2050 TNB01_04,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TNB01_03::quantile_median_mae::6329c6abed5e,techUseNet 2050 TNB01_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TNB01_02::quantile_median_mae::411d95eb76fc,techUseNet 2050 TNB01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TNB01_01::quantile_median_mae::895c9f132165,techUseNet 2050 TNB01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Renewable_share 2050 Renewable::quantile_median_mae::89191f4fed74,Electricity capacity_Renewable_share 2050 Renewable,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Fossil_sum 2050 Fossil::quantile_median_mae::7fa53d8c7671,Electricity capacity_Fossil_sum 2050 Fossil,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Fossil_share 2050 Fossil::quantile_median_mae::f29ba19727cf,Electricity capacity_Fossil_share 2050 Fossil,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Dispatch_sum 2050 Dispatch::quantile_median_mae::d28e9f4da876,Electricity capacity_Dispatch_sum 2050 Dispatch,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Dispatch_share 2050 Dispatch::quantile_median_mae::9b8624f11d53,Electricity capacity_Dispatch_share 2050 Dispatch,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Carrier_sum 2050 Wind onshore::quantile_median_mae::20534b848b25,Electricity capacity_Carrier_sum 2050 Wind onshore,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Carrier_sum 2050 Nuclear::quantile_median_mae::1d16502b2c33,Electricity capacity_Carrier_sum 2050 Nuclear,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TAI01_05::quantile_median_mae::cec9b06a9310,techUseNet 2050 TAI01_05,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TAI01_01::quantile_median_mae::460506ceb5c7,techUseNet 2050 TAI01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Ser02_05::quantile_median_mae::35c2d8754a22,techUseNet 2050 Ser02_05,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Ser02_03::quantile_median_mae::c830c81e8549,techUseNet 2050 Ser02_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Ser02_02::quantile_median_mae::b29520c33912,techUseNet 2050 Ser02_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Ser01_01::quantile_median_mae::ceb324e4e3c8,techUseNet 2050 Ser01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Res04_05::quantile_median_mae::72eb4b6c0ea4,techUseNet 2050 Res04_05,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Carrier_sum 2050 Biomass::quantile_median_mae::1e7d11acba84,Electricity generation_Carrier_sum 2050 Biomass,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Carrier_share 2050 Wind onshore::quantile_median_mae::a5058af7b92d,Electricity generation_Carrier_share 2050 Wind onshore,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Carrier_share 2050 Nuclear::quantile_median_mae::a3cadd08ef11,Electricity generation_Carrier_share 2050 Nuclear,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Carrier_share 2050 Hydrogen::quantile_median_mae::4aa4178d2474,Electricity generation_Carrier_share 2050 Hydrogen,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Carrier_share 2050 Gas::quantile_median_mae::2d3975eaf663,Electricity generation_Carrier_share 2050 Gas,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Carrier_share 2050 Biomass::quantile_median_mae::d2185aafa677,Electricity generation_Carrier_share 2050 Biomass,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Res04_04::quantile_median_mae::d2e1c59375d6,techUseNet 2050 Res04_04,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Res04_03::quantile_median_mae::828867b49b1e,techUseNet 2050 Res04_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Res03_05::quantile_median_mae::85b063407c4e,techUseNet 2050 Res03_05,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Res02_05::quantile_median_mae::b402c5254ef2,techUseNet 2050 Res02_05,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Res01_01::quantile_median_mae::012e97356913,techUseNet 2050 Res01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFS04_02::quantile_median_mae::172003224327,techUseNet 2050 RFS04_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFS04_01::quantile_median_mae::934c14b77b3b,techUseNet 2050 RFS04_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFS03_05::quantile_median_mae::27955f02d20b,techUseNet 2050 RFS03_05,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFS03_04::quantile_median_mae::46eae1520e15,techUseNet 2050 RFS03_04,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFS03_03::quantile_median_mae::3d09a87fb1f2,techUseNet 2050 RFS03_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFS03_02::quantile_median_mae::e2eb865b54c3,techUseNet 2050 RFS03_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFS03_01::quantile_median_mae::2b8dd565780f,techUseNet 2050 RFS03_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Dispatch_share 2050 Dispatch::quantile_median_mae::8e9ca241be87,Electricity generation_Dispatch_share 2050 Dispatch,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Carrier_sum 2050 Nuclear::quantile_median_mae::05dbd399963c,Electricity generation_Carrier_sum 2050 Nuclear,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Carrier_sum 2050 Hydrogen::quantile_median_mae::c3956d96d1c4,Electricity generation_Carrier_sum 2050 Hydrogen,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Carrier_sum 2050 Hydro::quantile_median_mae::1f06e5b1088b,Electricity generation_Carrier_sum 2050 Hydro,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Carrier_sum 2050 Gas::quantile_median_mae::673a27130d6d,Electricity generation_Carrier_sum 2050 Gas,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFS02_04::quantile_median_mae::da61db3d5eb7,techUseNet 2050 RFS02_04,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFS01_01::quantile_median_mae::adf0ab76cd33,techUseNet 2050 RFS01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFP06_01::quantile_median_mae::4dc2c1ffcae7,techUseNet 2050 RFP06_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFP04_01::quantile_median_mae::3b85556700b3,techUseNet 2050 RFP04_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFP03_01::quantile_median_mae::24c3b74942d6,techUseNet 2050 RFP03_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFP01_01::quantile_median_mae::503569a72da0,techUseNet 2050 RFP01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFB03_04::quantile_median_mae::382b5052b5e0,techUseNet 2050 RFB03_04,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFB03_03::quantile_median_mae::07796df0c592,techUseNet 2050 RFB03_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFB03_01::quantile_median_mae::326fe055f9c6,techUseNet 2050 RFB03_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 RFB02_02::quantile_median_mae::0f2f52c7cd4c,techUseNet 2050 RFB02_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Hydrogen Imports 2050::quantile_median_mae::5df9f3e8227b,Hydrogen Imports 2050,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Hourly Flexibility Capacity 2050::quantile_median_mae::462bd1d3a6d2,Hourly Flexibility Capacity 2050,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Renewable_share 2050 Renewable::quantile_median_mae::99ba5648f389,Electricity generation_Renewable_share 2050 Renewable,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Fossil_sum 2050 Fossil::quantile_median_mae::673a27130d6d,Electricity generation_Fossil_sum 2050 Fossil,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Fossil_share 2050 Fossil::quantile_median_mae::2d3975eaf663,Electricity generation_Fossil_share 2050 Fossil,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity generation_Dispatch_sum 2050 Dispatch::quantile_median_mae::0fa75b19f90b,Electricity generation_Dispatch_sum 2050 Dispatch,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 PNL_UD::quantile_median_mae::382bdcaa264b,techUseNet 2050 PNL_UD,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 PNL01_18::quantile_median_mae::1f06e5b1088b,techUseNet 2050 PNL01_18,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 PNL01_13::quantile_median_mae::cdab7a15f54f,techUseNet 2050 PNL01_13,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 PNL01_12::quantile_median_mae::8ed0135cae92,techUseNet 2050 PNL01_12,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 PNL01_11::quantile_median_mae::58d9f38f0f11,techUseNet 2050 PNL01_11,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 PNL01_10::quantile_median_mae::c5331345f85f,techUseNet 2050 PNL01_10,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 PNL01_08::quantile_median_mae::6c0651ca4a06,techUseNet 2050 PNL01_08,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 PNL01_07::quantile_median_mae::1c20b9892320,techUseNet 2050 PNL01_07,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 PNL01_06::quantile_median_mae::82bf26f3af06,techUseNet 2050 PNL01_06,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+comPrices 2050 BTX aromatics production - Chemical Industry::quantile_median_mae::82c6084b2fe4,comPrices 2050 BTX aromatics production - Chemical Industry,comPrices,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Weekly Flexibility Capacity 2050::quantile_median_mae::da71b98c9237,Weekly Flexibility Capacity 2050,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+SynFuel Production 2050::quantile_median_mae::844d1c44c3cb,SynFuel Production 2050,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Storage Flexibility Capacity 2050::quantile_median_mae::1da309902ef7,Storage Flexibility Capacity 2050,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Shedding Flexibility Capacity 2050::quantile_median_mae::462bd1d3a6d2,Shedding Flexibility Capacity 2050,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Seasonal Flexibility Capacity 2050::quantile_median_mae::84c2febbe3cb,Seasonal Flexibility Capacity 2050,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Methanol Production 2050::quantile_median_mae::4053cff46741,Methanol Production 2050,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Hydrogen Production 2050::quantile_median_mae::27f812e95a4d,Hydrogen Production 2050,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 PNL01_04::quantile_median_mae::bad91935dc17,techUseNet 2050 PNL01_04,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 PNL01_03::quantile_median_mae::e2fe2ba776c3,techUseNet 2050 PNL01_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTS01_10::quantile_median_mae::64135aa113dd,techUseNet 2050 LTS01_10,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTS01_09::quantile_median_mae::8287e214c378,techUseNet 2050 LTS01_09,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTS01_08::quantile_median_mae::7d026ce9bc62,techUseNet 2050 LTS01_08,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTS01_06::quantile_median_mae::712b6ba261a4,techUseNet 2050 LTS01_06,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTS01_03::quantile_median_mae::60688d0d9948,techUseNet 2050 LTS01_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTR02_04::quantile_median_mae::6de09b44d9c4,techUseNet 2050 LTR02_04,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+comPrices 2050 Kerosene::quantile_median_mae::15873bf7098f,comPrices 2050 Kerosene,comPrices,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+comPrices 2050 Fuel Oil::quantile_median_mae::9f098bcee7f8,comPrices 2050 Fuel Oil,comPrices,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+comPrices 2050 Coal::quantile_median_mae::3528f45ad3a2,comPrices 2050 Coal,comPrices,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+comPrices 2050 Butadiene production - Chemical Industry::quantile_median_mae::a56d88681c0b,comPrices 2050 Butadiene production - Chemical Industry,comPrices,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+comPrices 2050 Blast Furnace Gas::quantile_median_mae::4efb76a1d8dc,comPrices 2050 Blast Furnace Gas,comPrices,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTR02_01::quantile_median_mae::f7003e0f1dc8,techUseNet 2050 LTR02_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTR01_03::quantile_median_mae::ce3d2a558c00,techUseNet 2050 LTR01_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTR01_02::quantile_median_mae::8701554290f7,techUseNet 2050 LTR01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTR01_01::quantile_median_mae::921fe5b0f3b1,techUseNet 2050 LTR01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTN01_07::quantile_median_mae::9061c2ec6abe,techUseNet 2050 LTN01_07,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTN01_05::quantile_median_mae::6ad4c7b01037,techUseNet 2050 LTN01_05,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTN01_04::quantile_median_mae::aab2110ae271,techUseNet 2050 LTN01_04,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTN01_03::quantile_median_mae::69eaca069542,techUseNet 2050 LTN01_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 LTN01_02::quantile_median_mae::d51b41b7b4eb,techUseNet 2050 LTN01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ION01_03::quantile_median_mae::925165e8f715,techUseNet 2050 ION01_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+comPrices 2050 Other Oil Products::quantile_median_mae::e4e4c1aa6f17,comPrices 2050 Other Oil Products,comPrices,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+comPrices 2050 Natural Gas LD::quantile_median_mae::26441f092444,comPrices 2050 Natural Gas LD,comPrices,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+comPrices 2050 Naphtha::quantile_median_mae::df747a31b94a,comPrices 2050 Naphtha,comPrices,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+comPrices 2050 Manure::quantile_median_mae::af8f3a7895f6,comPrices 2050 Manure,comPrices,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+comPrices 2050 LPG::quantile_median_mae::4f2ced672a49,comPrices 2050 LPG,comPrices,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ION01_02::quantile_median_mae::30b52b906d53,techUseNet 2050 ION01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ION01_01::quantile_median_mae::2ef98783cc60,techUseNet 2050 ION01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IOC01_03::quantile_median_mae::a20a4dc366ba,techUseNet 2050 IOC01_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IOC01_02::quantile_median_mae::d0575a9a5867,techUseNet 2050 IOC01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IOC01_01::quantile_median_mae::64f2e94bff9c,techUseNet 2050 IOC01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IMM01_03::quantile_median_mae::911a49470170,techUseNet 2050 IMM01_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IMM01_01::quantile_median_mae::48e672eb38c9,techUseNet 2050 IMM01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IGS01_03::quantile_median_mae::c0fb40bcbb92,techUseNet 2050 IGS01_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IGS01_02::quantile_median_mae::0190ffe2173b,techUseNet 2050 IGS01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IGS01_01::quantile_median_mae::4a26e78d81cb,techUseNet 2050 IGS01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICS01_02::quantile_median_mae::df1cc6a57b5b,techUseNet 2050 ICS01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICS01_01::quantile_median_mae::2438c7825e08,techUseNet 2050 ICS01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_42::quantile_median_mae::1f33888bf259,techUseNet 2050 ICH01_42,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_41::quantile_median_mae::4b617603f6bc,techUseNet 2050 ICH01_41,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_39::quantile_median_mae::4e6c41239097,techUseNet 2050 ICH01_39,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Amm01_05::quantile_median_mae::140e79b6ce57,techStocks 2050 Amm01_05,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Amm01_02::quantile_median_mae::24acca36c00a,techStocks 2050 Amm01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Agr04_02::quantile_median_mae::da280ccb353c,techStocks 2050 Agr04_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Agr04_01::quantile_median_mae::cafce6dc1547,techStocks 2050 Agr04_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+comPrices 2050 Vegetable Oil::quantile_median_mae::535e7e2afd03,comPrices 2050 Vegetable Oil,comPrices,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+comPrices 2050 Road Fuel::quantile_median_mae::3451e0e8370e,comPrices 2050 Road Fuel,comPrices,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_38::quantile_median_mae::d7443f7402c8,techUseNet 2050 ICH01_38,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_17::quantile_median_mae::f8c58d41e897,techUseNet 2050 ICH01_17,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_16::quantile_median_mae::738c3f506fac,techUseNet 2050 ICH01_16,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_14::quantile_median_mae::12eec9b6246e,techUseNet 2050 ICH01_14,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_12::quantile_median_mae::2c6b35da872a,techUseNet 2050 ICH01_12,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_07::quantile_median_mae::70a847178aa2,techUseNet 2050 ICH01_07,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_06::quantile_median_mae::fa90772be29b,techUseNet 2050 ICH01_06,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_05::quantile_median_mae::8d1cc4974fe8,techUseNet 2050 ICH01_05,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_04::quantile_median_mae::59b102d6eb22,techUseNet 2050 ICH01_04,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_03::quantile_median_mae::f2faaf878aeb,techUseNet 2050 ICH01_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 FHI01_02::quantile_median_mae::3c2d4a6db5dd,techStocks 2050 FHI01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Emi01_03::quantile_median_mae::4d68dcd81c93,techStocks 2050 Emi01_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Emi01_02::quantile_median_mae::ae00abd36a7c,techStocks 2050 Emi01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 EPR01_04::quantile_median_mae::0b41d79e3cca,techStocks 2050 EPR01_04,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Amm01_08::quantile_median_mae::f41b7cd1a202,techStocks 2050 Amm01_08,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_02::quantile_median_mae::6b0d7f9769de,techUseNet 2050 ICH01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 ICH01_01::quantile_median_mae::d1d05c6c0605,techUseNet 2050 ICH01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IBM01_15::quantile_median_mae::07e707e9ba1c,techUseNet 2050 IBM01_15,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IBM01_11::quantile_median_mae::41f7438c8d03,techUseNet 2050 IBM01_11,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IBM01_10::quantile_median_mae::9ca1d49b23fb,techUseNet 2050 IBM01_10,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IBM01_09::quantile_median_mae::ee8c015b06f1,techUseNet 2050 IBM01_09,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IBM01_08::quantile_median_mae::ebac6d826b44,techUseNet 2050 IBM01_08,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IBM01_07::quantile_median_mae::798ee9b97f2c,techUseNet 2050 IBM01_07,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 IBM01_06::quantile_median_mae::68ba161abb50,techUseNet 2050 IBM01_06,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Hyd04_02::quantile_median_mae::e142dc224cd2,techUseNet 2050 Hyd04_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Gas01_04::quantile_median_mae::cb404861e75b,techStocks 2050 Gas01_04,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 FHI01_06::quantile_median_mae::0b3baf38543f,techStocks 2050 FHI01_06,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 FHI01_05::quantile_median_mae::4c1e673cc815,techStocks 2050 FHI01_05,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 FHI01_04::quantile_median_mae::ff5451a9a0e5,techStocks 2050 FHI01_04,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Hyd04_01::quantile_median_mae::5a5a736b0839,techUseNet 2050 Hyd04_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Hyd03_01::quantile_median_mae::5df9f3e8227b,techUseNet 2050 Hyd03_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Hyd01_06::quantile_median_mae::8ff956774315,techUseNet 2050 Hyd01_06,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Hyd01_04::quantile_median_mae::9860f0a9deee,techUseNet 2050 Hyd01_04,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Hyd01_01::quantile_median_mae::9bcad472e5e5,techUseNet 2050 Hyd01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 HTI01_17::quantile_median_mae::9899f5e92fae,techUseNet 2050 HTI01_17,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 HTI01_16::quantile_median_mae::a75e58195616,techUseNet 2050 HTI01_16,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 HTI01_15::quantile_median_mae::0afbcdbc6f09,techUseNet 2050 HTI01_15,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 HTI01_10::quantile_median_mae::ab25f1549c6d,techUseNet 2050 HTI01_10,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 HTI01_07::quantile_median_mae::342e32233be7,techStocks 2050 HTI01_07,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 HTI01_02::quantile_median_mae::69e7e76104f0,techStocks 2050 HTI01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Gas05_01::quantile_median_mae::d028a6749848,techStocks 2050 Gas05_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Gas04_01::quantile_median_mae::ac3feb1483d1,techStocks 2050 Gas04_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Gas03_01::quantile_median_mae::06eeb0e63805,techStocks 2050 Gas03_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 HTI01_08::quantile_median_mae::c8875ef70454,techUseNet 2050 HTI01_08,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 HTI01_07::quantile_median_mae::ed4f1026f3d6,techUseNet 2050 HTI01_07,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 HTI01_02::quantile_median_mae::071b4b431a44,techUseNet 2050 HTI01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Gas06_01::quantile_median_mae::84433a875892,techUseNet 2050 Gas06_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Gas05_01::quantile_median_mae::2e637cbf5fe9,techUseNet 2050 Gas05_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Gas04_01::quantile_median_mae::ac3feb1483d1,techUseNet 2050 Gas04_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Gas03_01::quantile_median_mae::1ff8c4e14161,techUseNet 2050 Gas03_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Gas01_04::quantile_median_mae::0acb504ee79a,techUseNet 2050 Gas01_04,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 FHI01_06::quantile_median_mae::0b3baf38543f,techUseNet 2050 FHI01_06,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 FHI01_05::quantile_median_mae::4c1e673cc815,techUseNet 2050 FHI01_05,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 FHI01_04::quantile_median_mae::ff5451a9a0e5,techUseNet 2050 FHI01_04,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 FHI01_02::quantile_median_mae::3c2d4a6db5dd,techUseNet 2050 FHI01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Emi01_03::quantile_median_mae::4d68dcd81c93,techUseNet 2050 Emi01_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 HTI01_17::quantile_median_mae::9c2d0141b91e,techStocks 2050 HTI01_17,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 HTI01_16::quantile_median_mae::3a91056ac7cf,techStocks 2050 HTI01_16,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 HTI01_15::quantile_median_mae::f3c201d28320,techStocks 2050 HTI01_15,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 HTI01_10::quantile_median_mae::94a65d7f8717,techStocks 2050 HTI01_10,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 HTI01_08::quantile_median_mae::8aca91cc9cc3,techStocks 2050 HTI01_08,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Emi01_02::quantile_median_mae::ae00abd36a7c,techUseNet 2050 Emi01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 EPR01_04::quantile_median_mae::cb8199a1534f,techUseNet 2050 EPR01_04,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 EPR01_01::quantile_median_mae::c6cbe6e52f03,techUseNet 2050 EPR01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 EPO01_01::quantile_median_mae::04edbe347826,techUseNet 2050 EPO01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 EPM01_01::quantile_median_mae::9b224b33164c,techUseNet 2050 EPM01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 EPF01_02::quantile_median_mae::f62031b29396,techUseNet 2050 EPF01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 EPF01_01::quantile_median_mae::0585602d0f14,techUseNet 2050 EPF01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 EPB01_11::quantile_median_mae::937d1117b1e5,techUseNet 2050 EPB01_11,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 EPB01_10::quantile_median_mae::4466f398c30c,techUseNet 2050 EPB01_10,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 EPB01_07::quantile_median_mae::d7261b1463f0,techUseNet 2050 EPB01_07,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 EPB01_05::quantile_median_mae::677ec6124331,techUseNet 2050 EPB01_05,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Hyd04_02::quantile_median_mae::8e5a1ef18626,techStocks 2050 Hyd04_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Hyd01_06::quantile_median_mae::8e24173fd4c4,techStocks 2050 Hyd01_06,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Hyd01_04::quantile_median_mae::cb1ac9875f07,techStocks 2050 Hyd01_04,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Hyd01_01::quantile_median_mae::9bcad472e5e5,techStocks 2050 Hyd01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 EPB01_01::quantile_median_mae::478123b99b64,techUseNet 2050 EPB01_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Bio01_03::quantile_median_mae::677ec6124331,techUseNet 2050 Bio01_03,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Amm01_08::quantile_median_mae::47be54f392a5,techUseNet 2050 Amm01_08,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Amm01_07::quantile_median_mae::1219d79ea242,techUseNet 2050 Amm01_07,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Amm01_05::quantile_median_mae::140e79b6ce57,techUseNet 2050 Amm01_05,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Amm01_02::quantile_median_mae::24acca36c00a,techUseNet 2050 Amm01_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Agr05_01::quantile_median_mae::195ae861f342,techUseNet 2050 Agr05_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Agr04_02::quantile_median_mae::da280ccb353c,techUseNet 2050 Agr04_02,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Agr04_01::quantile_median_mae::cafce6dc1547,techUseNet 2050 Agr04_01,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 neE02_20::quantile_median_mae::2ee37e664ad0,techStocks 2050 neE02_20,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 neE02_17::quantile_median_mae::47092c72d782,techStocks 2050 neE02_17,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 neE02_12::quantile_median_mae::69aadaa3359f,techStocks 2050 neE02_12,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 neE02_10::quantile_median_mae::f87d44ab68b6,techStocks 2050 neE02_10,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 neE02_09::quantile_median_mae::84833d2b8663,techStocks 2050 neE02_09,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IBM01_15::quantile_median_mae::07e707e9ba1c,techStocks 2050 IBM01_15,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IBM01_10::quantile_median_mae::8ff3e42c19af,techStocks 2050 IBM01_10,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IBM01_09::quantile_median_mae::ee8c015b06f1,techStocks 2050 IBM01_09,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IBM01_08::quantile_median_mae::ebac6d826b44,techStocks 2050 IBM01_08,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IBM01_07::quantile_median_mae::798ee9b97f2c,techStocks 2050 IBM01_07,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IBM01_06::quantile_median_mae::68ba161abb50,techStocks 2050 IBM01_06,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TRH01_08::quantile_median_mae::50fdbdaa0faf,techStocks 2050 TRH01_08,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TRH01_06::quantile_median_mae::0db043f9ed06,techStocks 2050 TRH01_06,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TRH01_02::quantile_median_mae::8ded2d3b9919,techStocks 2050 TRH01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TRB01_07::quantile_median_mae::2de57e78c22b,techStocks 2050 TRB01_07,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TRB01_06::quantile_median_mae::82265cb239ba,techStocks 2050 TRB01_06,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TRB01_01::quantile_median_mae::06e19d6375db,techStocks 2050 TRB01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TOT01_02::quantile_median_mae::175800bf880e,techStocks 2050 TOT01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ICH01_05::quantile_median_mae::8d7e9e4a9623,techStocks 2050 ICH01_05,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ICH01_04::quantile_median_mae::59b102d6eb22,techStocks 2050 ICH01_04,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ICH01_03::quantile_median_mae::f2faaf878aeb,techStocks 2050 ICH01_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ICH01_02::quantile_median_mae::6b0d7f9769de,techStocks 2050 ICH01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ICH01_01::quantile_median_mae::d1d05c6c0605,techStocks 2050 ICH01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TOT01_01::quantile_median_mae::82a0187f0048,techStocks 2050 TOT01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TNI01_07::quantile_median_mae::9d7c99db525c,techStocks 2050 TNI01_07,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TNI01_06::quantile_median_mae::167a55885e05,techStocks 2050 TNI01_06,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TNI01_03::quantile_median_mae::d938fe4f1503,techStocks 2050 TNI01_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TNI01_01::quantile_median_mae::8f728f72c3ad,techStocks 2050 TNI01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TNB01_06::quantile_median_mae::4e8cf831398f,techStocks 2050 TNB01_06,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TNB01_04::quantile_median_mae::3b8ae6d05c7b,techStocks 2050 TNB01_04,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TNB01_03::quantile_median_mae::2e978cafc712,techStocks 2050 TNB01_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TNB01_02::quantile_median_mae::448cfe75bdaa,techStocks 2050 TNB01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TNB01_01::quantile_median_mae::85394dfc7e8a,techStocks 2050 TNB01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TAI01_05::quantile_median_mae::fcbc46520f53,techStocks 2050 TAI01_05,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 TAI01_01::quantile_median_mae::4e7532770f79,techStocks 2050 TAI01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ICL01_01::quantile_median_mae::6aab2baf3cba,techStocks 2050 ICL01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ICH01_42::quantile_median_mae::1f33888bf259,techStocks 2050 ICH01_42,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ICH01_41::quantile_median_mae::4b617603f6bc,techStocks 2050 ICH01_41,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ICH01_38::quantile_median_mae::d7443f7402c8,techStocks 2050 ICH01_38,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ICH01_14::quantile_median_mae::12eec9b6246e,techStocks 2050 ICH01_14,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ICH01_11::quantile_median_mae::61ff8e931aee,techStocks 2050 ICH01_11,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Ser02_05::quantile_median_mae::35c2d8754a22,techStocks 2050 Ser02_05,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Ser02_03::quantile_median_mae::c830c81e8549,techStocks 2050 Ser02_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Ser02_02::quantile_median_mae::b29520c33912,techStocks 2050 Ser02_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Ser01_01::quantile_median_mae::ceb324e4e3c8,techStocks 2050 Ser01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Res04_05::quantile_median_mae::72eb4b6c0ea4,techStocks 2050 Res04_05,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Res04_04::quantile_median_mae::d2e1c59375d6,techStocks 2050 Res04_04,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Res04_03::quantile_median_mae::828867b49b1e,techStocks 2050 Res04_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Res03_05::quantile_median_mae::85b063407c4e,techStocks 2050 Res03_05,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Res02_05::quantile_median_mae::b402c5254ef2,techStocks 2050 Res02_05,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 Res01_01::quantile_median_mae::012e97356913,techStocks 2050 Res01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 RFS04_02::quantile_median_mae::172003224327,techStocks 2050 RFS04_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 RFS04_01::quantile_median_mae::934c14b77b3b,techStocks 2050 RFS04_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 RFS03_05::quantile_median_mae::27955f02d20b,techStocks 2050 RFS03_05,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 RFS03_04::quantile_median_mae::46eae1520e15,techStocks 2050 RFS03_04,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IGS01_01::quantile_median_mae::4a26e78d81cb,techStocks 2050 IGS01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IFH01_02::quantile_median_mae::d7117b74801c,techStocks 2050 IFH01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IFG01_02::quantile_median_mae::db9b4811d567,techStocks 2050 IFG01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ICS01_02::quantile_median_mae::df1cc6a57b5b,techStocks 2050 ICS01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ICS01_01::quantile_median_mae::2438c7825e08,techStocks 2050 ICS01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 RFS03_02::quantile_median_mae::e2eb865b54c3,techStocks 2050 RFS03_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 RFS03_01::quantile_median_mae::2b8dd565780f,techStocks 2050 RFS03_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 RFS02_04::quantile_median_mae::da61db3d5eb7,techStocks 2050 RFS02_04,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 RFS01_01::quantile_median_mae::adf0ab76cd33,techStocks 2050 RFS01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 RFP03_01::quantile_median_mae::24c3b74942d6,techStocks 2050 RFP03_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 RFB03_03::quantile_median_mae::07796df0c592,techStocks 2050 RFB03_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 RFB03_01::quantile_median_mae::326fe055f9c6,techStocks 2050 RFB03_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 RFB02_02::quantile_median_mae::0f2f52c7cd4c,techStocks 2050 RFB02_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PNL04_01::quantile_median_mae::a9fa0468172f,techStocks 2050 PNL04_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PNL03_04::quantile_median_mae::06baac2883e6,techStocks 2050 PNL03_04,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PNL03_03::quantile_median_mae::a6a8fb35948d,techStocks 2050 PNL03_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IOC01_01::quantile_median_mae::64f2e94bff9c,techStocks 2050 IOC01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IMM01_03::quantile_median_mae::911a49470170,techStocks 2050 IMM01_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IMM01_01::quantile_median_mae::48e672eb38c9,techStocks 2050 IMM01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IGS01_03::quantile_median_mae::c0fb40bcbb92,techStocks 2050 IGS01_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IGS01_02::quantile_median_mae::0190ffe2173b,techStocks 2050 IGS01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PNL03_02::quantile_median_mae::f36dc194beab,techStocks 2050 PNL03_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PNL01_18::quantile_median_mae::3f5c875496ad,techStocks 2050 PNL01_18,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PNL01_14::quantile_median_mae::20534b848b25,techStocks 2050 PNL01_14,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PNL01_13::quantile_median_mae::ec105a0414d8,techStocks 2050 PNL01_13,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PNL01_12::quantile_median_mae::081dc7649925,techStocks 2050 PNL01_12,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ION01_02::quantile_median_mae::30b52b906d53,techStocks 2050 ION01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ION01_01::quantile_median_mae::2ef98783cc60,techStocks 2050 ION01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IOC01_03::quantile_median_mae::a20a4dc366ba,techStocks 2050 IOC01_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 IOC01_02::quantile_median_mae::d0575a9a5867,techStocks 2050 IOC01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PNL01_11::quantile_median_mae::5db5c0323647,techStocks 2050 PNL01_11,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PNL01_10::quantile_median_mae::8f7e3b336fb0,techStocks 2050 PNL01_10,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PNL01_08::quantile_median_mae::fa9ffec784b8,techStocks 2050 PNL01_08,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PNL01_06::quantile_median_mae::47adac734225,techStocks 2050 PNL01_06,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PNL01_04::quantile_median_mae::507e19a060f8,techStocks 2050 PNL01_04,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PNL01_03::quantile_median_mae::794fcf2b2bc9,techStocks 2050 PNL01_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 PEU01_03::quantile_median_mae::a9fa0468172f,techStocks 2050 PEU01_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 LTS01_10::quantile_median_mae::afbc62760daf,techStocks 2050 LTS01_10,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 LTS01_06::quantile_median_mae::e33642d97dc5,techStocks 2050 LTS01_06,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 LTS01_03::quantile_median_mae::2f8d8112a5d7,techStocks 2050 LTS01_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 LTR02_04::quantile_median_mae::68023a00daf9,techStocks 2050 LTR02_04,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 LTR01_03::quantile_median_mae::758c26c23d4a,techStocks 2050 LTR01_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 LTR01_02::quantile_median_mae::a3cb2ad6c856,techStocks 2050 LTR01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 LTR01_01::quantile_median_mae::a0dafa762a1d,techStocks 2050 LTR01_01,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 LTN01_07::quantile_median_mae::f288c59193bb,techStocks 2050 LTN01_07,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 LTN01_06::quantile_median_mae::84c2febbe3cb,techStocks 2050 LTN01_06,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 LTN01_04::quantile_median_mae::f307c07df863,techStocks 2050 LTN01_04,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 LTN01_03::quantile_median_mae::d893848bdb20,techStocks 2050 LTN01_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 LTN01_02::quantile_median_mae::126f831daadc,techStocks 2050 LTN01_02,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techStocks 2050 ION01_03::quantile_median_mae::925165e8f715,techStocks 2050 ION01_03,techStocks,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 neE02_10::quantile_median_mae::f87d44ab68b6,techUseNet 2050 neE02_10,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 neE02_09::quantile_median_mae::84833d2b8663,techUseNet 2050 neE02_09,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TRH01_08::quantile_median_mae::2c8b0ded86ec,techUseNet 2050 TRH01_08,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 TRH01_06::quantile_median_mae::72bf5930d115,techUseNet 2050 TRH01_06,techUseNet,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Carrier_share 2050 Nuclear::quantile_median_mae::61436f46de66,Electricity capacity_Carrier_share 2050 Nuclear,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Carrier_share 2050 Hydrogen::quantile_median_mae::d29c0c3ff58d,Electricity capacity_Carrier_share 2050 Hydrogen,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Carrier_share 2050 Hydro::quantile_median_mae::91a7ac33c63c,Electricity capacity_Carrier_share 2050 Hydro,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Carrier_share 2050 Gas::quantile_median_mae::f29ba19727cf,Electricity capacity_Carrier_share 2050 Gas,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+Electricity capacity_Carrier_share 2050 Biomass::quantile_median_mae::80b8e36406cf,Electricity capacity_Carrier_share 2050 Biomass,other,quantile_median,quantile_median_mae,7931,,quantile/regressor,9517.199999999999
+techUseNet 2050 Hyd04_01::reg_rmse::9107a22adf19,techUseNet 2050 Hyd04_01,techUseNet,direct_reg,reg_rmse,7931,,direct/regressor,7931.0
+techUseNet 2050 PNL01_07::reg_rmse::be2ea439aea6,techUseNet 2050 PNL01_07,techUseNet,direct_reg,reg_rmse,7931,,direct/regressor,7931.0
+techUseNet 2050 ICH01_06::reg_rmse::e3c93b931b72,techUseNet 2050 ICH01_06,techUseNet,direct_reg,reg_rmse,7931,,direct/regressor,7931.0
+techUseNet 2050 PNL01_04::reg_rmse::1a54d0993bc9,techUseNet 2050 PNL01_04,techUseNet,direct_reg,reg_rmse,7931,,direct/regressor,7931.0
+techUseNet 2050 LTS01_08::reg_rmse::abe7472e712c,techUseNet 2050 LTS01_08,techUseNet,direct_reg,reg_rmse,7931,,direct/regressor,7931.0
+techUseNet 2050 Agr05_01::reg_rmse::c0212d60cc3e,techUseNet 2050 Agr05_01,techUseNet,direct_reg,reg_rmse,7931,,direct/regressor,7931.0
+techUseNet 2050 RFS03_03::reg_rmse::1f06e2895a1c,techUseNet 2050 RFS03_03,techUseNet,direct_reg,reg_rmse,7931,,direct/regressor,7931.0
+techUseNet 2050 neE02_09::reg_rmse::c691b460fb44,techUseNet 2050 neE02_09,techUseNet,hurdle_reg,reg_rmse,7930,,hurdle/regressor,7930.0
+techStocks 2050 neE02_09::reg_rmse::c691b460fb44,techStocks 2050 neE02_09,techStocks,hurdle_reg,reg_rmse,7930,,hurdle/regressor,7930.0
+techUseNet 2050 LTS01_03::reg_rmse::8e73d4968f23,techUseNet 2050 LTS01_03,techUseNet,hurdle_reg,reg_rmse,7929,,hurdle/regressor,7929.0
+techStocks 2050 LTS01_03::reg_rmse::9d02af52daa3,techStocks 2050 LTS01_03,techStocks,hurdle_reg,reg_rmse,7929,,hurdle/regressor,7929.0
+techUseNet 2050 LTN01_05::reg_rmse::f158665b6f7c,techUseNet 2050 LTN01_05,techUseNet,hurdle_reg,reg_rmse,7929,,hurdle/regressor,7929.0
+techStocks 2050 IGS01_02::reg_rmse::a43e6c7bb129,techStocks 2050 IGS01_02,techStocks,hurdle_reg,reg_rmse,7925,,hurdle/regressor,7925.0
+techUseNet 2050 IGS01_02::reg_rmse::a43e6c7bb129,techUseNet 2050 IGS01_02,techUseNet,hurdle_reg,reg_rmse,7925,,hurdle/regressor,7925.0
+techUseNet 2050 EPB01_01::reg_rmse::ea72e388f5e2,techUseNet 2050 EPB01_01,techUseNet,hurdle_reg,reg_rmse,7925,,hurdle/regressor,7925.0
+techUseNet 2050 TRH01_06::reg_rmse::1ea1838b6c12,techUseNet 2050 TRH01_06,techUseNet,hurdle_reg,reg_rmse,7921,,hurdle/regressor,7921.0
+techStocks 2050 TRH01_06::reg_rmse::f70166a2d6a8,techStocks 2050 TRH01_06,techStocks,hurdle_reg,reg_rmse,7921,,hurdle/regressor,7921.0
+techStocks 2050 TRB01_06::reg_rmse::df5ab32dae20,techStocks 2050 TRB01_06,techStocks,hurdle_reg,reg_rmse,7919,,hurdle/regressor,7919.0
+techUseNet 2050 TRB01_06::reg_rmse::e2a07e217aaa,techUseNet 2050 TRB01_06,techUseNet,hurdle_reg,reg_rmse,7919,,hurdle/regressor,7919.0
+comPrices 2050 Kerosene::reg_rmse::a5b7aeca6bbd,comPrices 2050 Kerosene,comPrices,hurdle_reg,reg_rmse,7918,,hurdle/regressor,7918.0
+techUseNet 2050 ICS01_01::reg_rmse::32e62ab2fdb6,techUseNet 2050 ICS01_01,techUseNet,hurdle_reg,reg_rmse,7902,,hurdle/regressor,7902.0
+techStocks 2050 ICS01_01::reg_rmse::32e62ab2fdb6,techStocks 2050 ICS01_01,techStocks,hurdle_reg,reg_rmse,7902,,hurdle/regressor,7902.0
+Hydrogen Imports 2050::reg_rmse::a19c20026754,Hydrogen Imports 2050,other,hurdle_reg,reg_rmse,7900,,hurdle/regressor,7900.0
+techUseNet 2050 Hyd03_01::reg_rmse::a19c20026754,techUseNet 2050 Hyd03_01,techUseNet,hurdle_reg,reg_rmse,7900,,hurdle/regressor,7900.0
+comPrices 2050 Butadiene production - Chemical Industry::reg_rmse::ed4122e79c36,comPrices 2050 Butadiene production - Chemical Industry,comPrices,hurdle_reg,reg_rmse,7891,,hurdle/regressor,7891.0
+techUseNet 2050 RFB03_04::reg_rmse::1e7a664f52e3,techUseNet 2050 RFB03_04,techUseNet,hurdle_reg,reg_rmse,7890,,hurdle/regressor,7890.0
+BioFuel Imports 2050::reg_rmse::1e7a664f52e3,BioFuel Imports 2050,other,hurdle_reg,reg_rmse,7890,,hurdle/regressor,7890.0
+techUseNet 2050 ICH01_41::reg_rmse::abbcfdb11470,techUseNet 2050 ICH01_41,techUseNet,hurdle_reg,reg_rmse,7890,,hurdle/regressor,7890.0
+techStocks 2050 ICH01_41::reg_rmse::abbcfdb11470,techStocks 2050 ICH01_41,techStocks,hurdle_reg,reg_rmse,7890,,hurdle/regressor,7890.0
+comPrices 2050 BTX aromatics production - Chemical Industry::reg_rmse::21a29bfec3b4,comPrices 2050 BTX aromatics production - Chemical Industry,comPrices,classreg_reg,reg_rmse,7868,,classreg/regressor,7868.0
+Electricity generation_Dispatch_sum 2050 Dispatch::reg_rmse::d929d90dcd4e,Electricity generation_Dispatch_sum 2050 Dispatch,other,hurdle_reg,reg_rmse,7845,,hurdle/regressor,7845.0
+Electricity capacity_Dispatch_sum 2050 Dispatch::reg_rmse::36ff8300a5cb,Electricity capacity_Dispatch_sum 2050 Dispatch,other,hurdle_reg,reg_rmse,7845,,hurdle/regressor,7845.0
+Electricity capacity_Dispatch_share 2050 Dispatch::reg_rmse::7151956c71cb,Electricity capacity_Dispatch_share 2050 Dispatch,other,hurdle_reg,reg_rmse,7845,,hurdle/regressor,7845.0
+Electricity generation_Dispatch_share 2050 Dispatch::reg_rmse::3a83f7817a61,Electricity generation_Dispatch_share 2050 Dispatch,other,hurdle_reg,reg_rmse,7845,,hurdle/regressor,7845.0
+techStocks 2050 TNB01_04::reg_rmse::c9fa98ab2c08,techStocks 2050 TNB01_04,techStocks,hurdle_reg,reg_rmse,7842,,hurdle/regressor,7842.0
+techUseNet 2050 TNB01_04::reg_rmse::63d27fcab25c,techUseNet 2050 TNB01_04,techUseNet,hurdle_reg,reg_rmse,7842,,hurdle/regressor,7842.0
+techUseNet 2050 LTR02_04::reg_rmse::c7d58f7c940c,techUseNet 2050 LTR02_04,techUseNet,hurdle_reg,reg_rmse,7693,,hurdle/regressor,7693.0
+techStocks 2050 LTR02_04::reg_rmse::72ae581c78a1,techStocks 2050 LTR02_04,techStocks,hurdle_reg,reg_rmse,7693,,hurdle/regressor,7693.0
+techUseNet 2050 Amm01_07::reg_rmse::781f2d33ab06,techUseNet 2050 Amm01_07,techUseNet,hurdle_reg,reg_rmse,7656,,hurdle/regressor,7656.0
+techUseNet 2050 ICH01_39::reg_rmse::952fc6911f53,techUseNet 2050 ICH01_39,techUseNet,hurdle_reg,reg_rmse,7612,,hurdle/regressor,7612.0
+Electricity capacity_Fossil_sum 2050 Fossil::reg_rmse::b6d8d51ee22c,Electricity capacity_Fossil_sum 2050 Fossil,other,hurdle_reg,reg_rmse,7594,,hurdle/regressor,7594.0
+Electricity generation_Carrier_sum 2050 Gas::reg_rmse::a422aff4b88d,Electricity generation_Carrier_sum 2050 Gas,other,hurdle_reg,reg_rmse,7594,,hurdle/regressor,7594.0
+Electricity capacity_Carrier_sum 2050 Gas::reg_rmse::fd39fb8518e9,Electricity capacity_Carrier_sum 2050 Gas,other,hurdle_reg,reg_rmse,7594,,hurdle/regressor,7594.0
+Electricity generation_Fossil_sum 2050 Fossil::reg_rmse::a422aff4b88d,Electricity generation_Fossil_sum 2050 Fossil,other,hurdle_reg,reg_rmse,7594,,hurdle/regressor,7594.0
+Electricity generation_Carrier_share 2050 Gas::reg_rmse::10ae7bc1a327,Electricity generation_Carrier_share 2050 Gas,other,hurdle_reg,reg_rmse,7593,,hurdle/regressor,7593.0
+Electricity generation_Fossil_share 2050 Fossil::reg_rmse::10ae7bc1a327,Electricity generation_Fossil_share 2050 Fossil,other,hurdle_reg,reg_rmse,7593,,hurdle/regressor,7593.0
+Electricity capacity_Fossil_share 2050 Fossil::reg_rmse::c4cb3ef59878,Electricity capacity_Fossil_share 2050 Fossil,other,hurdle_reg,reg_rmse,7593,,hurdle/regressor,7593.0
+Electricity capacity_Carrier_share 2050 Gas::reg_rmse::c4cb3ef59878,Electricity capacity_Carrier_share 2050 Gas,other,hurdle_reg,reg_rmse,7593,,hurdle/regressor,7593.0
+techUseNet 2050 PNL01_03::reg_rmse::47187851a669,techUseNet 2050 PNL01_03,techUseNet,hurdle_reg,reg_rmse,7590,,hurdle/regressor,7590.0
+techStocks 2050 PNL01_03::reg_rmse::bd7c4a5c0f4b,techStocks 2050 PNL01_03,techStocks,hurdle_reg,reg_rmse,7590,,hurdle/regressor,7590.0
+comPrices 2050 LPG::reg_rmse::1d418c3e32bd,comPrices 2050 LPG,comPrices,hurdle_reg,reg_rmse,7582,,hurdle/regressor,7582.0
+techUseNet 2050 RFP04_01::reg_rmse::b5e238b78d2e,techUseNet 2050 RFP04_01,techUseNet,hurdle_reg,reg_rmse,7334,,hurdle/regressor,7334.0
+techUseNet 2050 ICH01_17::reg_rmse::44febd045039,techUseNet 2050 ICH01_17,techUseNet,hurdle_reg,reg_rmse,7247,,hurdle/regressor,7247.0
+techUseNet 2050 RFB02_02::reg_rmse::b5920f01e81e,techUseNet 2050 RFB02_02,techUseNet,hurdle_reg,reg_rmse,7118,,hurdle/regressor,7118.0
+techStocks 2050 RFB02_02::reg_rmse::b5920f01e81e,techStocks 2050 RFB02_02,techStocks,hurdle_reg,reg_rmse,7118,,hurdle/regressor,7118.0
+techUseNet 2050 RFP01_01::reg_rmse::04aebcaede20,techUseNet 2050 RFP01_01,techUseNet,hurdle_reg,reg_rmse,7114,,hurdle/regressor,7114.0
+techUseNet 2050 IOC01_02::reg_rmse::57fe4e7a9687,techUseNet 2050 IOC01_02,techUseNet,hurdle_reg,reg_rmse,7088,,hurdle/regressor,7088.0
+techStocks 2050 IOC01_02::reg_rmse::57fe4e7a9687,techStocks 2050 IOC01_02,techStocks,hurdle_reg,reg_rmse,7088,,hurdle/regressor,7088.0
+techUseNet 2050 ICH01_38::reg_rmse::ebd34b8505f4,techUseNet 2050 ICH01_38,techUseNet,hurdle_reg,reg_rmse,6594,,hurdle/regressor,6594.0
+techStocks 2050 ICH01_38::reg_rmse::ebd34b8505f4,techStocks 2050 ICH01_38,techStocks,hurdle_reg,reg_rmse,6594,,hurdle/regressor,6594.0
+comPrices 2050 Road Fuel::reg_rmse::5e342d8121b5,comPrices 2050 Road Fuel,comPrices,hurdle_reg,reg_rmse,6583,,hurdle/regressor,6583.0
+techStocks 2050 Ser02_03::reg_rmse::5ccfe55c6d45,techStocks 2050 Ser02_03,techStocks,hurdle_reg,reg_rmse,6496,,hurdle/regressor,6496.0
+techUseNet 2050 Ser02_03::reg_rmse::5ccfe55c6d45,techUseNet 2050 Ser02_03,techUseNet,hurdle_reg,reg_rmse,6496,,hurdle/regressor,6496.0
+techStocks 2050 Amm01_08::reg_rmse::6131b5053fcd,techStocks 2050 Amm01_08,techStocks,hurdle_reg,reg_rmse,6443,,hurdle/regressor,6443.0
+techUseNet 2050 Amm01_08::reg_rmse::1d97fa266e6a,techUseNet 2050 Amm01_08,techUseNet,hurdle_reg,reg_rmse,6443,,hurdle/regressor,6443.0
+techStocks 2050 ICH01_42::reg_rmse::570e5e201e5e,techStocks 2050 ICH01_42,techStocks,hurdle_reg,reg_rmse,6263,,hurdle/regressor,6263.0
+techUseNet 2050 ICH01_42::reg_rmse::570e5e201e5e,techUseNet 2050 ICH01_42,techUseNet,hurdle_reg,reg_rmse,6263,,hurdle/regressor,6263.0
+techStocks 2050 PNL03_03::reg_rmse::0918959903be,techStocks 2050 PNL03_03,techStocks,hurdle_reg,reg_rmse,6254,,hurdle/regressor,6254.0
+techStocks 2050 Emi01_02::reg_rmse::269450d39c48,techStocks 2050 Emi01_02,techStocks,hurdle_reg,reg_rmse,6111,,hurdle/regressor,6111.0
+techUseNet 2050 Emi01_02::reg_rmse::269450d39c48,techUseNet 2050 Emi01_02,techUseNet,hurdle_reg,reg_rmse,6111,,hurdle/regressor,6111.0
+techStocks 2050 IBM01_06::reg_rmse::e16784980d38,techStocks 2050 IBM01_06,techStocks,hurdle_reg,reg_rmse,5826,,hurdle/regressor,5826.0
+techUseNet 2050 IBM01_06::reg_rmse::e16784980d38,techUseNet 2050 IBM01_06,techUseNet,hurdle_reg,reg_rmse,5826,,hurdle/regressor,5826.0
+techUseNet 2050 EPB01_10::reg_rmse::53dcd2f06edd,techUseNet 2050 EPB01_10,techUseNet,hurdle_reg,reg_rmse,5760,,hurdle/regressor,5760.0
+techStocks 2050 TNB01_02::reg_rmse::90094d0e14bf,techStocks 2050 TNB01_02,techStocks,hurdle_reg,reg_rmse,5728,,hurdle/regressor,5728.0
+techUseNet 2050 TNB01_02::reg_rmse::7549a82d025a,techUseNet 2050 TNB01_02,techUseNet,hurdle_reg,reg_rmse,5728,,hurdle/regressor,5728.0
+Hydrogen Production 2050::reg_rmse::37e30499b06b,Hydrogen Production 2050,other,hurdle_reg,reg_rmse,5657,,hurdle/regressor,5657.0
+techStocks 2050 LTR01_03::reg_rmse::5acf6ee5af28,techStocks 2050 LTR01_03,techStocks,hurdle_reg,reg_rmse,5575,,hurdle/regressor,5575.0
+techUseNet 2050 LTR01_03::reg_rmse::48990148fa7b,techUseNet 2050 LTR01_03,techUseNet,hurdle_reg,reg_rmse,5575,,hurdle/regressor,5575.0
+techUseNet 2050 LTR02_01::reg_rmse::5190870ff269,techUseNet 2050 LTR02_01,techUseNet,hurdle_reg,reg_rmse,5575,,hurdle/regressor,5575.0
+techStocks 2050 TOT01_02::reg_rmse::486ca7e10cf4,techStocks 2050 TOT01_02,techStocks,hurdle_reg,reg_rmse,5316,,hurdle/regressor,5316.0
+techUseNet 2050 TOT01_02::reg_rmse::486ca7e10cf4,techUseNet 2050 TOT01_02,techUseNet,hurdle_reg,reg_rmse,5316,,hurdle/regressor,5316.0
+techUseNet 2050 TNI01_07::reg_rmse::932e0ef4ad49,techUseNet 2050 TNI01_07,techUseNet,hurdle_reg,reg_rmse,5265,,hurdle/regressor,5265.0
+techStocks 2050 TNI01_07::reg_rmse::95a2858dfc61,techStocks 2050 TNI01_07,techStocks,hurdle_reg,reg_rmse,5265,,hurdle/regressor,5265.0
+techStocks 2050 IFG01_02::reg_rmse::dd127f1aeb4f,techStocks 2050 IFG01_02,techStocks,hurdle_reg,reg_rmse,5183,,hurdle/regressor,5183.0
+techUseNet 2050 TNI01_06::reg_rmse::62b286e87c3b,techUseNet 2050 TNI01_06,techUseNet,hurdle_reg,reg_rmse,5180,,hurdle/regressor,5180.0
+techStocks 2050 TNI01_06::reg_rmse::b4b8433ebbbe,techStocks 2050 TNI01_06,techStocks,hurdle_reg,reg_rmse,5180,,hurdle/regressor,5180.0
+techUseNet 2050 Gas05_01::reg_rmse::525cec8a733f,techUseNet 2050 Gas05_01,techUseNet,hurdle_reg,reg_rmse,5060,,hurdle/regressor,5060.0
+techStocks 2050 Gas05_01::reg_rmse::56cff8c1e0fa,techStocks 2050 Gas05_01,techStocks,hurdle_reg,reg_rmse,5060,,hurdle/regressor,5060.0
+Electricity capacity_Carrier_share 2050 Hydro::clf_softprob_accuracy::aea0ef83711c,Electricity capacity_Carrier_share 2050 Hydro,other,classreg_clf,clf_softprob_accuracy,7931,4.0,classreg/classifier,4758.599999999999
+techUseNet 2050 Gas04_01::clf_softprob_accuracy::0b4a607c740b,techUseNet 2050 Gas04_01,techUseNet,classreg_clf,clf_softprob_accuracy,7931,4.0,classreg/classifier,4758.599999999999
+techStocks 2050 Gas04_01::clf_softprob_accuracy::0b4a607c740b,techStocks 2050 Gas04_01,techStocks,classreg_clf,clf_softprob_accuracy,7931,4.0,classreg/classifier,4758.599999999999
+techUseNet 2050 EPB01_07::clf_softprob_accuracy::0b4a607c740b,techUseNet 2050 EPB01_07,techUseNet,classreg_clf,clf_softprob_accuracy,7931,4.0,classreg/classifier,4758.599999999999
+techUseNet 2050 HTI01_15::reg_rmse::892b0b9b0430,techUseNet 2050 HTI01_15,techUseNet,hurdle_reg,reg_rmse,4310,,hurdle/regressor,4310.0
+techStocks 2050 HTI01_15::reg_rmse::efe0317c38c5,techStocks 2050 HTI01_15,techStocks,hurdle_reg,reg_rmse,4307,,hurdle/regressor,4307.0
+techUseNet 2050 EPB01_11::reg_rmse::74c526bea4fc,techUseNet 2050 EPB01_11,techUseNet,hurdle_reg,reg_rmse,4291,,hurdle/regressor,4291.0
+techStocks 2050 FHI01_04::reg_rmse::2c0d4b892b03,techStocks 2050 FHI01_04,techStocks,hurdle_reg,reg_rmse,4084,,hurdle/regressor,4084.0
+techUseNet 2050 FHI01_04::reg_rmse::2c0d4b892b03,techUseNet 2050 FHI01_04,techUseNet,hurdle_reg,reg_rmse,4084,,hurdle/regressor,4084.0
+techUseNet 2050 RFB03_01::reg_rmse::305751bfdef7,techUseNet 2050 RFB03_01,techUseNet,hurdle_reg,reg_rmse,4048,,hurdle/regressor,4048.0
+techStocks 2050 RFB03_01::reg_rmse::305751bfdef7,techStocks 2050 RFB03_01,techStocks,hurdle_reg,reg_rmse,4048,,hurdle/regressor,4048.0
+techStocks 2050 LTN01_07::reg_rmse::5eec8a99a5ca,techStocks 2050 LTN01_07,techStocks,hurdle_reg,reg_rmse,3928,,hurdle/regressor,3928.0
+techUseNet 2050 LTN01_07::reg_rmse::d8fdb2d632ff,techUseNet 2050 LTN01_07,techUseNet,hurdle_reg,reg_rmse,3907,,hurdle/regressor,3907.0
+techUseNet 2050 Hyd01_04::reg_rmse::a5427f4899e7,techUseNet 2050 Hyd01_04,techUseNet,hurdle_reg,reg_rmse,3763,,hurdle/regressor,3763.0
+techStocks 2050 Hyd01_04::reg_rmse::e5256a58bc4b,techStocks 2050 Hyd01_04,techStocks,hurdle_reg,reg_rmse,3762,,hurdle/regressor,3762.0
+techStocks 2050 RFB03_03::clf_softprob_accuracy::6519a62d1207,techStocks 2050 RFB03_03,techStocks,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techStocks 2050 Agr04_02::clf_softprob_accuracy::8fd2a0f7a39e,techStocks 2050 Agr04_02,techStocks,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techStocks 2050 Agr04_01::clf_softprob_accuracy::5bfc2109efa1,techStocks 2050 Agr04_01,techStocks,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 IGS01_02::clf_softprob_accuracy::04b53c721ed2,techUseNet 2050 IGS01_02,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 IGS01_01::clf_softprob_accuracy::6016acf05adc,techUseNet 2050 IGS01_01,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 PNL01_07::clf_softprob_accuracy::d30ddabff3dd,techUseNet 2050 PNL01_07,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+comPrices 2050 Butadiene production - Chemical Industry::clf_softprob_accuracy::8f544588a691,comPrices 2050 Butadiene production - Chemical Industry,comPrices,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 HTI01_10::clf_softprob_accuracy::f5dbfbf93a11,techUseNet 2050 HTI01_10,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techStocks 2050 Gas03_01::clf_softprob_accuracy::e4d36674616b,techStocks 2050 Gas03_01,techStocks,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 RFB03_03::clf_softprob_accuracy::6519a62d1207,techUseNet 2050 RFB03_03,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 Gas03_01::clf_softprob_accuracy::c8c7e075401c,techUseNet 2050 Gas03_01,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techStocks 2050 PNL01_18::clf_softprob_accuracy::3f59c5f18c25,techStocks 2050 PNL01_18,techStocks,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 EPB01_10::clf_softprob_accuracy::c06d19b67e68,techUseNet 2050 EPB01_10,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techStocks 2050 Ser02_02::clf_softprob_accuracy::c8c4e515d309,techStocks 2050 Ser02_02,techStocks,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techStocks 2050 neE02_20::clf_softprob_accuracy::f275ad0519ff,techStocks 2050 neE02_20,techStocks,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 Bio01_03::clf_softprob_accuracy::acd5e3f8e17c,techUseNet 2050 Bio01_03,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 EPB01_05::clf_softprob_accuracy::acd5e3f8e17c,techUseNet 2050 EPB01_05,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techStocks 2050 IGS01_02::clf_softprob_accuracy::04b53c721ed2,techStocks 2050 IGS01_02,techStocks,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techStocks 2050 IGS01_01::clf_softprob_accuracy::6016acf05adc,techStocks 2050 IGS01_01,techStocks,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 Agr04_02::clf_softprob_accuracy::8fd2a0f7a39e,techUseNet 2050 Agr04_02,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 Agr04_01::clf_softprob_accuracy::5bfc2109efa1,techUseNet 2050 Agr04_01,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techStocks 2050 TRB01_06::clf_softprob_accuracy::d82f8b4e7b0c,techStocks 2050 TRB01_06,techStocks,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 Res04_03::clf_softprob_accuracy::036e2350e3b6,techUseNet 2050 Res04_03,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 Ser02_02::clf_softprob_accuracy::c8c4e515d309,techUseNet 2050 Ser02_02,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techStocks 2050 Res04_03::clf_softprob_accuracy::036e2350e3b6,techStocks 2050 Res04_03,techStocks,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techStocks 2050 TRB01_01::clf_softprob_accuracy::6e0723a56bbf,techStocks 2050 TRB01_01,techStocks,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 TRB01_06::clf_softprob_accuracy::ad1598214d8f,techUseNet 2050 TRB01_06,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+Electricity capacity_Carrier_sum 2050 Hydro::clf_softprob_accuracy::3f59c5f18c25,Electricity capacity_Carrier_sum 2050 Hydro,other,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 TRB01_01::clf_softprob_accuracy::6e0723a56bbf,techUseNet 2050 TRB01_01,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+techUseNet 2050 neE02_20::clf_softprob_accuracy::f275ad0519ff,techUseNet 2050 neE02_20,techUseNet,classreg_clf,clf_softprob_accuracy,7931,3.0,classreg/classifier,3568.95
+Electricity generation_Carrier_sum 2050 Nuclear::reg_rmse::4e9795860a8b,Electricity generation_Carrier_sum 2050 Nuclear,other,hurdle_reg,reg_rmse,3287,,hurdle/regressor,3287.0
+Electricity capacity_Carrier_sum 2050 Nuclear::reg_rmse::4112a6561ff2,Electricity capacity_Carrier_sum 2050 Nuclear,other,hurdle_reg,reg_rmse,3287,,hurdle/regressor,3287.0
+techUseNet 2050 EPO01_01::reg_rmse::4572a494d310,techUseNet 2050 EPO01_01,techUseNet,hurdle_reg,reg_rmse,3287,,hurdle/regressor,3287.0
+Electricity generation_Carrier_share 2050 Nuclear::reg_rmse::7d8d30eafc1f,Electricity generation_Carrier_share 2050 Nuclear,other,hurdle_reg,reg_rmse,3286,,hurdle/regressor,3286.0
+Electricity capacity_Carrier_share 2050 Nuclear::reg_rmse::730a2ad3b169,Electricity capacity_Carrier_share 2050 Nuclear,other,hurdle_reg,reg_rmse,3285,,hurdle/regressor,3285.0
+techStocks 2050 PNL01_11::reg_rmse::84f0c768348b,techStocks 2050 PNL01_11,techStocks,hurdle_reg,reg_rmse,3284,,hurdle/regressor,3284.0
+techUseNet 2050 PNL01_11::reg_rmse::e4f5f0675fcd,techUseNet 2050 PNL01_11,techUseNet,hurdle_reg,reg_rmse,3284,,hurdle/regressor,3284.0
+techUseNet 2050 LTN01_02::reg_rmse::487e2f4ea275,techUseNet 2050 LTN01_02,techUseNet,hurdle_reg,reg_rmse,3176,,hurdle/regressor,3176.0
+techStocks 2050 LTN01_02::reg_rmse::bce678f6dcc6,techStocks 2050 LTN01_02,techStocks,hurdle_reg,reg_rmse,3171,,hurdle/regressor,3171.0
+techStocks 2050 IOC01_01::reg_rmse::99e2cdfab098,techStocks 2050 IOC01_01,techStocks,hurdle_reg,reg_rmse,3089,,hurdle/regressor,3089.0
+techUseNet 2050 IOC01_01::reg_rmse::99e2cdfab098,techUseNet 2050 IOC01_01,techUseNet,hurdle_reg,reg_rmse,3089,,hurdle/regressor,3089.0
+techStocks 2050 Hyd01_01::reg_rmse::c38d601b7121,techStocks 2050 Hyd01_01,techStocks,hurdle_reg,reg_rmse,2916,,hurdle/regressor,2916.0
+techUseNet 2050 Hyd01_01::reg_rmse::c38d601b7121,techUseNet 2050 Hyd01_01,techUseNet,hurdle_reg,reg_rmse,2916,,hurdle/regressor,2916.0
+comPrices 2050 Blast Furnace Gas::reg_rmse::20ba4b489840,comPrices 2050 Blast Furnace Gas,comPrices,hurdle_reg,reg_rmse,2901,,hurdle/regressor,2901.0
+techUseNet 2050 LTN01_04::reg_rmse::b276812e1095,techUseNet 2050 LTN01_04,techUseNet,hurdle_reg,reg_rmse,2863,,hurdle/regressor,2863.0
+techUseNet 2050 FHI01_02::reg_rmse::38bf15f54713,techUseNet 2050 FHI01_02,techUseNet,hurdle_reg,reg_rmse,2856,,hurdle/regressor,2856.0
+techStocks 2050 FHI01_02::reg_rmse::38bf15f54713,techStocks 2050 FHI01_02,techStocks,hurdle_reg,reg_rmse,2856,,hurdle/regressor,2856.0
+techStocks 2050 LTN01_04::reg_rmse::fab4df40eebd,techStocks 2050 LTN01_04,techStocks,hurdle_reg,reg_rmse,2846,,hurdle/regressor,2846.0
+techStocks 2050 ICH01_14::reg_rmse::fdbf7ba23b66,techStocks 2050 ICH01_14,techStocks,hurdle_reg,reg_rmse,2776,,hurdle/regressor,2776.0
+techUseNet 2050 ICH01_14::reg_rmse::fdbf7ba23b66,techUseNet 2050 ICH01_14,techUseNet,hurdle_reg,reg_rmse,2776,,hurdle/regressor,2776.0
+SynFuel Production 2050::reg_rmse::b36fa39901d7,SynFuel Production 2050,other,hurdle_reg,reg_rmse,2680,,hurdle/regressor,2680.0
+techStocks 2050 neE02_12::reg_rmse::21f7f5ab8a06,techStocks 2050 neE02_12,techStocks,hurdle_reg,reg_rmse,2640,,hurdle/regressor,2640.0
+techUseNet 2050 neE02_12::reg_rmse::21f7f5ab8a06,techUseNet 2050 neE02_12,techUseNet,hurdle_reg,reg_rmse,2640,,hurdle/regressor,2640.0
+techStocks 2050 neE02_10::reg_rmse::30966936ee8f,techStocks 2050 neE02_10,techStocks,hurdle_reg,reg_rmse,2631,,hurdle/regressor,2631.0
+techUseNet 2050 neE02_10::reg_rmse::30966936ee8f,techUseNet 2050 neE02_10,techUseNet,hurdle_reg,reg_rmse,2631,,hurdle/regressor,2631.0
+techStocks 2050 neE02_17::reg_rmse::b15f621b0470,techStocks 2050 neE02_17,techStocks,hurdle_reg,reg_rmse,2575,,hurdle/regressor,2575.0
+techUseNet 2050 neE02_17::reg_rmse::b15f621b0470,techUseNet 2050 neE02_17,techUseNet,hurdle_reg,reg_rmse,2575,,hurdle/regressor,2575.0
+techUseNet 2050 neE02_20::reg_rmse::5c5d05695ec8,techUseNet 2050 neE02_20,techUseNet,hurdle_reg,reg_rmse,2565,,hurdle/regressor,2565.0
+techStocks 2050 neE02_20::reg_rmse::5c5d05695ec8,techStocks 2050 neE02_20,techStocks,hurdle_reg,reg_rmse,2565,,hurdle/regressor,2565.0
+comPrices 2050 Other Oil Products::reg_rmse::3ec8d5f3d093,comPrices 2050 Other Oil Products,comPrices,hurdle_reg,reg_rmse,2447,,hurdle/regressor,2447.0
+techStocks 2050 TNI01_01::reg_rmse::0221bc192663,techStocks 2050 TNI01_01,techStocks,hurdle_reg,reg_rmse,2424,,hurdle/regressor,2424.0
+techUseNet 2050 TNI01_01::reg_rmse::fff006e7759d,techUseNet 2050 TNI01_01,techUseNet,hurdle_reg,reg_rmse,2424,,hurdle/regressor,2424.0
+techUseNet 2050 LTS01_03::clf_binary_accuracy::f2ddefbea03f,techUseNet 2050 LTS01_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTS01_06::clf_binary_accuracy::51cd19146098,techUseNet 2050 LTS01_06,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTN01_04::clf_binary_accuracy::94c8d3680a84,techUseNet 2050 LTN01_04,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTN01_05::clf_binary_accuracy::f2ddefbea03f,techUseNet 2050 LTN01_05,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTN01_07::clf_binary_accuracy::70b6015184cd,techUseNet 2050 LTN01_07,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity generation_Carrier_sum 2050 Biomass::clf_binary_accuracy::54bbfbf0a360,Electricity generation_Carrier_sum 2050 Biomass,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Ser02_02::clf_binary_accuracy::4a1ed003a43f,techUseNet 2050 Ser02_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Ser02_03::clf_binary_accuracy::0871c9d14f52,techUseNet 2050 Ser02_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Ser02_03::clf_binary_accuracy::0871c9d14f52,techStocks 2050 Ser02_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ICH01_14::clf_binary_accuracy::9ad50ae6f9c1,techStocks 2050 ICH01_14,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ICH01_38::clf_binary_accuracy::82043423fdc1,techStocks 2050 ICH01_38,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TRB01_01::clf_binary_accuracy::d01253b2ee28,techStocks 2050 TRB01_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ICS01_01::clf_binary_accuracy::e55cafe5e73f,techStocks 2050 ICS01_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TAI01_05::clf_binary_accuracy::2ff0a9c40981,techStocks 2050 TAI01_05,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TNB01_01::clf_binary_accuracy::a2a9cfb689e1,techStocks 2050 TNB01_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 RFS03_05::clf_binary_accuracy::ccc08bf92624,techStocks 2050 RFS03_05,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 RFS03_05::clf_softprob_accuracy::558df588559a,techStocks 2050 RFS03_05,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 RFS04_01::clf_binary_accuracy::8d589b8fd276,techStocks 2050 RFS04_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 RFS04_02::clf_binary_accuracy::90eeb2df9d6b,techStocks 2050 RFS04_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 RFS04_02::clf_softprob_accuracy::78230e0e3229,techStocks 2050 RFS04_02,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 Res04_03::clf_binary_accuracy::478bd1f6199c,techStocks 2050 Res04_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Res04_04::clf_softprob_accuracy::473818472b3a,techStocks 2050 Res04_04,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 Ser02_02::clf_binary_accuracy::4a1ed003a43f,techStocks 2050 Ser02_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity generation_Carrier_share 2050 Gas::clf_binary_accuracy::b6b9c4c9609b,Electricity generation_Carrier_share 2050 Gas,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity generation_Carrier_share 2050 Hydrogen::clf_binary_accuracy::e3129a50964e,Electricity generation_Carrier_share 2050 Hydrogen,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TNB01_02::clf_binary_accuracy::e370b1c7fa95,techStocks 2050 TNB01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TNB01_03::clf_binary_accuracy::1ab8bc7b633b,techStocks 2050 TNB01_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TNB01_04::clf_binary_accuracy::62acae8397e4,techStocks 2050 TNB01_04,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TNB01_06::clf_binary_accuracy::03d2f6cf436c,techStocks 2050 TNB01_06,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TNI01_01::clf_binary_accuracy::62951f5b6ecb,techStocks 2050 TNI01_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TNI01_03::clf_binary_accuracy::1f7460da68ef,techStocks 2050 TNI01_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TNI01_06::clf_binary_accuracy::82f931421aca,techStocks 2050 TNI01_06,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TNI01_07::clf_binary_accuracy::269061457500,techStocks 2050 TNI01_07,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TRB01_07::clf_binary_accuracy::b9bb895efa64,techStocks 2050 TRB01_07,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TRB01_07::clf_softprob_accuracy::c51bdfb2a651,techStocks 2050 TRB01_07,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 TRH01_02::clf_binary_accuracy::b917cadf8a68,techStocks 2050 TRH01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TRH01_02::clf_softprob_accuracy::1c2f6c606907,techStocks 2050 TRH01_02,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 TRH01_06::clf_binary_accuracy::8309cc278b58,techStocks 2050 TRH01_06,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TRH01_06::clf_softprob_accuracy::d0d901116600,techStocks 2050 TRH01_06,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 TRH01_08::clf_binary_accuracy::952f1c4f1266,techStocks 2050 TRH01_08,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ICH01_01::clf_binary_accuracy::0c6338b1e1bb,techStocks 2050 ICH01_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ICH01_02::clf_binary_accuracy::d77622b04cec,techStocks 2050 ICH01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ICH01_03::clf_binary_accuracy::24fadca3e074,techStocks 2050 ICH01_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ICH01_04::clf_binary_accuracy::6689ed399f31,techStocks 2050 ICH01_04,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ICH01_05::clf_binary_accuracy::4a8ff1a4746e,techStocks 2050 ICH01_05,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ICH01_05::clf_softprob_accuracy::a97c11cc05c8,techStocks 2050 ICH01_05,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 ICH01_11::clf_binary_accuracy::6b9d6dec9eca,techStocks 2050 ICH01_11,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 TOT01_02::clf_binary_accuracy::7e537172fd78,techStocks 2050 TOT01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFS03_03::clf_binary_accuracy::114a230ad616,techUseNet 2050 RFS03_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFS03_03::clf_softprob_accuracy::3ef20f3379cc,techUseNet 2050 RFS03_03,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 RFS03_04::clf_binary_accuracy::b1c5130c2b82,techUseNet 2050 RFS03_04,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFS03_05::clf_binary_accuracy::ccc08bf92624,techUseNet 2050 RFS03_05,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFS03_05::clf_softprob_accuracy::558df588559a,techUseNet 2050 RFS03_05,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 RFS04_01::clf_binary_accuracy::8d589b8fd276,techUseNet 2050 RFS04_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFS04_02::clf_binary_accuracy::90eeb2df9d6b,techUseNet 2050 RFS04_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFS04_02::clf_softprob_accuracy::78230e0e3229,techUseNet 2050 RFS04_02,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 Res04_03::clf_binary_accuracy::478bd1f6199c,techUseNet 2050 Res04_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Res04_04::clf_softprob_accuracy::473818472b3a,techUseNet 2050 Res04_04,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 TRB01_06::clf_binary_accuracy::956eff8d19c7,techStocks 2050 TRB01_06,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 RFS03_04::clf_binary_accuracy::b1c5130c2b82,techStocks 2050 RFS03_04,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ICS01_02::clf_binary_accuracy::c253c5c0d3b9,techStocks 2050 ICS01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IFG01_02::clf_binary_accuracy::73365dd2c26e,techStocks 2050 IFG01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IFH01_02::clf_binary_accuracy::952f1c4f1266,techStocks 2050 IFH01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IFH01_02::clf_softprob_accuracy::8ad7bf0ceef9,techStocks 2050 IFH01_02,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 IGS01_01::clf_binary_accuracy::67888933a36f,techStocks 2050 IGS01_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TAI01_05::clf_binary_accuracy::2ff0a9c40981,techUseNet 2050 TAI01_05,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TNB01_01::clf_binary_accuracy::a2a9cfb689e1,techUseNet 2050 TNB01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity capacity_Dispatch_share 2050 Dispatch::clf_binary_accuracy::1499bed9e051,Electricity capacity_Dispatch_share 2050 Dispatch,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ICH01_41::clf_binary_accuracy::093f8189a594,techStocks 2050 ICH01_41,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ICH01_42::clf_binary_accuracy::a31787b55d56,techStocks 2050 ICH01_42,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Agr05_01::clf_binary_accuracy::f4c0d86f9c04,techUseNet 2050 Agr05_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Agr05_01::clf_softprob_accuracy::578ccc6405de,techUseNet 2050 Agr05_01,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 TRH01_08::clf_softprob_accuracy::8ad7bf0ceef9,techStocks 2050 TRH01_08,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 neE02_09::clf_binary_accuracy::4ae4d5e3ea0b,techStocks 2050 neE02_09,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 neE02_09::clf_softprob_accuracy::c960204ea65a,techStocks 2050 neE02_09,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 IBM01_07::clf_binary_accuracy::6c8838efe0f6,techStocks 2050 IBM01_07,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IBM01_08::clf_binary_accuracy::f69c0145070c,techStocks 2050 IBM01_08,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IBM01_09::clf_binary_accuracy::5df38015115f,techStocks 2050 IBM01_09,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IBM01_10::clf_binary_accuracy::25430387a900,techStocks 2050 IBM01_10,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IBM01_15::clf_binary_accuracy::741ecde1185b,techStocks 2050 IBM01_15,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IBM01_15::clf_softprob_accuracy::2de5469db3e0,techStocks 2050 IBM01_15,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 neE02_10::clf_binary_accuracy::c5a97c5d861c,techStocks 2050 neE02_10,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Amm01_07::clf_binary_accuracy::e81ae6577d57,techUseNet 2050 Amm01_07,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Amm01_08::clf_binary_accuracy::369d8680595a,techUseNet 2050 Amm01_08,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Bio01_03::clf_binary_accuracy::bac623f62892,techUseNet 2050 Bio01_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 EPB01_01::clf_binary_accuracy::6243bcec8a61,techUseNet 2050 EPB01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 EPB01_01::clf_softprob_accuracy::e7991d0b8cf5,techUseNet 2050 EPB01_01,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 neE02_12::clf_binary_accuracy::36854a8bec6e,techStocks 2050 neE02_12,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 neE02_17::clf_binary_accuracy::23ea2186924c,techStocks 2050 neE02_17,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 neE02_20::clf_binary_accuracy::ec2f64a2eacf,techStocks 2050 neE02_20,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 EPB01_05::clf_binary_accuracy::bac623f62892,techUseNet 2050 EPB01_05,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFS03_01::clf_binary_accuracy::64863d6095bb,techUseNet 2050 RFS03_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity generation_Carrier_sum 2050 Gas::clf_binary_accuracy::f985ac43dd50,Electricity generation_Carrier_sum 2050 Gas,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity generation_Carrier_sum 2050 Hydro::clf_binary_accuracy::8c138a95f25f,Electricity generation_Carrier_sum 2050 Hydro,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity generation_Carrier_sum 2050 Hydro::clf_softprob_accuracy::f02eb4a77709,Electricity generation_Carrier_sum 2050 Hydro,other,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+Electricity generation_Carrier_sum 2050 Hydrogen::clf_binary_accuracy::a953009aea84,Electricity generation_Carrier_sum 2050 Hydrogen,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity generation_Carrier_sum 2050 Nuclear::clf_binary_accuracy::f07c30d6f129,Electricity generation_Carrier_sum 2050 Nuclear,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity generation_Dispatch_share 2050 Dispatch::clf_binary_accuracy::1499bed9e051,Electricity generation_Dispatch_share 2050 Dispatch,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFS03_02::clf_binary_accuracy::3a5429269b49,techUseNet 2050 RFS03_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFS03_02::clf_softprob_accuracy::a1868a09c80e,techUseNet 2050 RFS03_02,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 Amm01_02::clf_binary_accuracy::19779ff289f4,techUseNet 2050 Amm01_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Amm01_05::clf_binary_accuracy::93ed8736f9b7,techUseNet 2050 Amm01_05,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 EPF01_01::clf_binary_accuracy::71a6a2e716f8,techUseNet 2050 EPF01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 EPM01_01::clf_binary_accuracy::741ecde1185b,techUseNet 2050 EPM01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 EPM01_01::clf_softprob_accuracy::2de5469db3e0,techUseNet 2050 EPM01_01,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+Electricity capacity_Fossil_share 2050 Fossil::clf_binary_accuracy::b6b9c4c9609b,Electricity capacity_Fossil_share 2050 Fossil,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity capacity_Fossil_sum 2050 Fossil::clf_binary_accuracy::f985ac43dd50,Electricity capacity_Fossil_sum 2050 Fossil,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity generation_Carrier_share 2050 Biomass::clf_binary_accuracy::19b024d2856b,Electricity generation_Carrier_share 2050 Biomass,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TNB01_02::clf_binary_accuracy::e370b1c7fa95,techUseNet 2050 TNB01_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 RFB02_02::clf_binary_accuracy::4908cfc26390,techStocks 2050 RFB02_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 RFB03_01::clf_binary_accuracy::e0c77a6a9531,techStocks 2050 RFB03_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 RFB03_03::clf_binary_accuracy::7d2ce509e06c,techStocks 2050 RFB03_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 RFS03_02::clf_binary_accuracy::3a5429269b49,techStocks 2050 RFS03_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 RFS03_02::clf_softprob_accuracy::a1868a09c80e,techStocks 2050 RFS03_02,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 EPO01_01::clf_binary_accuracy::f07c30d6f129,techUseNet 2050 EPO01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Emi01_02::clf_binary_accuracy::7db161dd3857,techUseNet 2050 Emi01_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Hyd01_01::clf_binary_accuracy::15fbf7046fa0,techStocks 2050 Hyd01_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Hyd01_04::clf_binary_accuracy::dc923197e384,techStocks 2050 Hyd01_04,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Hyd01_06::clf_binary_accuracy::3b38f21b9d60,techStocks 2050 Hyd01_06,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Hyd01_06::clf_softprob_accuracy::9f24ab9ecc38,techStocks 2050 Hyd01_06,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 Hyd04_02::clf_binary_accuracy::952f1c4f1266,techStocks 2050 Hyd04_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Hyd04_02::clf_softprob_accuracy::8ad7bf0ceef9,techStocks 2050 Hyd04_02,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 IBM01_06::clf_binary_accuracy::e5ad9bd0d671,techStocks 2050 IBM01_06,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 HTI01_10::clf_softprob_accuracy::18325f35ab68,techStocks 2050 HTI01_10,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 HTI01_15::clf_binary_accuracy::995ec1f957a4,techStocks 2050 HTI01_15,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 HTI01_16::clf_binary_accuracy::a14fa4a591fb,techStocks 2050 HTI01_16,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 HTI01_17::clf_binary_accuracy::0b235e67e4b9,techStocks 2050 HTI01_17,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 HTI01_17::clf_softprob_accuracy::8ebc1baa1bc9,techStocks 2050 HTI01_17,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 Emi01_03::clf_binary_accuracy::568dadfa110a,techUseNet 2050 Emi01_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Emi01_03::clf_softprob_accuracy::707f23800761,techUseNet 2050 Emi01_03,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 FHI01_02::clf_binary_accuracy::15da2af935da,techUseNet 2050 FHI01_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 EPB01_07::clf_binary_accuracy::e8582c09a036,techUseNet 2050 EPB01_07,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 EPB01_10::clf_binary_accuracy::e6024ffa7878,techUseNet 2050 EPB01_10,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 EPB01_11::clf_binary_accuracy::4b3f0b8da79d,techUseNet 2050 EPB01_11,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Gas03_01::clf_binary_accuracy::09da9fe9c440,techUseNet 2050 Gas03_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Gas04_01::clf_binary_accuracy::e8582c09a036,techUseNet 2050 Gas04_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 RFS02_04::clf_binary_accuracy::2ff0a9c40981,techStocks 2050 RFS02_04,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 RFS03_01::clf_binary_accuracy::64863d6095bb,techStocks 2050 RFS03_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 PNL03_02::clf_binary_accuracy::1b88e95a1f20,techStocks 2050 PNL03_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 PNL03_02::clf_softprob_accuracy::e3770248e6c8,techStocks 2050 PNL03_02,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 PNL03_03::clf_binary_accuracy::53e6dfdf2801,techStocks 2050 PNL03_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IGS01_02::clf_binary_accuracy::7ff553219505,techStocks 2050 IGS01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IGS01_03::clf_binary_accuracy::8aa2c25af66c,techStocks 2050 IGS01_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IGS01_03::clf_softprob_accuracy::318faa368f73,techStocks 2050 IGS01_03,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 IMM01_03::clf_binary_accuracy::5bd95bd13b1d,techStocks 2050 IMM01_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IOC01_01::clf_binary_accuracy::4755aacfc937,techStocks 2050 IOC01_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity capacity_Dispatch_sum 2050 Dispatch::clf_binary_accuracy::1499bed9e051,Electricity capacity_Dispatch_sum 2050 Dispatch,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFB03_04::clf_binary_accuracy::093f8189a594,techUseNet 2050 RFB03_04,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFP01_01::clf_binary_accuracy::1d7cfe3c3d77,techUseNet 2050 RFP01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFP04_01::clf_binary_accuracy::8f49a7ff693a,techUseNet 2050 RFP04_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFP06_01::clf_binary_accuracy::65d862185011,techUseNet 2050 RFP06_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFS01_01::clf_binary_accuracy::97dfd94d0083,techUseNet 2050 RFS01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFS01_01::clf_softprob_accuracy::21e9f50dd61e,techUseNet 2050 RFS01_01,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 RFS02_04::clf_binary_accuracy::2ff0a9c40981,techUseNet 2050 RFS02_04,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 HTI01_10::clf_binary_accuracy::2003ddff08c6,techStocks 2050 HTI01_10,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Gas05_01::clf_binary_accuracy::0663c05dc186,techUseNet 2050 Gas05_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Gas06_01::clf_binary_accuracy::8d5390359957,techUseNet 2050 Gas06_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 HTI01_02::clf_binary_accuracy::599ba48331a7,techUseNet 2050 HTI01_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 HTI01_07::clf_binary_accuracy::69a5465a4cb7,techUseNet 2050 HTI01_07,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 HTI01_08::clf_softprob_accuracy::82dc3aa8ac3f,techUseNet 2050 HTI01_08,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 HTI01_10::clf_binary_accuracy::aab72156f084,techUseNet 2050 HTI01_10,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Gas04_01::clf_binary_accuracy::e8582c09a036,techStocks 2050 Gas04_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 FHI01_04::clf_binary_accuracy::a9324c2d2593,techUseNet 2050 FHI01_04,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 FHI01_05::clf_binary_accuracy::d9ef79fd1cab,techUseNet 2050 FHI01_05,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 FHI01_05::clf_softprob_accuracy::8faa2135d300,techUseNet 2050 FHI01_05,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 FHI01_06::clf_binary_accuracy::4a174e6e1ce4,techUseNet 2050 FHI01_06,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Gas01_04::clf_binary_accuracy::4dd4c165316a,techUseNet 2050 Gas01_04,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Gas01_04::clf_softprob_accuracy::2bcb4fd6ee12,techUseNet 2050 Gas01_04,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 RFB02_02::clf_binary_accuracy::4908cfc26390,techUseNet 2050 RFB02_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity generation_Dispatch_sum 2050 Dispatch::clf_binary_accuracy::1499bed9e051,Electricity generation_Dispatch_sum 2050 Dispatch,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TNB01_06::clf_binary_accuracy::03d2f6cf436c,techUseNet 2050 TNB01_06,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TNI01_01::clf_binary_accuracy::62951f5b6ecb,techUseNet 2050 TNI01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TNI01_03::clf_binary_accuracy::1f7460da68ef,techUseNet 2050 TNI01_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TNI01_06::clf_binary_accuracy::82f931421aca,techUseNet 2050 TNI01_06,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TNI01_07::clf_binary_accuracy::269061457500,techUseNet 2050 TNI01_07,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TOT01_02::clf_binary_accuracy::7e537172fd78,techUseNet 2050 TOT01_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IOC01_03::clf_binary_accuracy::97dfd94d0083,techStocks 2050 IOC01_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IOC01_03::clf_softprob_accuracy::21e9f50dd61e,techStocks 2050 IOC01_03,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 RFS01_01::clf_binary_accuracy::97dfd94d0083,techStocks 2050 RFS01_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 RFS01_01::clf_softprob_accuracy::21e9f50dd61e,techStocks 2050 RFS01_01,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+Electricity generation_Fossil_share 2050 Fossil::clf_binary_accuracy::b6b9c4c9609b,Electricity generation_Fossil_share 2050 Fossil,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity generation_Fossil_sum 2050 Fossil::clf_binary_accuracy::f985ac43dd50,Electricity generation_Fossil_sum 2050 Fossil,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Hydrogen Imports 2050::clf_binary_accuracy::d09ad1845876,Hydrogen Imports 2050,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Hydrogen Production 2050::clf_binary_accuracy::ebf62cee2357,Hydrogen Production 2050,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFB03_01::clf_binary_accuracy::e0c77a6a9531,techUseNet 2050 RFB03_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 RFB03_03::clf_binary_accuracy::7d2ce509e06c,techUseNet 2050 RFB03_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Hyd03_01::clf_binary_accuracy::d09ad1845876,techUseNet 2050 Hyd03_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Hyd04_01::clf_binary_accuracy::1a2446a1b1c3,techUseNet 2050 Hyd04_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Hyd04_01::clf_softprob_accuracy::3b3949cd3a20,techUseNet 2050 Hyd04_01,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 Gas05_01::clf_binary_accuracy::0663c05dc186,techStocks 2050 Gas05_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 HTI01_02::clf_binary_accuracy::599ba48331a7,techStocks 2050 HTI01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 HTI01_07::clf_binary_accuracy::69a5465a4cb7,techStocks 2050 HTI01_07,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 HTI01_08::clf_softprob_accuracy::82dc3aa8ac3f,techStocks 2050 HTI01_08,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 HTI01_15::clf_binary_accuracy::5fd579bacb6d,techUseNet 2050 HTI01_15,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 HTI01_16::clf_binary_accuracy::a14fa4a591fb,techUseNet 2050 HTI01_16,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 PNL_UD::clf_softprob_accuracy::e6c770d4b29c,techUseNet 2050 PNL_UD,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 FHI01_05::clf_softprob_accuracy::8faa2135d300,techStocks 2050 FHI01_05,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 FHI01_06::clf_binary_accuracy::4a174e6e1ce4,techStocks 2050 FHI01_06,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Gas01_04::clf_binary_accuracy::4dd4c165316a,techStocks 2050 Gas01_04,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Gas01_04::clf_softprob_accuracy::2bcb4fd6ee12,techStocks 2050 Gas01_04,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 Gas03_01::clf_binary_accuracy::4c968a2aa339,techStocks 2050 Gas03_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Hyd04_02::clf_softprob_accuracy::6b2448d67b6b,techUseNet 2050 Hyd04_02,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 IBM01_06::clf_binary_accuracy::e5ad9bd0d671,techUseNet 2050 IBM01_06,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 HTI01_17::clf_binary_accuracy::0b235e67e4b9,techUseNet 2050 HTI01_17,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 HTI01_17::clf_softprob_accuracy::8ebc1baa1bc9,techUseNet 2050 HTI01_17,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 Hyd01_01::clf_binary_accuracy::15fbf7046fa0,techUseNet 2050 Hyd01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity capacity_Carrier_share 2050 Gas::clf_binary_accuracy::b6b9c4c9609b,Electricity capacity_Carrier_share 2050 Gas,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Hyd01_04::clf_binary_accuracy::bbdb7b33db26,techUseNet 2050 Hyd01_04,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Hyd01_06::clf_binary_accuracy::e3f8175bda16,techUseNet 2050 Hyd01_06,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Hyd01_06::clf_softprob_accuracy::fbc2d466f997,techUseNet 2050 Hyd01_06,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 IBM01_15::clf_binary_accuracy::741ecde1185b,techUseNet 2050 IBM01_15,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 IBM01_15::clf_softprob_accuracy::2de5469db3e0,techUseNet 2050 IBM01_15,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 ICH01_01::clf_binary_accuracy::0c6338b1e1bb,techUseNet 2050 ICH01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ICH01_02::clf_binary_accuracy::d77622b04cec,techUseNet 2050 ICH01_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 PNL01_08::clf_binary_accuracy::6e647aab0c9d,techUseNet 2050 PNL01_08,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 PNL01_10::clf_binary_accuracy::e1aa11e5cf18,techUseNet 2050 PNL01_10,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 PNL01_11::clf_binary_accuracy::10e126ffc751,techUseNet 2050 PNL01_11,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity capacity_Carrier_share 2050 Hydro::clf_binary_accuracy::8c138a95f25f,Electricity capacity_Carrier_share 2050 Hydro,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 PNL01_12::clf_binary_accuracy::6f41c2cb2589,techUseNet 2050 PNL01_12,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 PNL01_13::clf_binary_accuracy::388ff2ccb1ec,techUseNet 2050 PNL01_13,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 PNL01_13::clf_softprob_accuracy::74589edd42a0,techUseNet 2050 PNL01_13,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 PNL01_18::clf_binary_accuracy::8c138a95f25f,techUseNet 2050 PNL01_18,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 PNL01_18::clf_softprob_accuracy::f02eb4a77709,techUseNet 2050 PNL01_18,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 PNL_UD::clf_binary_accuracy::30bfd4c1f68c,techUseNet 2050 PNL_UD,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 Hyd04_02::clf_binary_accuracy::6721be17242f,techUseNet 2050 Hyd04_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 FHI01_05::clf_binary_accuracy::d9ef79fd1cab,techStocks 2050 FHI01_05,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Emi01_02::clf_binary_accuracy::7db161dd3857,techStocks 2050 Emi01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Emi01_03::clf_binary_accuracy::568dadfa110a,techStocks 2050 Emi01_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Emi01_03::clf_softprob_accuracy::707f23800761,techStocks 2050 Emi01_03,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 FHI01_02::clf_binary_accuracy::15da2af935da,techStocks 2050 FHI01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TRB01_06::clf_binary_accuracy::956eff8d19c7,techUseNet 2050 TRB01_06,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 FHI01_04::clf_binary_accuracy::a9324c2d2593,techStocks 2050 FHI01_04,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ICH01_04::clf_binary_accuracy::6689ed399f31,techUseNet 2050 ICH01_04,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 IBM01_07::clf_binary_accuracy::6c8838efe0f6,techUseNet 2050 IBM01_07,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 IBM01_08::clf_binary_accuracy::f69c0145070c,techUseNet 2050 IBM01_08,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 IBM01_09::clf_binary_accuracy::5df38015115f,techUseNet 2050 IBM01_09,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 IBM01_10::clf_binary_accuracy::5344506d3d6a,techUseNet 2050 IBM01_10,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 IBM01_11::clf_binary_accuracy::3135791f19f5,techUseNet 2050 IBM01_11,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 IBM01_11::clf_softprob_accuracy::27a6921eb99b,techUseNet 2050 IBM01_11,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 PNL01_04::clf_softprob_accuracy::229202a2ee0d,techUseNet 2050 PNL01_04,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 PNL01_06::clf_binary_accuracy::92f0b5dae18e,techUseNet 2050 PNL01_06,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ION01_03::clf_binary_accuracy::99755eba8bea,techStocks 2050 ION01_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ION01_03::clf_softprob_accuracy::4b923a35820e,techStocks 2050 ION01_03,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 PNL01_13::clf_binary_accuracy::459d2aab818f,techStocks 2050 PNL01_13,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 PNL01_13::clf_softprob_accuracy::5f312d5122f0,techStocks 2050 PNL01_13,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 PNL01_18::clf_binary_accuracy::8c138a95f25f,techStocks 2050 PNL01_18,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 PNL01_04::clf_binary_accuracy::48912f88fa72,techStocks 2050 PNL01_04,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 PNL01_04::clf_softprob_accuracy::af30c09b7473,techStocks 2050 PNL01_04,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 PNL01_06::clf_binary_accuracy::92f0b5dae18e,techStocks 2050 PNL01_06,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 PNL01_06::clf_softprob_accuracy::444a97c09a27,techStocks 2050 PNL01_06,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 PNL01_08::clf_binary_accuracy::1c40a4a1d336,techStocks 2050 PNL01_08,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 PNL01_10::clf_binary_accuracy::e1aa11e5cf18,techStocks 2050 PNL01_10,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 PNL01_11::clf_binary_accuracy::10e126ffc751,techStocks 2050 PNL01_11,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity capacity_Carrier_sum 2050 Nuclear::clf_binary_accuracy::f07c30d6f129,Electricity capacity_Carrier_sum 2050 Nuclear,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TNB01_03::clf_binary_accuracy::1ab8bc7b633b,techUseNet 2050 TNB01_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TNB01_04::clf_binary_accuracy::62acae8397e4,techUseNet 2050 TNB01_04,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Methanol Production 2050::clf_binary_accuracy::3a6acff5970e,Methanol Production 2050,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Seasonal Flexibility Capacity 2050::clf_binary_accuracy::95d34abfb814,Seasonal Flexibility Capacity 2050,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+SynFuel Production 2050::clf_binary_accuracy::09629a0d3ff3,SynFuel Production 2050,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity capacity_Carrier_sum 2050 Hydrogen::clf_binary_accuracy::1c40a4a1d336,Electricity capacity_Carrier_sum 2050 Hydrogen,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+comPrices 2050 BTX aromatics production - Chemical Industry::clf_softprob_accuracy::9fba97909227,comPrices 2050 BTX aromatics production - Chemical Industry,comPrices,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 PNL01_06::clf_softprob_accuracy::444a97c09a27,techUseNet 2050 PNL01_06,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 PNL01_07::clf_binary_accuracy::7da265c203a6,techUseNet 2050 PNL01_07,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ICH01_03::clf_binary_accuracy::24fadca3e074,techUseNet 2050 ICH01_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 EPR01_04::clf_softprob_accuracy::30cc610d0945,techStocks 2050 EPR01_04,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 Amm01_05::clf_binary_accuracy::93ed8736f9b7,techStocks 2050 Amm01_05,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Amm01_08::clf_binary_accuracy::369d8680595a,techStocks 2050 Amm01_08,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ICH01_41::clf_binary_accuracy::093f8189a594,techUseNet 2050 ICH01_41,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ICH01_05::clf_binary_accuracy::e55ad9c6bff3,techUseNet 2050 ICH01_05,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ICH01_05::clf_softprob_accuracy::43ddeb0f5fc1,techUseNet 2050 ICH01_05,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 ICH01_06::clf_binary_accuracy::8279c931b1e3,techUseNet 2050 ICH01_06,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ICH01_06::clf_softprob_accuracy::40a29d12e4b6,techUseNet 2050 ICH01_06,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 ICH01_07::clf_binary_accuracy::dafaa4e2a1b0,techUseNet 2050 ICH01_07,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ICH01_07::clf_softprob_accuracy::b8de2356e090,techUseNet 2050 ICH01_07,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 ICH01_12::clf_binary_accuracy::35529c761966,techUseNet 2050 ICH01_12,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ICH01_14::clf_binary_accuracy::9ad50ae6f9c1,techUseNet 2050 ICH01_14,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity capacity_Carrier_sum 2050 Hydro::clf_binary_accuracy::8c138a95f25f,Electricity capacity_Carrier_sum 2050 Hydro,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ICH01_16::clf_softprob_accuracy::e31ce8eec3f5,techUseNet 2050 ICH01_16,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 ICH01_17::clf_binary_accuracy::fecf6c3abfde,techUseNet 2050 ICH01_17,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ICS01_02::clf_binary_accuracy::c253c5c0d3b9,techUseNet 2050 ICS01_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 IGS01_01::clf_binary_accuracy::67888933a36f,techUseNet 2050 IGS01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 LTR01_01::clf_softprob_accuracy::0e6b2dde702e,techStocks 2050 LTR01_01,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 LTR01_02::clf_binary_accuracy::cb6b29c666bb,techStocks 2050 LTR01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 LTR01_02::clf_softprob_accuracy::d6cf9162b209,techStocks 2050 LTR01_02,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 LTR01_03::clf_binary_accuracy::a8328480432d,techStocks 2050 LTR01_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 LTR02_04::clf_binary_accuracy::7d092032b0c7,techStocks 2050 LTR02_04,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 LTS01_03::clf_binary_accuracy::f2ddefbea03f,techStocks 2050 LTS01_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 LTS01_06::clf_binary_accuracy::51cd19146098,techStocks 2050 LTS01_06,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 LTS01_06::clf_softprob_accuracy::341319f467d2,techStocks 2050 LTS01_06,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 LTS01_10::clf_binary_accuracy::0b6cb230a1b2,techStocks 2050 LTS01_10,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ION01_01::clf_binary_accuracy::a6c42f655814,techStocks 2050 ION01_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 ION01_01::clf_softprob_accuracy::adad934d399d,techStocks 2050 ION01_01,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 ION01_02::clf_softprob_accuracy::3b6b82cd6528,techStocks 2050 ION01_02,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 IGS01_02::clf_binary_accuracy::7ff553219505,techUseNet 2050 IGS01_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 IGS01_03::clf_binary_accuracy::8aa2c25af66c,techUseNet 2050 IGS01_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 IGS01_03::clf_softprob_accuracy::318faa368f73,techUseNet 2050 IGS01_03,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 ICH01_38::clf_binary_accuracy::82043423fdc1,techUseNet 2050 ICH01_38,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ICH01_39::clf_binary_accuracy::cb2d0c048cc5,techUseNet 2050 ICH01_39,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Amm01_02::clf_binary_accuracy::19779ff289f4,techStocks 2050 Amm01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTS01_06::clf_softprob_accuracy::341319f467d2,techUseNet 2050 LTS01_06,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 LTS01_08::clf_binary_accuracy::9d872b9798c3,techUseNet 2050 LTS01_08,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTS01_08::clf_softprob_accuracy::4d4c4b7444de,techUseNet 2050 LTS01_08,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 LTS01_09::clf_binary_accuracy::30a1df4327f6,techUseNet 2050 LTS01_09,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTS01_09::clf_softprob_accuracy::78d16ce5c48d,techUseNet 2050 LTS01_09,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 LTS01_10::clf_binary_accuracy::0b6cb230a1b2,techUseNet 2050 LTS01_10,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTS01_10::clf_softprob_accuracy::09290eb9fd4d,techUseNet 2050 LTS01_10,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 PNL01_03::clf_binary_accuracy::803a652e338d,techUseNet 2050 PNL01_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 PNL01_04::clf_binary_accuracy::d67c3ba91473,techUseNet 2050 PNL01_04,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ICH01_42::clf_binary_accuracy::a31787b55d56,techUseNet 2050 ICH01_42,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ICS01_01::clf_binary_accuracy::e55cafe5e73f,techUseNet 2050 ICS01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTN01_02::clf_binary_accuracy::1745120c4259,techUseNet 2050 LTN01_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity capacity_Carrier_sum 2050 Gas::clf_binary_accuracy::f985ac43dd50,Electricity capacity_Carrier_sum 2050 Gas,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTN01_03::clf_binary_accuracy::eab025ce9d55,techUseNet 2050 LTN01_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTN01_03::clf_softprob_accuracy::622a508f695f,techUseNet 2050 LTN01_03,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 IMM01_03::clf_binary_accuracy::5bd95bd13b1d,techUseNet 2050 IMM01_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 IOC01_01::clf_binary_accuracy::4755aacfc937,techUseNet 2050 IOC01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TRB01_07::clf_softprob_accuracy::0fb5b5364ebe,techUseNet 2050 TRB01_07,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 IOC01_02::clf_binary_accuracy::62310f0c9f34,techUseNet 2050 IOC01_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 IOC01_03::clf_binary_accuracy::97dfd94d0083,techUseNet 2050 IOC01_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 IOC01_03::clf_softprob_accuracy::21e9f50dd61e,techUseNet 2050 IOC01_03,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 ION01_01::clf_binary_accuracy::a6c42f655814,techUseNet 2050 ION01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ION01_01::clf_softprob_accuracy::adad934d399d,techUseNet 2050 ION01_01,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 ION01_02::clf_softprob_accuracy::3b6b82cd6528,techUseNet 2050 ION01_02,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 ION01_03::clf_binary_accuracy::99755eba8bea,techUseNet 2050 ION01_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+comPrices 2050 LPG::clf_binary_accuracy::505901d1d123,comPrices 2050 LPG,comPrices,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTR01_01::clf_softprob_accuracy::0e6b2dde702e,techUseNet 2050 LTR01_01,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 LTR01_02::clf_binary_accuracy::cb6b29c666bb,techUseNet 2050 LTR01_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTR01_02::clf_softprob_accuracy::d6cf9162b209,techUseNet 2050 LTR01_02,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 LTR01_03::clf_binary_accuracy::a8328480432d,techUseNet 2050 LTR01_03,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTR02_01::clf_binary_accuracy::a8328480432d,techUseNet 2050 LTR02_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+comPrices 2050 Manure::clf_softprob_accuracy::9e0cb08d11c9,comPrices 2050 Manure,comPrices,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+comPrices 2050 Naphtha::clf_binary_accuracy::fc59e5b854f0,comPrices 2050 Naphtha,comPrices,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+comPrices 2050 Natural Gas LD::clf_binary_accuracy::d2ef6acb398c,comPrices 2050 Natural Gas LD,comPrices,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+comPrices 2050 Natural Gas LD::clf_softprob_accuracy::25f2fb24e8fa,comPrices 2050 Natural Gas LD,comPrices,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+comPrices 2050 Other Oil Products::clf_binary_accuracy::1e70d26deb15,comPrices 2050 Other Oil Products,comPrices,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TRH01_02::clf_binary_accuracy::b917cadf8a68,techUseNet 2050 TRH01_02,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+comPrices 2050 Road Fuel::clf_binary_accuracy::9189d4d19a24,comPrices 2050 Road Fuel,comPrices,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 ION01_03::clf_softprob_accuracy::4b923a35820e,techUseNet 2050 ION01_03,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+comPrices 2050 Coal::clf_softprob_accuracy::3be6f234bd7c,comPrices 2050 Coal,comPrices,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+comPrices 2050 Fuel Oil::clf_binary_accuracy::f3cc9687b22f,comPrices 2050 Fuel Oil,comPrices,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+comPrices 2050 Kerosene::clf_binary_accuracy::a1c301518419,comPrices 2050 Kerosene,comPrices,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TRH01_06::clf_binary_accuracy::8309cc278b58,techUseNet 2050 TRH01_06,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TRH01_02::clf_softprob_accuracy::1c2f6c606907,techUseNet 2050 TRH01_02,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+Electricity capacity_Carrier_share 2050 Biomass::clf_binary_accuracy::beba18de9a3e,Electricity capacity_Carrier_share 2050 Biomass,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 neE02_17::clf_binary_accuracy::23ea2186924c,techUseNet 2050 neE02_17,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+comPrices 2050 Blast Furnace Gas::clf_binary_accuracy::8d89c2d60c14,comPrices 2050 Blast Furnace Gas,comPrices,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 neE02_20::clf_binary_accuracy::ec2f64a2eacf,techUseNet 2050 neE02_20,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity capacity_Carrier_share 2050 Hydrogen::clf_binary_accuracy::9f456e27c0bc,Electricity capacity_Carrier_share 2050 Hydrogen,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity capacity_Carrier_share 2050 Hydrogen::clf_softprob_accuracy::60caf08a4569,Electricity capacity_Carrier_share 2050 Hydrogen,other,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 neE02_12::clf_binary_accuracy::36854a8bec6e,techUseNet 2050 neE02_12,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 LTN01_02::clf_binary_accuracy::4194741acc81,techStocks 2050 LTN01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+comPrices 2050 Butadiene production - Chemical Industry::clf_binary_accuracy::480faaa89fdc,comPrices 2050 Butadiene production - Chemical Industry,comPrices,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 LTN01_03::clf_binary_accuracy::eab025ce9d55,techStocks 2050 LTN01_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 LTN01_03::clf_softprob_accuracy::622a508f695f,techStocks 2050 LTN01_03,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 LTN01_04::clf_binary_accuracy::79d36d5c822e,techStocks 2050 LTN01_04,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 PNL01_12::clf_binary_accuracy::6f41c2cb2589,techStocks 2050 PNL01_12,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 LTN01_06::clf_binary_accuracy::95d34abfb814,techStocks 2050 LTN01_06,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 LTN01_06::clf_softprob_accuracy::33ab5abf8602,techStocks 2050 LTN01_06,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 LTN01_07::clf_binary_accuracy::6a616e5eea9d,techStocks 2050 LTN01_07,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+BioFuel Imports 2050::clf_binary_accuracy::093f8189a594,BioFuel Imports 2050,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 LTR01_01::clf_binary_accuracy::9b09e81a9db6,techStocks 2050 LTR01_01,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTR01_01::clf_binary_accuracy::9b09e81a9db6,techUseNet 2050 LTR01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity capacity_Carrier_sum 2050 Biomass::clf_binary_accuracy::7f881ab56763,Electricity capacity_Carrier_sum 2050 Biomass,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity capacity_Carrier_share 2050 Nuclear::clf_binary_accuracy::784b8dbd96b0,Electricity capacity_Carrier_share 2050 Nuclear,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 IOC01_02::clf_binary_accuracy::62310f0c9f34,techStocks 2050 IOC01_02,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TRH01_06::clf_softprob_accuracy::d0d901116600,techUseNet 2050 TRH01_06,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 TRH01_08::clf_binary_accuracy::952f1c4f1266,techUseNet 2050 TRH01_08,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TRH01_08::clf_softprob_accuracy::8ad7bf0ceef9,techUseNet 2050 TRH01_08,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 neE02_09::clf_binary_accuracy::4ae4d5e3ea0b,techUseNet 2050 neE02_09,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 neE02_09::clf_softprob_accuracy::c960204ea65a,techUseNet 2050 neE02_09,techUseNet,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techUseNet 2050 neE02_10::clf_binary_accuracy::c5a97c5d861c,techUseNet 2050 neE02_10,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TRB01_07::clf_binary_accuracy::a946aa516c8b,techUseNet 2050 TRB01_07,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 LTS01_10::clf_softprob_accuracy::09290eb9fd4d,techStocks 2050 LTS01_10,techStocks,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+techStocks 2050 PNL01_03::clf_binary_accuracy::803a652e338d,techStocks 2050 PNL01_03,techStocks,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 LTR02_04::clf_binary_accuracy::7d092032b0c7,techUseNet 2050 LTR02_04,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+Electricity generation_Carrier_share 2050 Hydrogen::clf_softprob_accuracy::515b3afd179d,Electricity generation_Carrier_share 2050 Hydrogen,other,classreg_clf,clf_softprob_accuracy,7931,2.0,classreg/classifier,2379.2999999999997
+Electricity generation_Carrier_share 2050 Nuclear::clf_binary_accuracy::1389fdf525e2,Electricity generation_Carrier_share 2050 Nuclear,other,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techUseNet 2050 TRB01_01::clf_binary_accuracy::d01253b2ee28,techUseNet 2050 TRB01_01,techUseNet,hurdle_clf,clf_binary_accuracy,7931,2.0,hurdle/classifier,2379.2999999999997
+techStocks 2050 Amm01_02::reg_rmse::83e33d2748ab,techStocks 2050 Amm01_02,techStocks,hurdle_reg,reg_rmse,2269,,hurdle/regressor,2269.0
+techUseNet 2050 Amm01_02::reg_rmse::83e33d2748ab,techUseNet 2050 Amm01_02,techUseNet,hurdle_reg,reg_rmse,2269,,hurdle/regressor,2269.0
+techStocks 2050 HTI01_02::reg_rmse::a73cfedb4fd1,techStocks 2050 HTI01_02,techStocks,hurdle_reg,reg_rmse,2264,,hurdle/regressor,2264.0
+techUseNet 2050 HTI01_02::reg_rmse::e0aa3244dba5,techUseNet 2050 HTI01_02,techUseNet,hurdle_reg,reg_rmse,2264,,hurdle/regressor,2264.0
+techUseNet 2050 RFS02_04::reg_rmse::94507a14fc34,techUseNet 2050 RFS02_04,techUseNet,hurdle_reg,reg_rmse,2258,,hurdle/regressor,2258.0
+techStocks 2050 RFS02_04::reg_rmse::94507a14fc34,techStocks 2050 RFS02_04,techStocks,hurdle_reg,reg_rmse,2258,,hurdle/regressor,2258.0
+techStocks 2050 TAI01_05::reg_rmse::685dd86c7eb3,techStocks 2050 TAI01_05,techStocks,hurdle_reg,reg_rmse,2258,,hurdle/regressor,2258.0
+techUseNet 2050 TAI01_05::reg_rmse::30825a98bd43,techUseNet 2050 TAI01_05,techUseNet,hurdle_reg,reg_rmse,2258,,hurdle/regressor,2258.0
+comPrices 2050 Fuel Oil::reg_rmse::6357808d8ed7,comPrices 2050 Fuel Oil,comPrices,hurdle_reg,reg_rmse,2232,,hurdle/regressor,2232.0
+techStocks 2050 PNL01_10::reg_rmse::6859160b64c8,techStocks 2050 PNL01_10,techStocks,hurdle_reg,reg_rmse,2225,,hurdle/regressor,2225.0
+techUseNet 2050 PNL01_10::reg_rmse::603e39dfc4a9,techUseNet 2050 PNL01_10,techUseNet,hurdle_reg,reg_rmse,2225,,hurdle/regressor,2225.0
+techUseNet 2050 EPF01_01::reg_rmse::5167fe60f53b,techUseNet 2050 EPF01_01,techUseNet,hurdle_reg,reg_rmse,2139,,hurdle/regressor,2139.0
+Methanol Production 2050::reg_rmse::a1b72f4e81bb,Methanol Production 2050,other,hurdle_reg,reg_rmse,2127,,hurdle/regressor,2127.0
+techUseNet 2050 ICH01_12::reg_rmse::f5f8c889ceed,techUseNet 2050 ICH01_12,techUseNet,hurdle_reg,reg_rmse,2126,,hurdle/regressor,2126.0
+techStocks 2050 ICH01_11::reg_rmse::4d662f1ea01e,techStocks 2050 ICH01_11,techStocks,hurdle_reg,reg_rmse,2125,,hurdle/regressor,2125.0
+techUseNet 2050 ICH01_04::reg_rmse::5c0ccb7a75d6,techUseNet 2050 ICH01_04,techUseNet,hurdle_reg,reg_rmse,2083,,hurdle/regressor,2083.0
+techStocks 2050 ICH01_04::reg_rmse::5c0ccb7a75d6,techStocks 2050 ICH01_04,techStocks,hurdle_reg,reg_rmse,2083,,hurdle/regressor,2083.0
+techStocks 2050 IGS01_01::reg_rmse::2b4ed62ccf7b,techStocks 2050 IGS01_01,techStocks,hurdle_reg,reg_rmse,2048,,hurdle/regressor,2048.0
+techUseNet 2050 IGS01_01::reg_rmse::2b4ed62ccf7b,techUseNet 2050 IGS01_01,techUseNet,hurdle_reg,reg_rmse,2048,,hurdle/regressor,2048.0
+techUseNet 2050 HTI01_16::reg_rmse::56c6610b784a,techUseNet 2050 HTI01_16,techUseNet,hurdle_reg,reg_rmse,1855,,hurdle/regressor,1855.0
+techStocks 2050 HTI01_16::reg_rmse::e36ba4505de8,techStocks 2050 HTI01_16,techStocks,hurdle_reg,reg_rmse,1855,,hurdle/regressor,1855.0
+techUseNet 2050 ICH01_03::reg_rmse::ee60507db771,techUseNet 2050 ICH01_03,techUseNet,hurdle_reg,reg_rmse,1806,,hurdle/regressor,1806.0
+techStocks 2050 ICH01_03::reg_rmse::ee60507db771,techStocks 2050 ICH01_03,techStocks,hurdle_reg,reg_rmse,1806,,hurdle/regressor,1806.0
+techUseNet 2050 RFS04_01::reg_rmse::0d89820c37cb,techUseNet 2050 RFS04_01,techUseNet,hurdle_reg,reg_rmse,1798,,hurdle/regressor,1798.0
+techStocks 2050 RFS04_01::reg_rmse::0d89820c37cb,techStocks 2050 RFS04_01,techStocks,hurdle_reg,reg_rmse,1798,,hurdle/regressor,1798.0
+techUseNet 2050 Gas06_01::reg_rmse::5b89e43d6a1f,techUseNet 2050 Gas06_01,techUseNet,hurdle_reg,reg_rmse,1657,,hurdle/regressor,1657.0
+techStocks 2050 ICH01_01::reg_rmse::73fe31cfae25,techStocks 2050 ICH01_01,techStocks,hurdle_reg,reg_rmse,1656,,hurdle/regressor,1656.0
+techUseNet 2050 ICH01_01::reg_rmse::73fe31cfae25,techUseNet 2050 ICH01_01,techUseNet,hurdle_reg,reg_rmse,1656,,hurdle/regressor,1656.0
+techUseNet 2050 TNB01_06::reg_rmse::569fc541cb06,techUseNet 2050 TNB01_06,techUseNet,hurdle_reg,reg_rmse,1625,,hurdle/regressor,1625.0
+techStocks 2050 TNB01_06::reg_rmse::fa909db6b86f,techStocks 2050 TNB01_06,techStocks,hurdle_reg,reg_rmse,1625,,hurdle/regressor,1625.0
+Electricity generation_Carrier_sum 2050 Biomass::reg_rmse::19b85ab31fe2,Electricity generation_Carrier_sum 2050 Biomass,other,hurdle_reg,reg_rmse,1621,,hurdle/regressor,1621.0
+Electricity capacity_Carrier_sum 2050 Biomass::reg_rmse::9262d0e15eb0,Electricity capacity_Carrier_sum 2050 Biomass,other,hurdle_reg,reg_rmse,1618,,hurdle/regressor,1618.0
+Electricity generation_Carrier_share 2050 Biomass::reg_rmse::a5ee2026f73d,Electricity generation_Carrier_share 2050 Biomass,other,hurdle_reg,reg_rmse,1615,,hurdle/regressor,1615.0
+techUseNet 2050 PNL01_12::reg_rmse::ce4b9cfefe5c,techUseNet 2050 PNL01_12,techUseNet,hurdle_reg,reg_rmse,1613,,hurdle/regressor,1613.0
+techStocks 2050 PNL01_12::reg_rmse::9c73df14c99a,techStocks 2050 PNL01_12,techStocks,hurdle_reg,reg_rmse,1613,,hurdle/regressor,1613.0
+Electricity capacity_Carrier_share 2050 Biomass::reg_rmse::77566905ce9c,Electricity capacity_Carrier_share 2050 Biomass,other,hurdle_reg,reg_rmse,1613,,hurdle/regressor,1613.0
+techStocks 2050 TNB01_01::reg_rmse::44ca69e22048,techStocks 2050 TNB01_01,techStocks,hurdle_reg,reg_rmse,1591,,hurdle/regressor,1591.0
+techUseNet 2050 TNB01_01::reg_rmse::ea8f58098631,techUseNet 2050 TNB01_01,techUseNet,hurdle_reg,reg_rmse,1591,,hurdle/regressor,1591.0
+techUseNet 2050 IBM01_10::reg_rmse::8e27892ce826,techUseNet 2050 IBM01_10,techUseNet,hurdle_reg,reg_rmse,1536,,hurdle/regressor,1536.0
+techStocks 2050 IBM01_10::reg_rmse::6612d8eb364c,techStocks 2050 IBM01_10,techStocks,hurdle_reg,reg_rmse,1528,,hurdle/regressor,1528.0
+techStocks 2050 IBM01_07::reg_rmse::3a6885656f93,techStocks 2050 IBM01_07,techStocks,hurdle_reg,reg_rmse,1511,,hurdle/regressor,1511.0
+techUseNet 2050 IBM01_07::reg_rmse::3a6885656f93,techUseNet 2050 IBM01_07,techUseNet,hurdle_reg,reg_rmse,1511,,hurdle/regressor,1511.0
+techUseNet 2050 RFP06_01::reg_rmse::946f0c498bac,techUseNet 2050 RFP06_01,techUseNet,hurdle_reg,reg_rmse,1399,,hurdle/regressor,1399.0
+Electricity generation_Carrier_sum 2050 Hydrogen::reg_rmse::65b7ba32eba2,Electricity generation_Carrier_sum 2050 Hydrogen,other,hurdle_reg,reg_rmse,1256,,hurdle/regressor,1256.0
+techStocks 2050 PNL01_08::reg_rmse::58cd7b30c14d,techStocks 2050 PNL01_08,techStocks,hurdle_reg,reg_rmse,1243,,hurdle/regressor,1243.0
+Electricity capacity_Carrier_sum 2050 Hydrogen::reg_rmse::58cd7b30c14d,Electricity capacity_Carrier_sum 2050 Hydrogen,other,hurdle_reg,reg_rmse,1243,,hurdle/regressor,1243.0
+techUseNet 2050 PNL01_08::reg_rmse::986572bf86c2,techUseNet 2050 PNL01_08,techUseNet,hurdle_reg,reg_rmse,1241,,hurdle/regressor,1241.0
+techStocks 2050 TNB01_03::reg_rmse::3a13fa0ae2ce,techStocks 2050 TNB01_03,techStocks,hurdle_reg,reg_rmse,1196,,hurdle/regressor,1196.0
+techUseNet 2050 TNB01_03::reg_rmse::733522739fe5,techUseNet 2050 TNB01_03,techUseNet,hurdle_reg,reg_rmse,1196,,hurdle/regressor,1196.0
+comPrices 2050 Naphtha::reg_rmse::1416d72c29b6,comPrices 2050 Naphtha,comPrices,hurdle_reg,reg_rmse,1150,,hurdle/regressor,1150.0
+techStocks 2050 TNI01_03::reg_rmse::ad039a67ccdc,techStocks 2050 TNI01_03,techStocks,hurdle_reg,reg_rmse,1145,,hurdle/regressor,1145.0
+techUseNet 2050 TNI01_03::reg_rmse::408057f723d0,techUseNet 2050 TNI01_03,techUseNet,hurdle_reg,reg_rmse,1145,,hurdle/regressor,1145.0
+techUseNet 2050 Amm01_05::reg_rmse::ec31e4b2bd22,techUseNet 2050 Amm01_05,techUseNet,hurdle_reg,reg_rmse,1129,,hurdle/regressor,1129.0
+techStocks 2050 Amm01_05::reg_rmse::ec31e4b2bd22,techStocks 2050 Amm01_05,techStocks,hurdle_reg,reg_rmse,1129,,hurdle/regressor,1129.0
+techStocks 2050 IBM01_09::reg_rmse::9cb257bb9b90,techStocks 2050 IBM01_09,techStocks,hurdle_reg,reg_rmse,1049,,hurdle/regressor,1049.0
+techUseNet 2050 IBM01_09::reg_rmse::9cb257bb9b90,techUseNet 2050 IBM01_09,techUseNet,hurdle_reg,reg_rmse,1049,,hurdle/regressor,1049.0
+techUseNet 2050 RFS03_01::reg_rmse::2de1b6a768e0,techUseNet 2050 RFS03_01,techUseNet,hurdle_reg,reg_rmse,967,,hurdle/regressor,967.0
+techStocks 2050 RFS03_01::reg_rmse::2de1b6a768e0,techStocks 2050 RFS03_01,techStocks,hurdle_reg,reg_rmse,967,,hurdle/regressor,967.0
+techStocks 2050 FHI01_06::reg_rmse::8ee4357d0571,techStocks 2050 FHI01_06,techStocks,hurdle_reg,reg_rmse,900,,hurdle/regressor,900.0
+techUseNet 2050 FHI01_06::reg_rmse::8ee4357d0571,techUseNet 2050 FHI01_06,techUseNet,hurdle_reg,reg_rmse,900,,hurdle/regressor,900.0
+techUseNet 2050 RFS03_04::reg_rmse::1b5beca7cdae,techUseNet 2050 RFS03_04,techUseNet,hurdle_reg,reg_rmse,867,,hurdle/regressor,867.0
+techStocks 2050 RFS03_04::reg_rmse::1b5beca7cdae,techStocks 2050 RFS03_04,techStocks,hurdle_reg,reg_rmse,867,,hurdle/regressor,867.0
+techStocks 2050 ICS01_02::reg_rmse::ff31eaecc172,techStocks 2050 ICS01_02,techStocks,hurdle_reg,reg_rmse,776,,hurdle/regressor,776.0
+techUseNet 2050 ICS01_02::reg_rmse::ff31eaecc172,techUseNet 2050 ICS01_02,techUseNet,hurdle_reg,reg_rmse,776,,hurdle/regressor,776.0
+techUseNet 2050 HTI01_07::reg_rmse::8eedf710f02f,techUseNet 2050 HTI01_07,techUseNet,hurdle_reg,reg_rmse,717,,hurdle/regressor,717.0
+techStocks 2050 HTI01_07::reg_rmse::457f9ccd8a34,techStocks 2050 HTI01_07,techStocks,hurdle_reg,reg_rmse,717,,hurdle/regressor,717.0
+techStocks 2050 IBM01_08::reg_rmse::afec09e7b6ca,techStocks 2050 IBM01_08,techStocks,hurdle_reg,reg_rmse,677,,hurdle/regressor,677.0
+techUseNet 2050 IBM01_08::reg_rmse::afec09e7b6ca,techUseNet 2050 IBM01_08,techUseNet,hurdle_reg,reg_rmse,677,,hurdle/regressor,677.0
+comPrices 2050 Butadiene production - Chemical Industry::reg_rmse::c6a16c952d14,comPrices 2050 Butadiene production - Chemical Industry,comPrices,classreg_reg,reg_rmse,644,,classreg/regressor,644.0
+techUseNet 2050 ICH01_02::reg_rmse::3f7fa9df079d,techUseNet 2050 ICH01_02,techUseNet,hurdle_reg,reg_rmse,551,,hurdle/regressor,551.0
+techStocks 2050 ICH01_02::reg_rmse::3f7fa9df079d,techStocks 2050 ICH01_02,techStocks,hurdle_reg,reg_rmse,551,,hurdle/regressor,551.0
+techStocks 2050 IMM01_03::reg_rmse::3b8579eaca1d,techStocks 2050 IMM01_03,techStocks,hurdle_reg,reg_rmse,450,,hurdle/regressor,450.0
+techUseNet 2050 IMM01_03::reg_rmse::3b8579eaca1d,techUseNet 2050 IMM01_03,techUseNet,hurdle_reg,reg_rmse,450,,hurdle/regressor,450.0
+techStocks 2050 HTI01_08::reg_rmse::da6fe8a6104c,techStocks 2050 HTI01_08,techStocks,classreg_reg,reg_rmse,379,,classreg/regressor,379.0
+techUseNet 2050 HTI01_08::reg_rmse::48dd40051f59,techUseNet 2050 HTI01_08,techUseNet,classreg_reg,reg_rmse,379,,classreg/regressor,379.0
+techStocks 2050 RFS04_02::reg_rmse::db6476034353,techStocks 2050 RFS04_02,techStocks,hurdle_reg,reg_rmse,378,,hurdle/regressor + classreg/regressor,378.0
+techUseNet 2050 RFS04_02::reg_rmse::db6476034353,techUseNet 2050 RFS04_02,techUseNet,hurdle_reg,reg_rmse,378,,hurdle/regressor + classreg/regressor,378.0
+Electricity capacity_Carrier_sum 2050 Hydro::reg_rmse::9fb2480e42d9,Electricity capacity_Carrier_sum 2050 Hydro,other,hurdle_reg,reg_rmse,320,,hurdle/regressor,320.0
+Electricity generation_Carrier_sum 2050 Hydro::reg_rmse::b22f1468d3d5,Electricity generation_Carrier_sum 2050 Hydro,other,hurdle_reg,reg_rmse,320,,hurdle/regressor + classreg/regressor,320.0
+techUseNet 2050 PNL01_18::reg_rmse::b22f1468d3d5,techUseNet 2050 PNL01_18,techUseNet,hurdle_reg,reg_rmse,320,,hurdle/regressor + classreg/regressor,320.0
+Electricity capacity_Carrier_share 2050 Hydro::reg_rmse::c5c9c9a48119,Electricity capacity_Carrier_share 2050 Hydro,other,hurdle_reg,reg_rmse,320,,hurdle/regressor,320.0
+techStocks 2050 PNL01_18::reg_rmse::9fb2480e42d9,techStocks 2050 PNL01_18,techStocks,hurdle_reg,reg_rmse,320,,hurdle/regressor,320.0
+techUseNet 2050 HTI01_10::reg_rmse::739a83ce58e1,techUseNet 2050 HTI01_10,techUseNet,hurdle_reg,reg_rmse,316,,hurdle/regressor,316.0
+Electricity capacity_Carrier_share 2050 Hydrogen::reg_rmse::5985829d4914,Electricity capacity_Carrier_share 2050 Hydrogen,other,hurdle_reg,reg_rmse,311,,hurdle/regressor + classreg/regressor,311.0
+Electricity generation_Carrier_share 2050 Hydrogen::reg_rmse::808a26ed1908,Electricity generation_Carrier_share 2050 Hydrogen,other,hurdle_reg,reg_rmse,309,,hurdle/regressor + classreg/regressor,309.0
+techUseNet 2050 HTI01_10::reg_rmse::cdf90c8bcc42,techUseNet 2050 HTI01_10,techUseNet,classreg_reg,reg_rmse,290,,classreg/regressor,290.0
+techStocks 2050 HTI01_10::reg_rmse::30917fb5be87,techStocks 2050 HTI01_10,techStocks,hurdle_reg,reg_rmse,282,,hurdle/regressor + classreg/regressor,282.0
+techStocks 2050 Emi01_03::reg_rmse::82ea36d7f096,techStocks 2050 Emi01_03,techStocks,hurdle_reg,reg_rmse,245,,hurdle/regressor + classreg/regressor,245.0
+techUseNet 2050 Emi01_03::reg_rmse::82ea36d7f096,techUseNet 2050 Emi01_03,techUseNet,hurdle_reg,reg_rmse,245,,hurdle/regressor + classreg/regressor,245.0
+techUseNet 2050 EPB01_05::reg_rmse::5bc708fdbd54,techUseNet 2050 EPB01_05,techUseNet,hurdle_reg,reg_rmse,240,,hurdle/regressor,240.0
+techUseNet 2050 Bio01_03::reg_rmse::5bc708fdbd54,techUseNet 2050 Bio01_03,techUseNet,hurdle_reg,reg_rmse,240,,hurdle/regressor,240.0
+techUseNet 2050 FHI01_05::reg_rmse::8ed82918fa85,techUseNet 2050 FHI01_05,techUseNet,hurdle_reg,reg_rmse,229,,hurdle/regressor + classreg/regressor,229.0
+techStocks 2050 FHI01_05::reg_rmse::8ed82918fa85,techStocks 2050 FHI01_05,techStocks,hurdle_reg,reg_rmse,229,,hurdle/regressor + classreg/regressor,229.0
+techUseNet 2050 HTI01_17::reg_rmse::8f77b29d54a1,techUseNet 2050 HTI01_17,techUseNet,hurdle_reg,reg_rmse,214,,hurdle/regressor + classreg/regressor,214.0
+techStocks 2050 HTI01_17::reg_rmse::d71699920b66,techStocks 2050 HTI01_17,techStocks,hurdle_reg,reg_rmse,214,,hurdle/regressor + classreg/regressor,214.0
+techStocks 2050 ION01_02::reg_rmse::d37ba5711d84,techStocks 2050 ION01_02,techStocks,classreg_reg,reg_rmse,206,,classreg/regressor,206.0
+techUseNet 2050 ION01_02::reg_rmse::d37ba5711d84,techUseNet 2050 ION01_02,techUseNet,classreg_reg,reg_rmse,206,,classreg/regressor,206.0
+techUseNet 2050 ION01_03::reg_rmse::637ec815df94,techUseNet 2050 ION01_03,techUseNet,hurdle_reg,reg_rmse,203,,hurdle/regressor + classreg/regressor,203.0
+techStocks 2050 ION01_03::reg_rmse::637ec815df94,techStocks 2050 ION01_03,techStocks,hurdle_reg,reg_rmse,203,,hurdle/regressor + classreg/regressor,203.0
+techStocks 2050 TRB01_01::reg_rmse::ec9f35df5469,techStocks 2050 TRB01_01,techStocks,hurdle_reg,reg_rmse,195,,hurdle/regressor,195.0
+techUseNet 2050 TRB01_01::reg_rmse::c16f6eaf4172,techUseNet 2050 TRB01_01,techUseNet,hurdle_reg,reg_rmse,195,,hurdle/regressor,195.0
+techStocks 2050 PNL03_02::reg_rmse::30a0e89f2b16,techStocks 2050 PNL03_02,techStocks,hurdle_reg,reg_rmse,170,,hurdle/regressor + classreg/regressor,170.0
+techUseNet 2050 Gas04_01::reg_rmse::bbd102915e39,techUseNet 2050 Gas04_01,techUseNet,hurdle_reg,reg_rmse,127,,hurdle/regressor,127.0
+techUseNet 2050 EPB01_07::reg_rmse::b6b90dbace38,techUseNet 2050 EPB01_07,techUseNet,hurdle_reg,reg_rmse,127,,hurdle/regressor,127.0
+techStocks 2050 Gas04_01::reg_rmse::bbd102915e39,techStocks 2050 Gas04_01,techStocks,hurdle_reg,reg_rmse,127,,hurdle/regressor,127.0
+techStocks 2050 Ser02_02::reg_rmse::a7aa2d86a25a,techStocks 2050 Ser02_02,techStocks,hurdle_reg,reg_rmse,83,,hurdle/regressor,83.0
+techUseNet 2050 Ser02_02::reg_rmse::a7aa2d86a25a,techUseNet 2050 Ser02_02,techUseNet,hurdle_reg,reg_rmse,83,,hurdle/regressor,83.0
+techStocks 2050 PNL01_06::reg_rmse::8182a3d9d2bc,techStocks 2050 PNL01_06,techStocks,hurdle_reg,reg_rmse,77,,hurdle/regressor + classreg/regressor,77.0
+techUseNet 2050 PNL01_06::reg_rmse::d410a41f1113,techUseNet 2050 PNL01_06,techUseNet,hurdle_reg,reg_rmse,77,,hurdle/regressor + classreg/regressor,77.0
+techUseNet 2050 LTS01_06::reg_rmse::f2e64632534a,techUseNet 2050 LTS01_06,techUseNet,hurdle_reg,reg_rmse,76,,hurdle/regressor + classreg/regressor,76.0
+techStocks 2050 LTS01_06::reg_rmse::a56ede1a0b4e,techStocks 2050 LTS01_06,techStocks,hurdle_reg,reg_rmse,76,,hurdle/regressor + classreg/regressor,76.0
+techUseNet 2050 Hyd01_06::reg_rmse::bf9bf3798a3f,techUseNet 2050 Hyd01_06,techUseNet,hurdle_reg,reg_rmse,75,,hurdle/regressor + classreg/regressor,75.0
+techStocks 2050 Hyd01_06::reg_rmse::5052934f910f,techStocks 2050 Hyd01_06,techStocks,hurdle_reg,reg_rmse,71,,hurdle/regressor + classreg/regressor,71.0
+techStocks 2050 Gas03_01::reg_rmse::34743cc142d4,techStocks 2050 Gas03_01,techStocks,hurdle_reg,reg_rmse,68,,hurdle/regressor,68.0
+techUseNet 2050 Gas03_01::reg_rmse::55d0b849bb14,techUseNet 2050 Gas03_01,techUseNet,hurdle_reg,reg_rmse,67,,hurdle/regressor,67.0
+techUseNet 2050 Agr05_01::reg_rmse::024e1f01bf5a,techUseNet 2050 Agr05_01,techUseNet,hurdle_reg,reg_rmse,60,,hurdle/regressor + classreg/regressor,60.0
+techUseNet 2050 RFB03_03::reg_rmse::93b7b11950f7,techUseNet 2050 RFB03_03,techUseNet,hurdle_reg,reg_rmse,58,,hurdle/regressor,58.0
+techStocks 2050 RFB03_03::reg_rmse::93b7b11950f7,techStocks 2050 RFB03_03,techStocks,hurdle_reg,reg_rmse,58,,hurdle/regressor,58.0
+techUseNet 2050 LTR01_02::reg_rmse::007b50b89d7e,techUseNet 2050 LTR01_02,techUseNet,hurdle_reg,reg_rmse,56,,hurdle/regressor + classreg/regressor,56.0
+techStocks 2050 LTR01_02::reg_rmse::fa81bbd64663,techStocks 2050 LTR01_02,techStocks,hurdle_reg,reg_rmse,56,,hurdle/regressor + classreg/regressor,56.0
+techUseNet 2050 PNL01_07::reg_rmse::296f6aed4577,techUseNet 2050 PNL01_07,techUseNet,hurdle_reg,reg_rmse,54,,hurdle/regressor,54.0
+techStocks 2050 Gas04_01::reg_rmse::69b60ec62683,techStocks 2050 Gas04_01,techStocks,classreg_reg,reg_rmse,48,,classreg/regressor,48.0
+techUseNet 2050 EPB01_07::reg_rmse::452121115198,techUseNet 2050 EPB01_07,techUseNet,classreg_reg,reg_rmse,48,,classreg/regressor,48.0
+techUseNet 2050 Gas04_01::reg_rmse::69b60ec62683,techUseNet 2050 Gas04_01,techUseNet,classreg_reg,reg_rmse,48,,classreg/regressor,48.0
+techUseNet 2050 Gas01_04::reg_rmse::58da42520f06,techUseNet 2050 Gas01_04,techUseNet,hurdle_reg,reg_rmse,43,,hurdle/regressor + classreg/regressor,43.0
+techStocks 2050 Gas01_04::reg_rmse::29a429174e3a,techStocks 2050 Gas01_04,techStocks,hurdle_reg,reg_rmse,43,,hurdle/regressor + classreg/regressor,43.0
+techUseNet 2050 RFB03_03::reg_rmse::810768cc685d,techUseNet 2050 RFB03_03,techUseNet,classreg_reg,reg_rmse,38,,classreg/regressor,38.0
+techStocks 2050 RFB03_03::reg_rmse::810768cc685d,techStocks 2050 RFB03_03,techStocks,classreg_reg,reg_rmse,38,,classreg/regressor,38.0
+comPrices 2050 Manure::reg_rmse::1ef8927fd2ce,comPrices 2050 Manure,comPrices,classreg_reg,reg_rmse,36,,classreg/regressor,36.0
+techUseNet 2050 Hyd04_02::reg_rmse::e01ba591af08,techUseNet 2050 Hyd04_02,techUseNet,hurdle_reg,reg_rmse,34,,hurdle/regressor + classreg/regressor,34.0
+techUseNet 2050 PNL01_07::reg_rmse::17e395df1c45,techUseNet 2050 PNL01_07,techUseNet,classreg_reg,reg_rmse,33,,classreg/regressor,33.0
+techStocks 2050 Gas03_01::reg_rmse::bcec542203a9,techStocks 2050 Gas03_01,techStocks,classreg_reg,reg_rmse,32,,classreg/regressor,32.0
+techUseNet 2050 TRH01_06::reg_rmse::1ae37c487886,techUseNet 2050 TRH01_06,techUseNet,classreg_reg,reg_rmse,31,,classreg/regressor,31.0
+techStocks 2050 TRH01_06::reg_rmse::9dc47a1a0955,techStocks 2050 TRH01_06,techStocks,classreg_reg,reg_rmse,31,,classreg/regressor,31.0
+techUseNet 2050 Gas03_01::reg_rmse::6b693e3b834e,techUseNet 2050 Gas03_01,techUseNet,classreg_reg,reg_rmse,31,,classreg/regressor,31.0
+techStocks 2050 Res04_03::reg_rmse::cb5baa5f46d5,techStocks 2050 Res04_03,techStocks,hurdle_reg,reg_rmse,30,,hurdle/regressor,30.0
+techUseNet 2050 Res04_03::reg_rmse::cb5baa5f46d5,techUseNet 2050 Res04_03,techUseNet,hurdle_reg,reg_rmse,30,,hurdle/regressor,30.0
+techUseNet 2050 TRH01_08::reg_rmse::fac9952934f4,techUseNet 2050 TRH01_08,techUseNet,hurdle_reg,reg_rmse,29,,hurdle/regressor + classreg/regressor,29.0
+techStocks 2050 Hyd04_02::reg_rmse::1219468fe300,techStocks 2050 Hyd04_02,techStocks,hurdle_reg,reg_rmse,29,,hurdle/regressor + classreg/regressor,29.0
+techStocks 2050 TRH01_08::reg_rmse::4c8f11d5a1ed,techStocks 2050 TRH01_08,techStocks,hurdle_reg,reg_rmse,29,,hurdle/regressor + classreg/regressor,29.0
+techStocks 2050 IFH01_02::reg_rmse::9c78bfd73d5b,techStocks 2050 IFH01_02,techStocks,hurdle_reg,reg_rmse,29,,hurdle/regressor + classreg/regressor,29.0
+techUseNet 2050 Agr04_01::reg_rmse::615b63e0f392,techUseNet 2050 Agr04_01,techUseNet,classreg_reg,reg_rmse,26,,classreg/regressor,26.0
+techUseNet 2050 Agr04_02::reg_rmse::748bded61fa7,techUseNet 2050 Agr04_02,techUseNet,classreg_reg,reg_rmse,26,,classreg/regressor,26.0
+techStocks 2050 Agr04_02::reg_rmse::748bded61fa7,techStocks 2050 Agr04_02,techStocks,classreg_reg,reg_rmse,26,,classreg/regressor,26.0
+techStocks 2050 Agr04_01::reg_rmse::615b63e0f392,techStocks 2050 Agr04_01,techStocks,classreg_reg,reg_rmse,26,,classreg/regressor,26.0
+techUseNet 2050 Hyd04_01::reg_rmse::b97fe1854702,techUseNet 2050 Hyd04_01,techUseNet,hurdle_reg,reg_rmse,25,,hurdle/regressor + classreg/regressor,25.0
+techUseNet 2050 LTS01_08::reg_rmse::078717d24568,techUseNet 2050 LTS01_08,techUseNet,hurdle_reg,reg_rmse,24,,hurdle/regressor + classreg/regressor,24.0
+techUseNet 2050 RFS01_01::reg_rmse::3b286b81552a,techUseNet 2050 RFS01_01,techUseNet,hurdle_reg,reg_rmse,21,,hurdle/regressor + classreg/regressor,21.0
+techStocks 2050 IOC01_03::reg_rmse::3b809b54060f,techStocks 2050 IOC01_03,techStocks,hurdle_reg,reg_rmse,21,,hurdle/regressor + classreg/regressor,21.0
+techUseNet 2050 IOC01_03::reg_rmse::3b809b54060f,techUseNet 2050 IOC01_03,techUseNet,hurdle_reg,reg_rmse,21,,hurdle/regressor + classreg/regressor,21.0
+techStocks 2050 RFS01_01::reg_rmse::3b286b81552a,techStocks 2050 RFS01_01,techStocks,hurdle_reg,reg_rmse,21,,hurdle/regressor + classreg/regressor,21.0
+techUseNet 2050 Bio01_03::reg_rmse::f19b3b89629a,techUseNet 2050 Bio01_03,techUseNet,classreg_reg,reg_rmse,19,,classreg/regressor,19.0
+techUseNet 2050 EPB01_05::reg_rmse::f19b3b89629a,techUseNet 2050 EPB01_05,techUseNet,classreg_reg,reg_rmse,19,,classreg/regressor,19.0
+techStocks 2050 LTR01_01::reg_rmse::aa5d6ebc0ca1,techStocks 2050 LTR01_01,techStocks,hurdle_reg,reg_rmse,18,,hurdle/regressor + classreg/regressor,18.0
+techUseNet 2050 ICH01_06::reg_rmse::2cd2687e84d0,techUseNet 2050 ICH01_06,techUseNet,hurdle_reg,reg_rmse,18,,hurdle/regressor + classreg/regressor,18.0
+techUseNet 2050 LTR01_01::reg_rmse::6c41bbe18a0a,techUseNet 2050 LTR01_01,techUseNet,hurdle_reg,reg_rmse,18,,hurdle/regressor + classreg/regressor,18.0
+techUseNet 2050 TRB01_06::reg_rmse::649b006fcfb2,techUseNet 2050 TRB01_06,techUseNet,classreg_reg,reg_rmse,16,,classreg/regressor,16.0
+techStocks 2050 Ser02_02::reg_rmse::5c837309d2db,techStocks 2050 Ser02_02,techStocks,classreg_reg,reg_rmse,15,,classreg/regressor,15.0
+techUseNet 2050 RFS03_02::reg_rmse::b2c487d3c1ce,techUseNet 2050 RFS03_02,techUseNet,hurdle_reg,reg_rmse,15,,hurdle/regressor + classreg/regressor,15.0
+techStocks 2050 TRB01_06::reg_rmse::b8516c44b43e,techStocks 2050 TRB01_06,techStocks,classreg_reg,reg_rmse,15,,classreg/regressor,15.0
+techUseNet 2050 Ser02_02::reg_rmse::5c837309d2db,techUseNet 2050 Ser02_02,techUseNet,classreg_reg,reg_rmse,15,,classreg/regressor,15.0
+techStocks 2050 RFS03_02::reg_rmse::b2c487d3c1ce,techStocks 2050 RFS03_02,techStocks,hurdle_reg,reg_rmse,15,,hurdle/regressor + classreg/regressor,15.0
+techUseNet 2050 PNL01_04::reg_rmse::542c63800598,techUseNet 2050 PNL01_04,techUseNet,hurdle_reg,reg_rmse,13,,hurdle/regressor + classreg/regressor,13.0
+techUseNet 2050 PNL01_13::reg_rmse::133775f56f7f,techUseNet 2050 PNL01_13,techUseNet,hurdle_reg,reg_rmse,11,,hurdle/regressor + classreg/regressor,11.0
+techUseNet 2050 LTS01_09::reg_rmse::ab216ed50c2d,techUseNet 2050 LTS01_09,techUseNet,hurdle_reg,reg_rmse,11,,hurdle/regressor + classreg/regressor,11.0
+techUseNet 2050 LTN01_03::reg_rmse::0042a7bb3b56,techUseNet 2050 LTN01_03,techUseNet,hurdle_reg,reg_rmse,10,,hurdle/regressor + classreg/regressor,10.0
+Seasonal Flexibility Capacity 2050::reg_rmse::a727d1fcb0ad,Seasonal Flexibility Capacity 2050,other,hurdle_reg,reg_rmse,10,,hurdle/regressor,10.0
+techStocks 2050 LTN01_06::reg_rmse::a727d1fcb0ad,techStocks 2050 LTN01_06,techStocks,hurdle_reg,reg_rmse,10,,hurdle/regressor + classreg/regressor,10.0
+techUseNet 2050 ICH01_05::reg_rmse::c3f5dbb9f2fc,techUseNet 2050 ICH01_05,techUseNet,hurdle_reg,reg_rmse,10,,hurdle/regressor + classreg/regressor,10.0
+techStocks 2050 LTN01_03::reg_rmse::ebc9509f46af,techStocks 2050 LTN01_03,techStocks,hurdle_reg,reg_rmse,10,,hurdle/regressor + classreg/regressor,10.0
+techUseNet 2050 TRB01_01::reg_rmse::7a8c458ec709,techUseNet 2050 TRB01_01,techUseNet,classreg_reg,reg_rmse,9,,classreg/regressor,9.0
+techStocks 2050 neE02_20::reg_rmse::15826d30c77f,techStocks 2050 neE02_20,techStocks,classreg_reg,reg_rmse,9,,classreg/regressor,9.0
+techUseNet 2050 neE02_20::reg_rmse::15826d30c77f,techUseNet 2050 neE02_20,techUseNet,classreg_reg,reg_rmse,9,,classreg/regressor,9.0
+techStocks 2050 TRB01_01::reg_rmse::62aa899c0ff7,techStocks 2050 TRB01_01,techStocks,classreg_reg,reg_rmse,9,,classreg/regressor,9.0
+techStocks 2050 PNL01_13::reg_rmse::47ae0dcf35b1,techStocks 2050 PNL01_13,techStocks,hurdle_reg,reg_rmse,8,,hurdle/regressor + classreg/regressor,8.0
+techUseNet 2050 EPB01_01::reg_rmse::df6497bde9d4,techUseNet 2050 EPB01_01,techUseNet,classreg_reg,reg_rmse,8,,classreg/regressor,8.0
+techUseNet 2050 TRB01_07::reg_rmse::16f1ee4f2306,techUseNet 2050 TRB01_07,techUseNet,hurdle_reg,reg_rmse,7,,hurdle/regressor + classreg/regressor,7.0
+techStocks 2050 PNL01_04::reg_rmse::adaa14a63c0b,techStocks 2050 PNL01_04,techStocks,hurdle_reg,reg_rmse,7,,hurdle/regressor + classreg/regressor,7.0
+techUseNet 2050 IGS01_02::reg_rmse::bbd26b7a3648,techUseNet 2050 IGS01_02,techUseNet,classreg_reg,reg_rmse,7,,classreg/regressor,7.0
+techStocks 2050 Res04_04::reg_rmse::5035edd61d9a,techStocks 2050 Res04_04,techStocks,classreg_reg,reg_rmse,7,,classreg/regressor,7.0
+techUseNet 2050 Res04_04::reg_rmse::5035edd61d9a,techUseNet 2050 Res04_04,techUseNet,classreg_reg,reg_rmse,7,,classreg/regressor,7.0
+techStocks 2050 IGS01_02::reg_rmse::bbd26b7a3648,techStocks 2050 IGS01_02,techStocks,classreg_reg,reg_rmse,7,,classreg/regressor,7.0
+techUseNet 2050 IGS01_03::reg_rmse::dfd3282bfc00,techUseNet 2050 IGS01_03,techUseNet,hurdle_reg,reg_rmse,6,,hurdle/regressor + classreg/regressor,6.0
+techStocks 2050 TRB01_07::reg_rmse::ee4368803767,techStocks 2050 TRB01_07,techStocks,hurdle_reg,reg_rmse,6,,hurdle/regressor + classreg/regressor,6.0
+techStocks 2050 IGS01_03::reg_rmse::dfd3282bfc00,techStocks 2050 IGS01_03,techStocks,hurdle_reg,reg_rmse,6,,hurdle/regressor + classreg/regressor,6.0

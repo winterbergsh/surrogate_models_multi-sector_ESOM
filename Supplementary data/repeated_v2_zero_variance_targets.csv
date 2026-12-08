@@ -1,0 +1,8 @@
+target,output_group,splits_with_constant_training_target,number_of_splits_with_constant_training_target,splits,distinct_values_in_archive,modal_value,archive_rows_different_from_modal_value,archive_rows,nmae_nrmse_policy
+comPrices 2050 Natural Gas LD,comPrices,27,1,10,3,0.0,2,9331,undefined when the training range is exactly zero; RTA@5% retained
+techStocks 2050 IBM01_15,techStocks,27;37;47;67;97,5,10,2,0.0,1,9331,undefined when the training range is exactly zero; RTA@5% retained
+techStocks 2050 LTS01_10,techStocks,17;57,2,10,2,0.0,1,9331,undefined when the training range is exactly zero; RTA@5% retained
+techUseNet 2050 EPM01_01,techUseNet,27;37;47;67;97,5,10,2,0.0,1,9331,undefined when the training range is exactly zero; RTA@5% retained
+techUseNet 2050 IBM01_15,techUseNet,27;37;47;67;97,5,10,2,0.0,1,9331,undefined when the training range is exactly zero; RTA@5% retained
+techUseNet 2050 ICH01_16,techUseNet,27,1,10,3,0.1,2,9331,undefined when the training range is exactly zero; RTA@5% retained
+techUseNet 2050 LTS01_10,techUseNet,17;57,2,10,2,0.0,1,9331,undefined when the training range is exactly zero; RTA@5% retained

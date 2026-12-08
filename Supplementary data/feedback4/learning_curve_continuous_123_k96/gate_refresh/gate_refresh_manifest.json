@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "start_utc": "2026-11-19T00:40:44.992+00:00",
+  "pairs": [
+    [
+      "BioEnergy Imports 2050",
+      7931
+    ],
+    [
+      "comPrices 2050 Heat LT Houses A+,A,B",
+      7931
+    ],
+    [
+      "techStocks 2050 IFH01_01",
+      7931
+    ],
+    [
+      "totalCosts",
+      7931
+    ]
+  ],
+  "reason": "Replace the four timing-gate rows so no pilot timing contributes to the final 123-target means.",
+  "end_utc": "2026-11-19T00:43:11.566+00:00",
+  "elapsed_seconds": 146.57468032836914,
+  "replaced_pilot_rows": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\gate_refresh\\benchmark_gate_per_target.csv",
+  "results_sha256": "64ab4bec9e2d33e4bd19b2c7adb3b764c890f30848befad678061cf0b412b2c5",
+  "details_sha256": "db4b7983aa2bc78a4c90c6f548049815ebbc3474ae819805ae4c7cc933854dbb",
+  "system_load_sha256": "97b017c86d8dad3b10a9f613cbf193d3b7a57603fbd55035fbeb9bd5a2ee6cc2",
+  "system_load_summary": {
+    "samples": 48,
+    "other_cpu_logical_equivalent_median": 35.6845,
+    "other_cpu_logical_equivalent_p90": 90.0173,
+    "available_ram_gb_min": 372.792614912
+  },
+  "postprocessing_recovery": {
+    "initial_failure": "KeyError('kind')",
+    "failure_context": "Validator expected grouped kind/fit_events records; detail log uses event-level model/phase records.",
+    "recovery_action": "Validated existing refits and merged outputs using event-level records; no model fits were repeated.",
+    "recovered_utc": "2026-11-19T01:17:14.540+00:00"
+  }
+}

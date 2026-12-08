@@ -1,0 +1,362 @@
+{
+  "status": "complete",
+  "run_id": "20261119T010317.999506Z",
+  "start_utc": "2026-11-19T01:03:18.001+00:00",
+  "end_utc": "2026-11-19T01:04:24.584+00:00",
+  "elapsed_seconds": 66.58327746391296,
+  "prior_failed_attempts": [],
+  "prior_attempts": [
+    {
+      "status": "task_outputs_completed_but_orchestration_failed",
+      "attempt_log_starts_utc": [
+        "2026-11-19T00:51:49Z",
+        "2026-11-19T00:52:05Z"
+      ],
+      "completed_task_outputs": 6,
+      "actual_model_fit_calls": 384,
+      "reason": "UnboundLocalError: configured_cv_workers was referenced before assignment during final processor-slot validation.",
+      "recovery": "The six interim task JSONs were archived and will not be reused; the final run will refit all tasks with corrected worker-budget initialization and single-layer fit-event instrumentation."
+    },
+    {
+      "run_id": "20261119T005545.689498Z",
+      "status": "all_tasks_fitted_but_postprocessing_failed",
+      "completed_task_outputs": 6,
+      "actual_model_fit_calls": 384,
+      "fit_event_records_captured": 183,
+      "fit_event_logging_note": "Weighted-estimator events were absent because its override is not the inherited base fit method; the missing decorator is restored for the clean run.",
+      "reason": "ValueError: Filter truth rows are not aligned; individual filter labels are distinct and must be ORed before comparison with the union label.",
+      "recovery": "Task outputs were archived, test-order and union-label checks reproduced the required alignment, and all six tasks will be rerun with corrected postprocessing and event logging."
+    },
+    {
+      "status": "failed_before_model_fit",
+      "elapsed_seconds": 4.019365310668945,
+      "resource_samples": 1,
+      "failed_tasks": [
+        [
+          "costs",
+          "accuracy"
+        ],
+        [
+          "costs",
+          "weighted_ap"
+        ],
+        [
+          "co2",
+          "accuracy"
+        ],
+        [
+          "co2",
+          "weighted_ap"
+        ],
+        [
+          "unserved",
+          "accuracy"
+        ],
+        [
+          "unserved",
+          "weighted_ap"
+        ]
+      ],
+      "failure_signatures": [
+        "NameError: name 'N_SPLITS' is not defined"
+      ],
+      "model_fit_calls": 0
+    },
+    {
+      "run_id": "20261119T005856.969956Z",
+      "status": "superseded_invalid_workload_accounting",
+      "run_manifest_path": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier\\run_manifest.json",
+      "run_manifest_sha256": "eb7fd82fcee8dae0125b3bff096c668a6c8f38dcea8c652aa82e8aac7d50081c",
+      "completed_fit_calls": 384,
+      "measured_peak_concurrent_fit_calls": 96,
+      "other_cpu_values_used_in_final_report": false,
+      "reason": "The prior sampler created new psutil Process objects for descendants at every sample, so their first cpu_percent() readings were zero. Its non-runner CPU-equivalent values are not valid workload estimates."
+    }
+  ],
+  "labels": {
+    "scenario_count": 10000,
+    "filter_counts": {
+      "costs": 178,
+      "co2": 608,
+      "unserved": 33,
+      "any": 669
+    },
+    "thresholds": {
+      "costs": {
+        "variable": "totalCosts",
+        "threshold": 65000.0
+      },
+      "co2": {
+        "variable": "CO2_Price",
+        "threshold": 1500.0
+      },
+      "unserved": {
+        "variable": "techUseNet",
+        "technology": "PNL_UD",
+        "threshold": 1.0
+      }
+    },
+    "overlap_counts": {
+      "costs_and_co2": 117,
+      "costs_and_unserved": 33,
+      "co2_and_unserved": 33,
+      "all_three": 33
+    },
+    "helper": "Single_target.data_prep_single._apply_data_quality_filters",
+    "threshold_helper": "Single_target.data_prep_single._threshold_for_target"
+  },
+  "data": {
+    "input_parameters_path": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\data\\SSEREP 10K\\lookup_table_parameters.parquet",
+    "model_results_path": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\data\\SSEREP 10K\\Model_Results.parquet.bak",
+    "model_results_role": "pre-filter simulation results; includes all 10,000 input scenarios",
+    "source_selection_note": "The filtered Model_Results.parquet contains only the 9,331 retained scenarios; labels are generated from the pre-filter backup and checked against the exact data-preparation helper.",
+    "filtered_model_results_path": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\data\\SSEREP 10K\\Model_Results.parquet",
+    "filtered_model_results_sha256": "eb494b2a9dbb9278b75c3340c52455b535bbf5660cab9da29a029c6718c0f440",
+    "label_logic": "Single_target.data_prep_single threshold and row-filter helpers; direct component labels verified against their excluded-row union"
+  },
+  "code_sha256": {
+    "runner": "06396933932e1290167248090c25ec010c4fa712f63ac72b103d40ba60e6f160",
+    "fb_common": "d204e9d38357abcca638488eadc6bdcaae55091b673b4da3a2449453e3143d8c",
+    "data_prep_single": "ba2d2a6ec0a362f7b161657ba34eaeac6595f870915c88bda60530591d47062d",
+    "settings_single": "0bb377da680244c1600a0ce00ae4ab1c52e2b3e58cb6c23eb82bb361068f2945",
+    "reporting_script": "3e4948b0b5d6201940f0fcfc9da3eae463234ff070425742cc61f632edef2f46"
+  },
+  "validation": {
+    "scenario_count": 10000,
+    "train_count": 8500,
+    "test_count": 1500,
+    "test_size": 0.15,
+    "split_seed": 7,
+    "shuffle": true,
+    "all_features_input_only": true,
+    "numeric_features": [
+      "Buildings demand",
+      "Steel Production",
+      "Chemical Production",
+      "Passenger Cars",
+      "Bunker aviation",
+      "Bunker navigation",
+      "Agriculture neGHG CH4",
+      "Agriculture neGHG N2O",
+      "Wind offshore Costs",
+      "Wind offshore Potential",
+      "Solar PV Costs",
+      "Nuclear Costs",
+      "Hydrogen Import Potential",
+      "Biomass Import Potential",
+      "Biomass Import Price",
+      "Ammonia Import Potential",
+      "Ammonia Import Price",
+      "CCS potential",
+      "Flexibility Costs",
+      "LNG Price",
+      "Electricity Trade Price",
+      "Weather Conditions",
+      "Electricity Trade Ratio",
+      "Electricity Trade Volume",
+      "WACC",
+      "Hydrogen Import Price",
+      "Solar PV Potential",
+      "Nuclear Potential",
+      "Bunker Emission Reduction",
+      "End-of-Life Emission Reduction"
+    ],
+    "numeric_feature_count": 30,
+    "cv_folds": 6,
+    "train_positive_counts": {
+      "excl_costs": 150,
+      "excl_co2": 522,
+      "excl_unserved": 27
+    },
+    "test_positive_counts": {
+      "excl_costs": 28,
+      "excl_co2": 86,
+      "excl_unserved": 6
+    }
+  },
+  "models": {
+    "accuracy": "fb_common.RobustXGBC-compatible estimator with fb_common.CLF_DIST, 10 draws, six-fold CV, accuracy scoring",
+    "accuracy_implementation_note": "Direct RandomizedSearchCV matches fb_common.tuned_classifier's estimator, search distribution, scoring, folds and seed, but uses n_jobs=24 in each of four supervisor processes because the helper hard-codes n_jobs=1. Joblib's threading backend is used for CV, with each worker thread assigned a Windows processor-group slot; the allocation is group 0: up to 64 CV workers within 64 logical processors; group 1: up to 32 CV workers within 32 logical processors. A nested loky smoke test did not complete, so loky was not used for nested CV.",
+    "weighted_ap": "RobustXGBC-compatible XGBoost with fold-specific scale_pos_weight and average-precision CV scoring",
+    "weighted_headline": "Weighted average-precision tuned; accuracy tuning is retained as a secondary comparison",
+    "combined_thresholds": "Default 0.5 and per-filter thresholds maximizing balanced accuracy on six-fold OOF predictions from training rows only",
+    "oof_threshold_implementation_note": "The six-fold training-only OOF threshold fits run serially after tuning to avoid creating another 24-worker pool per supervisor."
+  },
+  "bootstrap": {
+    "replicates": 1000,
+    "seed": 106,
+    "method": "stratified resampling within held-out true class to avoid undefined ROC-AUC/AP in rare-positive replicates"
+  },
+  "resources": {
+    "logical_processor_cap": 96,
+    "supervisor_processes_max": 4,
+    "cv_workers_each": 24,
+    "cv_worker_backend": "joblib threading; one fit per worker thread; each worker thread assigned one processor-group slot",
+    "processor_groups": [
+      {
+        "group_id": 0,
+        "logical_processors": 64
+      },
+      {
+        "group_id": 1,
+        "logical_processors": 32
+      }
+    ],
+    "worker_group_layout": [
+      {
+        "group_id": 0,
+        "logical_processors": 64,
+        "cv_worker_processes": 64
+      },
+      {
+        "group_id": 1,
+        "logical_processors": 32,
+        "cv_worker_processes": 32
+      }
+    ],
+    "expected_cv_worker_group_capacity": {
+      "0": 64,
+      "1": 32
+    },
+    "configured_cv_workers": 96,
+    "observed_cv_worker_group_assignment_counts": {
+      "0": 98,
+      "1": 46
+    },
+    "cv_worker_affinity_events": 144,
+    "cv_worker_thread_instances": 144,
+    "cv_worker_slots_returned_after_run": 96,
+    "cv_worker_affinity_file": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\cv_worker_affinity_20261119T010317.999506Z.jsonl",
+    "cv_fit_event_file": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\cv_fit_events_20261119T010317.999506Z.jsonl",
+    "expected_fit_calls_from_uncached_tasks": 384,
+    "observed_fit_calls": 384,
+    "measured_peak_concurrent_fit_calls": 96,
+    "xgboost_threads_per_fit": 1,
+    "blas_threads": 1,
+    "peak_overlapping_model_tasks": 4,
+    "estimated_peak_cv_workers_from_task_overlap": 96,
+    "load_samples": 10,
+    "load_accounting_method": "Per-process CPU-time deltas over each sample interval for the runner process and its descendants; non-runner CPU equivalents are system CPU equivalents minus the measured runner process-tree total.",
+    "system_cpu_percent_median": 7.1,
+    "system_cpu_percent_p90": 41.32999999999999,
+    "other_cpu_logical_equivalent_median": 2.4081637935897646,
+    "other_cpu_logical_equivalent_p90": 12.412777363253854,
+    "available_ram_gb_min": 372.559949824,
+    "worker_pids": [
+      14752,
+      23488,
+      25940,
+      32128
+    ],
+    "peak_sampled_process_tree_descendants": 4,
+    "peak_sampled_cpu_active_descendants_over_0_5_pct": 4,
+    "load_sample_interval_seconds": 3
+  },
+  "environment": {
+    "python": "3.11.14",
+    "executable": "C:\\Users\\fattahia\\AppData\\Local\\miniconda3\\envs\\p311\\python.exe",
+    "platform": "Windows-10-10.0.26100-SP0",
+    "processor": "AMD64 Family 26 Model 2 Stepping 1, AuthenticAMD",
+    "cpu_model": "AMD EPYC 9475F 48-Core Processor",
+    "logical_processors": 96,
+    "physical_cores": 48,
+    "xgboost": "3.1.3",
+    "scikit_learn": "1.5.2",
+    "numpy": "2.4.1",
+    "pandas": "2.3.3",
+    "joblib": "1.5.3",
+    "scipy": "1.17.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "outputs": {
+    "labels": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\exclusion_labels.csv",
+    "metrics": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\exclusion_classifier_metrics.csv",
+    "bootstrap_ci": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\exclusion_classifier_bootstrap_ci.csv",
+    "top_features": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\exclusion_classifier_top_features.csv",
+    "test_predictions": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\exclusion_classifier_test_predictions.csv",
+    "report": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\README.txt",
+    "scenario_type_breakdown": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\exclusion_scenario_type_breakdown.csv",
+    "system_load": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\system_load_20261119T010317.999506Z.csv",
+    "cv_worker_affinity": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\cv_worker_affinity_20261119T010317.999506Z.jsonl",
+    "cv_fit_events": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\cv_fit_events_20261119T010317.999506Z.jsonl",
+    "figures": [
+      "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\figures\\exclusion_confusion_matrices.png",
+      "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\figures\\exclusion_precision_recall_curves.png",
+      "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\exclusion_classifier_final\\figures\\exclusion_recall_by_scenario_type.png"
+    ],
+    "supplementary_material": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\R1\\Supplementary material_R1.docx",
+    "response_to_reviewers": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\Response to Reviewers_R1.docx",
+    "clean_manuscript": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\Manuscript_Clean_R1.docx",
+    "tracked_manuscript": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\Manuscript_Tracked_R1.docx",
+    "cover_letter": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\R1\\Cover letter_R1.docx",
+    "supplementary_data_package": "R1/Supplementary data/feedback4/exclusion_classifier"
+  },
+  "caveats": [
+    "The 8,500/1,500 random split includes the 669 scenarios removed by the main data filters and differs from the 7,931/1,400 modeling split.",
+    "The weighted classifier uses class weights computed from each CV-training fold; average-precision tuning is the headline for rare filter labels.",
+    "Bootstrap intervals resample within true class and therefore condition on the observed test-set base rate."
+  ],
+  "output_sha256": {
+    "labels": "7b4b7fc89d8c03ef7771ab5b6d850cf3d59c7f26ea49a01f803a1ff358959993",
+    "metrics": "ab0500dc4cf7376b1bd3770aa9290c9e1a4d7008bd0ddeccaef1bcaa469e1d9e",
+    "bootstrap_ci": "c4ce30afaba5f09ca0b0c5684772ab3066c1d5c8fbed99cfccdf1671cf87d705",
+    "top_features": "ad6cd3551e5e628974c3a073a39dcd4123a749041bc9bfac711bc344372e79b9",
+    "test_predictions": "8936c158276df23c6408ab39abe53d3bdfbcc6ec7e6ba0a03f19e9364d1808d7",
+    "report": "1ad8d2397f9f05fb0ea30678fac245c0df4b263631242c5e5fd427e5e0342f0e",
+    "scenario_type_breakdown": "0be68c9c4458c9fb371ae0fd3885bd96d5bccd39ed2a77420b711775f9ec9ec5",
+    "system_load": "9726b22dbe9d25945d677027a571e35f8622b87e3abc91bfcf7ac8c8ce22b425",
+    "cv_worker_affinity": "15eba66decb854bbf5ef3c3a925ae16738e1429114f42c856286584d0e50a932",
+    "confusion_figure": "c67034d56b4428c3eaeae47d33ad0c15eadd10ce2c9086a6ab4875e28ee75aed",
+    "precision_recall_figure": "72ff0fb68d1ba24ca3cd5081f81cd5a83501361a685814de77349077136e46ed",
+    "scenario_type_figure": "5a53ae816fdc563479cd4ffbdf2ce90442c82981886bf4d9a5599e8936367b9a",
+    "task_co2_accuracy": "9f163f2a5e469686866115add61602084806aa6874fb3b078f94c656b39135a9",
+    "task_co2_weighted_ap": "e7007ebac9269d32cc2c58a474f75e5a69bd12def937943828c7b8cef2c2224f",
+    "task_costs_accuracy": "660410620f2e01c1fc38a78d4bb57b4a950028f6e0b92a1507a45d112957e55b",
+    "task_costs_weighted_ap": "464737d9a7531bc53680b017cf47ec019505f39c9bdfde26cf7e4a3ea689d84a",
+    "task_unserved_accuracy": "d56ae8e48941beed70a0400ac903822f184f3e91e65da5f76c5a57a50890a41a",
+    "task_unserved_weighted_ap": "af03c53c177e16815f665cab08e0206bdb6829d5f152ad49193e70e5212a8534",
+    "supplementary_material": "70f1507fef459573e1090f9ff7387148bc37e2521f129a66dd2647db7df6aaca",
+    "response_to_reviewers": "b5f2e19cc16e2472f5c08bfddd40e10da892192ffe6f586502d0dd8bb8f0f9c6",
+    "clean_manuscript": "6cbf3d74a22b39bfa66c9b8f83ee44e6706dcefec56f7d4c8f481004cbb3d576",
+    "tracked_manuscript": "fd61f6a67773128d142d62db244300a1c19fe86b91ff6234260bda1548dee7e0",
+    "cover_letter": "1a93f408b6b5e4300d9d61037dab59424f52faf12b645097924c7ff3c16be7dd"
+  },
+  "document_integration": {
+    "status": "complete",
+    "updated_utc": "2026-11-19T01:17:43+00:00",
+    "files": {
+      "supplementary_material": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\R1\\Supplementary material_R1.docx",
+      "response_to_reviewers": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\Response to Reviewers_R1.docx",
+      "clean_manuscript": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\Manuscript_Clean_R1.docx",
+      "tracked_manuscript": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\Manuscript_Tracked_R1.docx",
+      "cover_letter": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\R1\\Cover letter_R1.docx"
+    }
+  },
+  "updated_utc": "2026-11-19T01:17:43+00:00",
+  "delivery": {
+    "supplementary_data_package": {
+      "path": "R1/Supplementary data/feedback4/exclusion_classifier",
+      "files": {
+        "exclusion_labels.csv": "7b4b7fc89d8c03ef7771ab5b6d850cf3d59c7f26ea49a01f803a1ff358959993",
+        "exclusion_classifier_metrics.csv": "ab0500dc4cf7376b1bd3770aa9290c9e1a4d7008bd0ddeccaef1bcaa469e1d9e",
+        "exclusion_classifier_bootstrap_ci.csv": "c4ce30afaba5f09ca0b0c5684772ab3066c1d5c8fbed99cfccdf1671cf87d705",
+        "exclusion_classifier_top_features.csv": "ad6cd3551e5e628974c3a073a39dcd4123a749041bc9bfac711bc344372e79b9",
+        "exclusion_test_predictions.csv": "8936c158276df23c6408ab39abe53d3bdfbcc6ec7e6ba0a03f19e9364d1808d7",
+        "exclusion_scenario_type_breakdown.csv": "0be68c9c4458c9fb371ae0fd3885bd96d5bccd39ed2a77420b711775f9ec9ec5",
+        "README.txt": "1ad8d2397f9f05fb0ea30678fac245c0df4b263631242c5e5fd427e5e0342f0e",
+        "system_load.csv": "9726b22dbe9d25945d677027a571e35f8622b87e3abc91bfcf7ac8c8ce22b425",
+        "cv_worker_affinity.jsonl": "15eba66decb854bbf5ef3c3a925ae16738e1429114f42c856286584d0e50a932",
+        "cv_fit_events.jsonl": "957a365621f4212ca51026254ad955545ae6981f5de62cb9d76e280fcb78ea23",
+        "figures/exclusion_confusion_matrices.png": "c67034d56b4428c3eaeae47d33ad0c15eadd10ce2c9086a6ab4875e28ee75aed",
+        "figures/exclusion_precision_recall_curves.png": "72ff0fb68d1ba24ca3cd5081f81cd5a83501361a685814de77349077136e46ed",
+        "figures/exclusion_recall_by_scenario_type.png": "5a53ae816fdc563479cd4ffbdf2ce90442c82981886bf4d9a5599e8936367b9a",
+        "searches/task_costs_accuracy.json": "660410620f2e01c1fc38a78d4bb57b4a950028f6e0b92a1507a45d112957e55b",
+        "searches/task_costs_weighted_ap.json": "464737d9a7531bc53680b017cf47ec019505f39c9bdfde26cf7e4a3ea689d84a",
+        "searches/task_co2_accuracy.json": "9f163f2a5e469686866115add61602084806aa6874fb3b078f94c656b39135a9",
+        "searches/task_co2_weighted_ap.json": "e7007ebac9269d32cc2c58a474f75e5a69bd12def937943828c7b8cef2c2224f",
+        "searches/task_unserved_accuracy.json": "d56ae8e48941beed70a0400ac903822f184f3e91e65da5f76c5a57a50890a41a",
+        "searches/task_unserved_weighted_ap.json": "af03c53c177e16815f665cab08e0206bdb6829d5f152ad49193e70e5212a8534"
+      }
+    }
+  }
+}

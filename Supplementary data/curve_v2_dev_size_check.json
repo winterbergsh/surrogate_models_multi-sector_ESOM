@@ -1,0 +1,192 @@
+{
+  "scope": "Development-set size used by the original-search learning curve and by the main-results pipeline",
+  "cohort": {
+    "lhs_input_scenarios": 10000,
+    "removed_by_filters_union": 669,
+    "filter_counts": {
+      "totalCosts_gt65000": 178,
+      "CO2_Price_gt1500": 608,
+      "techUseNet_PNL_UD_gt1": 33
+    },
+    "scenarios_in_filtered_Model_Results": 9331,
+    "manuscript_reported_retained_scenarios": 9333,
+    "note": "The audit finds 9,331 retained scenarios (10,000 - 669); the manuscript's 9,333 is not reproduced by the data files."
+  },
+  "fixed_split": {
+    "call": "train_test_split(np.arange(9331), test_size=0.15, random_state=7, shuffle=True) in fb_common.split",
+    "development_scenarios": 7931,
+    "test_scenarios": 1400,
+    "arithmetic": "n_test = ceil(0.15 * 9331) = ceil(1399.65) = 1400; 9331 - 1400 = 7931",
+    "development_equals_85_percent_of_9331": 7931.349999999999,
+    "verified_by_execution": true,
+    "audit_summary_split": {
+      "method": "RandomState permutation on input-order eligible variants",
+      "test_fraction": 0.15,
+      "seed": 7,
+      "test_count": 1400,
+      "train_count": 7931
+    }
+  },
+  "learning_curve_protocol": {
+    "development_pool_for_nested_subsets": 7931,
+    "sizes_stored_run": [
+      500,
+      1000,
+      2000,
+      3000,
+      4000,
+      5000,
+      6000,
+      7000
+    ],
+    "new_full_size": 7931,
+    "rows_used_per_target": "all 7,931 development scenarios for every one of the 343 targets; scenarios with no stored value for an outcome are zero-filled (fillna(0))",
+    "metric_scale": "SD of the target over the 7,931 development scenarios"
+  },
+  "main_pipeline": {
+    "rule": "test_count = max(1, int(round(N_t * 0.15))); training rows = N_t - test_count, where N_t = scenarios with a stored value for that outcome after the global quality filters (Single_target/data_prep_single.py, inner join on Variant, no zero-filling)",
+    "targets": 343,
+    "targets_with_all_9331_scenarios": 324,
+    "targets_with_fewer_scenarios": 19,
+    "training_rows_value_counts": {
+      "7931": 324,
+      "7930": 12,
+      "7929": 1,
+      "7928": 1,
+      "7926": 1,
+      "7925": 2,
+      "7920": 1,
+      "8": 1
+    },
+    "targets_with_fewer_scenarios_detail": [
+      {
+        "target": "Seasonal Flexibility Capacity 2050",
+        "scenarios_with_outcome": 10,
+        "main_pipeline_test_rows": 2,
+        "main_pipeline_training_rows": 8
+      },
+      {
+        "target": "techUseNet 2050 LTN01_04",
+        "scenarios_with_outcome": 9318,
+        "main_pipeline_test_rows": 1398,
+        "main_pipeline_training_rows": 7920
+      },
+      {
+        "target": "techUseNet 2050 PNL01_08",
+        "scenarios_with_outcome": 9323,
+        "main_pipeline_test_rows": 1398,
+        "main_pipeline_training_rows": 7925
+      },
+      {
+        "target": "techUseNet 2050 IBM01_10",
+        "scenarios_with_outcome": 9323,
+        "main_pipeline_test_rows": 1398,
+        "main_pipeline_training_rows": 7925
+      },
+      {
+        "target": "techUseNet 2050 LTN01_02",
+        "scenarios_with_outcome": 9325,
+        "main_pipeline_test_rows": 1399,
+        "main_pipeline_training_rows": 7926
+      },
+      {
+        "target": "techUseNet 2050 HTI01_15",
+        "scenarios_with_outcome": 9327,
+        "main_pipeline_test_rows": 1399,
+        "main_pipeline_training_rows": 7928
+      },
+      {
+        "target": "techUseNet 2050 Hyd01_04",
+        "scenarios_with_outcome": 9328,
+        "main_pipeline_test_rows": 1399,
+        "main_pipeline_training_rows": 7929
+      },
+      {
+        "target": "techUseNet 2050 Amm01_08",
+        "scenarios_with_outcome": 9329,
+        "main_pipeline_test_rows": 1399,
+        "main_pipeline_training_rows": 7930
+      },
+      {
+        "target": "techStocks 2050 RFS04_01",
+        "scenarios_with_outcome": 9330,
+        "main_pipeline_test_rows": 1400,
+        "main_pipeline_training_rows": 7930
+      },
+      {
+        "target": "techStocks 2050 PNL01_08",
+        "scenarios_with_outcome": 9330,
+        "main_pipeline_test_rows": 1400,
+        "main_pipeline_training_rows": 7930
+      },
+      {
+        "target": "techStocks 2050 LTN01_04",
+        "scenarios_with_outcome": 9330,
+        "main_pipeline_test_rows": 1400,
+        "main_pipeline_training_rows": 7930
+      },
+      {
+        "target": "techStocks 2050 ICH01_04",
+        "scenarios_with_outcome": 9330,
+        "main_pipeline_test_rows": 1400,
+        "main_pipeline_training_rows": 7930
+      },
+      {
+        "target": "techUseNet 2050 Hyd03_01",
+        "scenarios_with_outcome": 9330,
+        "main_pipeline_test_rows": 1400,
+        "main_pipeline_training_rows": 7930
+      },
+      {
+        "target": "techUseNet 2050 Gas05_01",
+        "scenarios_with_outcome": 9330,
+        "main_pipeline_test_rows": 1400,
+        "main_pipeline_training_rows": 7930
+      },
+      {
+        "target": "techStocks 2050 IBM01_09",
+        "scenarios_with_outcome": 9330,
+        "main_pipeline_test_rows": 1400,
+        "main_pipeline_training_rows": 7930
+      },
+      {
+        "target": "Hydrogen Imports 2050",
+        "scenarios_with_outcome": 9330,
+        "main_pipeline_test_rows": 1400,
+        "main_pipeline_training_rows": 7930
+      },
+      {
+        "target": "techUseNet 2050 ICH01_04",
+        "scenarios_with_outcome": 9330,
+        "main_pipeline_test_rows": 1400,
+        "main_pipeline_training_rows": 7930
+      },
+      {
+        "target": "techUseNet 2050 IBM01_09",
+        "scenarios_with_outcome": 9330,
+        "main_pipeline_test_rows": 1400,
+        "main_pipeline_training_rows": 7930
+      },
+      {
+        "target": "techUseNet 2050 RFS04_01",
+        "scenarios_with_outcome": 9330,
+        "main_pipeline_test_rows": 1400,
+        "main_pipeline_training_rows": 7930
+      }
+    ],
+    "sample_size_setting_used_in_logs": []
+  },
+  "amount_different_values_in_logs": {
+    "meaning": "number of distinct float32 target values in the training rows (np.unique), not the number of training rows",
+    "example_target": "BioEnergy Imports 2050",
+    "training_rows": 7931,
+    "distinct_float64_values_in_training_rows": 7931,
+    "distinct_float32_values_in_training_rows": 7929,
+    "logged_value_for_example": 7929,
+    "max_logged_over_343_targets": 7931,
+    "targets_logged_with_7929": 6,
+    "targets_logged_with_7931": 7,
+    "status": "verified for the example target; 7,929 is a count of distinct float32 values, not a sample size"
+  },
+  "about_7800": "No file in the repository reports an 'about 7,800' development size; it is not supported by the verified counts (7,931 for 324 of 343 targets; 7,920-7,930 for 18 targets; 8 for one target with 10 scenarios)."
+}

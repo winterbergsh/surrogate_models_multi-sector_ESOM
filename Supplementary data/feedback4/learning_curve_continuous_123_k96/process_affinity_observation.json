@@ -1,0 +1,24 @@
+{
+  "observed_utc": "2026-11-18T17:20:09+00:00",
+  "process_pid": 10520,
+  "process_start_utc": "2026-11-18T16:08:11+00:00",
+  "logical_processors": 96,
+  "processor_groups": [
+    {
+      "group_id": 0,
+      "logical_processors": 64
+    },
+    {
+      "group_id": 1,
+      "logical_processors": 32
+    }
+  ],
+  "analysis_thread_counts_by_group": {
+    "0": 101
+  },
+  "allowed_processors_per_thread_group": {
+    "0": 64
+  },
+  "thread_count": 101,
+  "concurrency_limit_note": "All observed learning-curve threads were assigned to processor group 0 (64 logical processors); measured peak concurrent CV fits in completed rows was 60."
+}

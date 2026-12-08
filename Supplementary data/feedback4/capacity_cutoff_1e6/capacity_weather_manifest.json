@@ -1,0 +1,36 @@
+{
+  "factor_source": "Single_target/xgb_informed_classifier.py WEATHER_DEPENDENT_K_MAP",
+  "weather": "lookup_table_parameters.parquet, floor and clamp to [1,8], joined on Variant",
+  "template_verification": "All eight cached choices and technology formulas match data/SSEREP 10K/database_template.xlsx.",
+  "observed_weather_regimes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "comparison": "saved five-configuration predictions, original common roster",
+  "tolerance": "CAPACITY_TOLERANCE * max(1, abs(predicted use)); CAPACITY_TOLERANCE=1e-6; relaxed combined adds tau * development maximum",
+  "old_truth_valid_roster_count": 83,
+  "revised_truth_valid_roster_count": 86,
+  "old_only_roster": [],
+  "new_only_roster": [
+    "PNL01_15",
+    "PNL01_16",
+    "PNL01_17"
+  ],
+  "warning": "Workbook choices match the informed-model factors, but the exact simulator implementation and rounding have not been independently established.",
+  "dynamic_admitted_constraints_seed7": 4,
+  "selected_balances_seed7": 9,
+  "fixed_configuration_seeds": [
+    7,
+    11,
+    23,
+    37,
+    53
+  ],
+  "informed_aligned_roster_count": 82,
+  "original_combined_baseline": "Reproduced against saved scenario-level flags for each reported case"
+}

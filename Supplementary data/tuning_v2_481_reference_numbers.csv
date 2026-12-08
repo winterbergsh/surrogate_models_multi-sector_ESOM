@@ -1,0 +1,207 @@
+analysis,quantity,scope,method,n_targets,value_from_files,quoted_value,quoted_in,value_rounded_as_quoted,difference_rounded_minus_quoted,flag
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,All targets,direct,481.0,0.2596680261401873,0.26,response.txt P108/P109; tracked.txt P217 and P352,0.26,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,All targets,direct,481.0,0.2739975425215726,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,All targets,direct,481.0,0.6570711854185468,0.657,tracked.txt P352,0.657,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,All targets,direct,481.0,0.1722958122958123,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,All targets,direct,481.0,0.31490644490644487,0.315,response.txt P108/P109; tracked.txt P217 and P352,0.315,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,All targets,direct,481.0,0.40338134838134837,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,All targets,direct,481.0,,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,All targets,direct,481.0,,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,All targets,hurdle,481.0,0.2156091223979606,0.216,response.txt P108/P109; tracked.txt P217 and P352,0.216,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,All targets,hurdle,481.0,0.2441858692705747,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,All targets,hurdle,481.0,0.6235935773489301,0.624,tracked.txt P352,0.624,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,All targets,hurdle,481.0,0.17832640332640332,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,All targets,hurdle,481.0,0.32332194832194827,0.323,response.txt P108/P109; tracked.txt P217 and P352,0.323,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,All targets,hurdle,481.0,0.41305761805761815,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,All targets,hurdle,481.0,55.71725571725572,56.0,response.txt P108/P109; tracked.txt P352,56.0,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,All targets,hurdle,481.0,0.044058903742226686,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,All targets,classreg,481.0,0.19169796201882144,0.192,response.txt P108/P109; tracked.txt P217 and P352,0.192,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,All targets,classreg,481.0,0.1957176198905933,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,All targets,classreg,481.0,0.6467380675136896,0.647,tracked.txt P352,0.647,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,All targets,classreg,481.0,0.6063112563112563,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,All targets,classreg,481.0,0.7338728838728839,0.734,response.txt P108/P109; tracked.txt P217 and P352,0.734,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,All targets,classreg,481.0,0.8163929313929312,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,All targets,classreg,481.0,65.48856548856548,65.0,response.txt P108/P109; tracked.txt P352,65.0,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,All targets,classreg,481.0,0.06797006412136583,0.068,tracked.txt P352,0.068,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,All targets,quantile,481.0,0.233597029219779,0.234,response.txt P108/P109; tracked.txt P217 and P352,0.234,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,All targets,quantile,481.0,0.2627493191580781,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,All targets,quantile,481.0,0.6849725612610142,0.685,tracked.txt P352,0.685,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,All targets,quantile,481.0,0.4049168399168399,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,All targets,quantile,481.0,0.5322824472824473,0.532,response.txt P108/P109; tracked.txt P217 and P352,0.532,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,All targets,quantile,481.0,0.6123240273240272,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,All targets,quantile,481.0,73.8045738045738,74.0,response.txt P108/P109; tracked.txt P352,74.0,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,All targets,quantile,481.0,0.026070996920408242,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Technology stock,direct,158.0,0.2594689305164149,0.259,tracked.txt P352; response.txt P108/P109 (0.171 vs 0.259),0.259,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Technology stock,direct,158.0,0.2866598820975791,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Technology stock,direct,158.0,0.6448112026145116,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Technology stock,direct,158.0,0.17927215189873416,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Technology stock,direct,158.0,0.2714556962025316,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Technology stock,direct,158.0,0.3272151898734177,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Technology stock,direct,158.0,,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Technology stock,direct,158.0,,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Technology stock,hurdle,158.0,0.20377127363097466,0.204,tracked.txt P352; response.txt P108/P109 (0.171 vs 0.259),0.204,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Technology stock,hurdle,158.0,0.2091239997245912,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Technology stock,hurdle,158.0,0.6013666177988557,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Technology stock,hurdle,158.0,0.18656419529837248,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Technology stock,hurdle,158.0,0.2821021699819168,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Technology stock,hurdle,158.0,0.3401265822784811,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Technology stock,hurdle,158.0,68.35443037974683,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Technology stock,hurdle,158.0,0.05569765688544023,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Technology stock,classreg,158.0,0.17081604336860662,0.171,tracked.txt P352; response.txt P108/P109 (0.171 vs 0.259),0.171,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Technology stock,classreg,158.0,0.1606151182311247,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Technology stock,classreg,158.0,0.6276198958571835,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Technology stock,classreg,158.0,0.7217133815551536,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Technology stock,classreg,158.0,0.7967405063291139,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Technology stock,classreg,158.0,0.8450452079566003,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Technology stock,classreg,158.0,78.48101265822784,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Technology stock,classreg,158.0,0.08865288714780828,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Technology stock,quantile,158.0,0.2245359760590055,0.225,tracked.txt P352; response.txt P108/P109 (0.171 vs 0.259),0.225,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Technology stock,quantile,158.0,0.2366680372036031,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Technology stock,quantile,158.0,0.6643602443340603,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Technology stock,quantile,158.0,0.4640777576853526,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Technology stock,quantile,158.0,0.5380379746835442,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Technology stock,quantile,158.0,0.5856690777576853,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Technology stock,quantile,158.0,86.70886075949366,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Technology stock,quantile,158.0,0.03493295445740944,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Technology use,direct,180.0,0.25269899543852054,0.253,tracked.txt P352; response.txt P108/P109 (0.167 vs 0.253),0.253,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Technology use,direct,180.0,0.25512518207692964,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Technology use,direct,180.0,0.836233045509005,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Technology use,direct,180.0,0.1609246031746032,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Technology use,direct,180.0,0.2531111111111111,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Technology use,direct,180.0,0.3051944444444444,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Technology use,direct,180.0,,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Technology use,direct,180.0,,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Technology use,hurdle,180.0,0.1974504193181167,0.197,tracked.txt P352; response.txt P108/P109 (0.167 vs 0.253),0.197,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Technology use,hurdle,180.0,0.1939480714159561,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Technology use,hurdle,180.0,0.7949796663650387,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Technology use,hurdle,180.0,0.16984523809523805,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Technology use,hurdle,180.0,0.2655436507936508,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Technology use,hurdle,180.0,0.31901984126984123,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Technology use,hurdle,180.0,70.55555555555556,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Technology use,hurdle,180.0,0.055248576120403924,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Technology use,classreg,180.0,0.1673277681548681,0.167,tracked.txt P352; response.txt P108/P109 (0.167 vs 0.253),0.167,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Technology use,classreg,180.0,0.15421654933220896,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Technology use,classreg,180.0,0.8266192672960236,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Technology use,classreg,180.0,0.7221587301587301,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Technology use,classreg,180.0,0.7984642857142857,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Technology use,classreg,180.0,0.8438650793650794,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Technology use,classreg,180.0,81.66666666666667,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Technology use,classreg,180.0,0.08537122728365246,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Technology use,quantile,180.0,0.2188093886922217,0.219,tracked.txt P352; response.txt P108/P109 (0.167 vs 0.253),0.219,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Technology use,quantile,180.0,0.21232070168011094,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Technology use,quantile,180.0,0.8604138103774039,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Technology use,quantile,180.0,0.4792103174603175,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Technology use,quantile,180.0,0.5524206349206349,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Technology use,quantile,180.0,0.5963888888888889,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Technology use,quantile,180.0,90.0,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Technology use,quantile,180.0,0.03388960674629887,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Commodity prices,direct,79.0,0.2502755797909332,0.25,tracked.txt P352,0.25,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Commodity prices,direct,79.0,0.2550925554660624,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Commodity prices,direct,79.0,0.4267728553780668,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Commodity prices,direct,79.0,0.23524412296564193,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Commodity prices,direct,79.0,0.541112115732369,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Commodity prices,direct,79.0,0.7383092224231463,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Commodity prices,direct,79.0,,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Commodity prices,direct,79.0,,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Commodity prices,hurdle,79.0,0.24487409565999926,0.245,tracked.txt P352,0.245,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Commodity prices,hurdle,79.0,0.2547601164973236,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Commodity prices,hurdle,79.0,0.42367450324247796,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Commodity prices,hurdle,79.0,0.2370705244122965,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Commodity prices,hurdle,79.0,0.5425768535262205,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Commodity prices,hurdle,79.0,0.7396835443037975,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Commodity prices,hurdle,79.0,11.39240506329114,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Commodity prices,hurdle,79.0,0.0054014841309339276,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Commodity prices,classreg,79.0,0.236503251431134,0.237,tracked.txt P352,0.237,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Commodity prices,classreg,79.0,0.2530617526540589,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Commodity prices,classreg,79.0,0.41998607813574007,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Commodity prices,classreg,79.0,0.30541591320072325,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Commodity prices,classreg,79.0,0.596012658227848,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Commodity prices,classreg,79.0,0.7899819168173599,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Commodity prices,classreg,79.0,22.78481012658228,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Commodity prices,classreg,79.0,0.013772328359799229,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Commodity prices,quantile,79.0,0.24740504690873433,0.247,tracked.txt P352,0.247,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Commodity prices,quantile,79.0,0.2660520687512572,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Commodity prices,quantile,79.0,0.47720339414952617,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Commodity prices,quantile,79.0,0.27924954792043394,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Commodity prices,quantile,79.0,0.5823598553345388,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Commodity prices,quantile,79.0,0.7678209764918625,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Commodity prices,quantile,79.0,31.645569620253166,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Commodity prices,quantile,79.0,0.002870532882199058,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Other outputs,direct,64.0,0.2913537432721732,0.291,tracked.txt P352,0.291,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Other outputs,direct,64.0,0.3116928234914385,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Other outputs,direct,64.0,0.4677197876053131,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Other outputs,direct,64.0,0.10935267857142855,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Other outputs,direct,64.0,0.3167522321428571,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Other outputs,direct,64.0,0.45414062499999996,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Other outputs,direct,64.0,,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Other outputs,direct,64.0,,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Other outputs,hurdle,64.0,0.259781212583189,0.26,tracked.txt P352,0.26,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Other outputs,hurdle,64.0,0.28475067404538734,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Other outputs,hurdle,64.0,0.4432181154805216,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Other outputs,hurdle,64.0,0.1093303571428571,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Other outputs,hurdle,64.0,0.31694196428571425,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Other outputs,hurdle,64.0,0.4544084821428571,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Other outputs,hurdle,64.0,37.5,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Other outputs,hurdle,64.0,0.03157253068898427,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Other outputs,classreg,64.0,0.25648483981058456,0.256,tracked.txt P352,0.256,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Other outputs,classreg,64.0,0.2806969102997526,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Other outputs,classreg,64.0,0.4679171662912802,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Other outputs,classreg,64.0,0.3670089285714285,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Other outputs,classreg,64.0,0.5671763392857143,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Other outputs,classreg,64.0,0.7009933035714285,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Other outputs,classreg,64.0,40.625,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Other outputs,classreg,64.0,0.03486890346158869,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae,Other outputs,quantile,64.0,0.28051247135938967,0.281,tracked.txt P352,0.281,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",median_nmae,Other outputs,quantile,64.0,0.3101686581314794,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nrmse,Other outputs,quantile,64.0,0.4988957711878279,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta1,Other outputs,quantile,64.0,0.2050334821428571,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta5,Other outputs,quantile,64.0,0.3996205357142857,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_rta10,Other outputs,quantile,64.0,0.5310044642857144,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",share_nmae_lower_than_direct_pct,Other outputs,quantile,64.0,48.4375,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",mean_nmae_reduction_vs_direct,Other outputs,quantile,64.0,0.010841271912783576,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",violation_rate_pct,all 400 technologies,true,400.0,0.34875,0.3,response.txt P108/P109; tracked.txt P217 and P353,0.3,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",violating_pairs,all 400 technologies,true,400.0,1953.0,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",violation_rate_pct,369 consistent technologies,true,369.0,0.0,0.0,response.txt P108/P109; tracked.txt P353,0.0,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",violating_pairs,369 consistent technologies,true,369.0,0.0,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",violation_rate_pct,all 400 technologies,direct,400.0,5.65732142857142,5.7,response.txt P108/P109; tracked.txt P217 and P353,5.7,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",violating_pairs,all 400 technologies,direct,400.0,31681.0,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",violation_rate_pct,369 consistent technologies,direct,369.0,3.5038714672861,3.5,response.txt P108/P109; tracked.txt P353,3.5,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",violating_pairs,369 consistent technologies,direct,369.0,18101.0,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",violation_rate_pct,all 400 technologies,hurdle,400.0,4.13928571428571,4.1,response.txt P108/P109; tracked.txt P217 and P353,4.1,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",violating_pairs,all 400 technologies,hurdle,400.0,23180.0,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",violation_rate_pct,369 consistent technologies,hurdle,369.0,2.34339914827719,2.3,response.txt P108/P109; tracked.txt P353,2.3,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",violating_pairs,369 consistent technologies,hurdle,369.0,12106.0,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",violation_rate_pct,all 400 technologies,classreg,400.0,1.63517857142857,1.6,response.txt P108/P109; tracked.txt P217 and P353,1.6,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",violating_pairs,all 400 technologies,classreg,400.0,9157.0,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",violation_rate_pct,369 consistent technologies,classreg,369.0,1.06542779713511,1.1,response.txt P108/P109; tracked.txt P353,1.1,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",violating_pairs,369 consistent technologies,classreg,369.0,5504.0,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",violation_rate_pct,all 400 technologies,quantile,400.0,4.16428571428571,4.2,response.txt P108/P109; tracked.txt P217 and P353,4.2,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",violating_pairs,all 400 technologies,quantile,400.0,23320.0,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",violation_rate_pct,369 consistent technologies,quantile,369.0,2.76655052264808,2.8,response.txt P108/P109; tracked.txt P353,2.8,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",violating_pairs,369 consistent technologies,quantile,369.0,14292.0,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",coverage_central_interval_pct,nominal 40% (0.3-0.7),quantile,481.0,52.07172557172558,52.1,response.txt P108/P109; tracked.txt P354,52.1,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",interval_width_training_sd,nominal 40% (0.3-0.7),quantile,481.0,0.2970399345973049,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",coverage_central_interval_pct,nominal 60% (0.2-0.8),quantile,481.0,65.27145827145827,65.3,response.txt P108/P109; tracked.txt P354,65.3,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",interval_width_training_sd,nominal 60% (0.2-0.8),quantile,481.0,0.4695698964881968,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",coverage_central_interval_pct,nominal 80% (0.1-0.9),quantile,481.0,78.2996732996733,78.3,response.txt P108/P109; tracked.txt P354,78.3,0.0,matches
+"481-target tuned comparison (five configurations, inner 80/20 split)",interval_width_training_sd,nominal 80% (0.1-0.9),quantile,481.0,0.7346541441496841,,,,,not quoted in the texts
+"481-target tuned comparison (five configurations, inner 80/20 split)",crossing_rate_pct,all targets,quantile,481.0,75.997920997921,76.0,response.txt P108/P109; tracked.txt P354,76.0,0.0,matches
+"343-target ten-split comparison (fixed settings; context only, not changed)",mean_nmae,336 targets defined on every split,direct,336.0,0.2874514162972422,0.287,response.txt P108/P109; tracked.txt P217 and P319,0.287,0.0,matches
+"343-target ten-split comparison (fixed settings; context only, not changed)",mean_nmae,336 targets defined on every split,hurdle,336.0,0.221840485188757,0.222,response.txt P108/P109; tracked.txt P217 and P319,0.222,0.0,matches
+"343-target ten-split comparison (fixed settings; context only, not changed)",mean_nmae,336 targets defined on every split,classreg,336.0,0.1848897033774606,0.185,response.txt P108/P109; tracked.txt P217 and P319,0.185,0.0,matches
+"343-target ten-split comparison (fixed settings; context only, not changed)",mean_nmae,336 targets defined on every split,quantile,336.0,0.2454015846869709,0.245,response.txt P108/P109; tracked.txt P217 and P319,0.245,0.0,matches
+"343-target ten-split comparison (fixed settings; context only, not changed)",mean_rta5,all 343 targets,direct,343.0,0.1987115785089545,0.199,response.txt P108/P109; tracked.txt P217 and P319,0.199,0.0,matches
+"343-target ten-split comparison (fixed settings; context only, not changed)",mean_rta5,all 343 targets,hurdle,343.0,0.2105839233652644,0.211,response.txt P108/P109; tracked.txt P217 and P319,0.211,0.0,matches
+"343-target ten-split comparison (fixed settings; context only, not changed)",mean_rta5,all 343 targets,classreg,343.0,0.7780578925447731,0.778,response.txt P108/P109; tracked.txt P217 and P319,0.778,0.0,matches
+"343-target ten-split comparison (fixed settings; context only, not changed)",mean_rta5,all 343 targets,quantile,343.0,0.4313454810495626,0.431,response.txt P108/P109; tracked.txt P217 and P319,0.431,0.0,matches
+"343-target ten-split comparison (fixed settings; context only, not changed)",mean_nmae_reduction_vs_direct,336 targets defined on every split,classreg,336.0,0.10256171291978158,0.103,tracked.txt P352 (0.103 in Figure A3a),0.103,0.0,matches
+"343-target ten-split comparison (fixed settings; context only, not changed)",coverage_10_90_pct,nominal 80% (raw interval),quantile,343.0,69.10920449812578,69.1,tracked.txt P217 and P320,69.1,0.0,matches
+"343-target ten-split comparison (fixed settings; context only, not changed)",crossing_rate_pct,raw crossing rate,quantile,343.0,19.89548104956267,19.9,tracked.txt P217 and P320,19.9,0.0,matches
+population counts,varying_outcomes_in_archive,archive,,,482.0,482.0,response.txt P108/P109 (482 varying outcomes),482.0,0.0,matches
+population counts,targets_in_481_summary,archive,,,481.0,481.0,response.txt P108/P109; tracked.txt P351 (481 outputs),481.0,0.0,matches
+population counts,excluded_degenerate_targets,archive,,,1.0,1.0,tracked.txt P351 (EPB01_10 excluded),1.0,0.0,matches
+population counts,use_2050_outcomes_in_archive,archive,,,400.0,400.0,tracked.txt P353 and P217 (400 use codes),400.0,0.0,matches
+population counts,stock_2050_outcomes_in_archive,archive,,,408.0,408.0,tracked.txt P353 (408 stock codes),408.0,0.0,matches
+population counts,technologies_tested_for_violations,archive,,,400.0,400.0,response.txt P108/P109; tracked.txt P353,400.0,0.0,matches
+population counts,truth_consistent_technologies,archive,,,369.0,369.0,response.txt P108/P109; tracked.txt P353,369.0,0.0,matches
+population counts,excluded_target_name,techStocks 2050 EPB01_10,,,5147078376891.139,,tracked.txt P351 names EPB01_10; value is its largest NMAE,5147078376891.0,,matches (name quoted in text)

@@ -239,6 +239,49 @@ h1 {
   color: #3f145b;
 }
 
+.supplementary-data-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0.8rem 0 0.35rem;
+}
+
+.supplementary-data-list {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.supplementary-data-group {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.65rem 0.8rem;
+  background: #fbfcfe;
+}
+
+.supplementary-data-group summary {
+  color: var(--tab-blue-dark);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.supplementary-data-files {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 0.3rem 1rem;
+  margin: 0.65rem 0 0;
+  padding-left: 1.2rem;
+  overflow-wrap: anywhere;
+}
+
+.supplementary-data-files a {
+  color: var(--tab-blue-dark);
+}
+
+.supplementary-data-files li::marker {
+  color: var(--figure-orange);
+}
+
 .insights-chapter,
 .supplementary-chapter {
   display: none;

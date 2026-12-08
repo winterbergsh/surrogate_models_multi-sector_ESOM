@@ -1,0 +1,8 @@
+error_type,n_cases,pct_of_all_misclassified_cases,n_targets_with_this_error,pct_of_all_target_scenario_cases,total_misclassified_cases,total_target_scenario_cases,n_targets_without_classifier_on_split,definition
+non-recurring assigned to a recurring value,11930,37.96944621260344,208,3.9452362842686597,31420,302390,0,"True value is not one of the recurring values, but the classifier assigns it to a recurring value (including zero)."
+zero predicted as non-recurring,6831,21.740929344366645,152,2.2590032739177883,31420,302390,0,"True value is zero (a recurring value), but the classifier predicts the non-recurring class."
+recurring value predicted as non-recurring,4271,13.593252705283259,89,1.4124144316941698,31420,302390,0,"True value is a non-zero recurring value, but the classifier predicts the non-recurring class."
+between non-zero recurring values,3917,12.46658179503501,51,1.2953470683554351,31420,302390,0,True value is one non-zero recurring value and the classifier predicts a different non-zero recurring value.
+active predicted as zero,2813,8.952896244430299,58,0.9302556301464996,31420,302390,0,True value is a non-zero recurring value and the classifier predicts zero.
+zero predicted as active value,1658,5.2768936982813495,49,0.5482985548463905,31420,302390,0,True value is zero and the classifier predicts a non-zero recurring value.
+other,0,0.0,0,0.0,31420,302390,0,Misclassified cases not covered by the six categories (expected to be zero).

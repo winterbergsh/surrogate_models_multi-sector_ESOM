@@ -1,0 +1,5 @@
+run,metric,splits,order_of_mean_over_splits,splits_with_same_order_as_mean_over_splits,distinct_orders_seen,most_frequent_best_method,splits_with_that_best_method
+new: main-results settings,nmae,10,classreg > hurdle > quantile > direct,10,1,classreg,10
+new: main-results settings,rta5,10,classreg > quantile > hurdle > direct,10,1,classreg,10
+old: generic fixed configuration,nmae,10,classreg > hurdle > quantile > direct,10,1,classreg,10
+old: generic fixed configuration,rta5,10,classreg > quantile > hurdle > direct,10,1,classreg,10

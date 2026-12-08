@@ -1,0 +1,853 @@
+{
+ "n_targets": 216,
+ "evaluation_set": "seed-7 test split of the main-results protocol: 1,400 test scenarios for 209 targets, 1,399 for 4 and 1,398 for 3 (18 targets are evaluated on their own row set because 1-13 scenarios have no explicit result; see split_check in the manifest)",
+ "seed7": {
+  "n_targets": 216,
+  "mean_accuracy": 0.8960933906001153,
+  "median_accuracy": 0.92,
+  "n_accuracy_ge_0.95": 56,
+  "share_accuracy_ge_0.95": 0.25925925925925924,
+  "n_accuracy_below_0.80": 29,
+  "targets_below_0.80": [
+   {
+    "target": "techStocks 2050 IFG01_02",
+    "accuracy": 0.6614285714285715,
+    "n_classes_incl_non_recurring": 14
+   },
+   {
+    "target": "techStocks 2050 RFP03_01",
+    "accuracy": 0.6671428571428571,
+    "n_classes_incl_non_recurring": 13
+   },
+   {
+    "target": "techUseNet 2050 EPF01_02",
+    "accuracy": 0.6671428571428571,
+    "n_classes_incl_non_recurring": 13
+   },
+   {
+    "target": "techUseNet 2050 RFP03_01",
+    "accuracy": 0.6671428571428571,
+    "n_classes_incl_non_recurring": 13
+   },
+   {
+    "target": "techUseNet 2050 Gas05_01",
+    "accuracy": 0.6935714285714286,
+    "n_classes_incl_non_recurring": 8
+   },
+   {
+    "target": "techStocks 2050 TNI01_06",
+    "accuracy": 0.7071428571428572,
+    "n_classes_incl_non_recurring": 7
+   },
+   {
+    "target": "techUseNet 2050 TNI01_06",
+    "accuracy": 0.7071428571428572,
+    "n_classes_incl_non_recurring": 7
+   },
+   {
+    "target": "techStocks 2050 Gas05_01",
+    "accuracy": 0.71,
+    "n_classes_incl_non_recurring": 7
+   },
+   {
+    "target": "comPrices 2050 Blast Furnace Gas",
+    "accuracy": 0.7164285714285714,
+    "n_classes_incl_non_recurring": 2
+   },
+   {
+    "target": "techUseNet 2050 RFP01_01",
+    "accuracy": 0.7271428571428571,
+    "n_classes_incl_non_recurring": 9
+   },
+   {
+    "target": "techStocks 2050 TNI01_07",
+    "accuracy": 0.7392857142857143,
+    "n_classes_incl_non_recurring": 6
+   },
+   {
+    "target": "techUseNet 2050 TNI01_07",
+    "accuracy": 0.7392857142857143,
+    "n_classes_incl_non_recurring": 6
+   },
+   {
+    "target": "techStocks 2050 TNI01_01",
+    "accuracy": 0.7435714285714285,
+    "n_classes_incl_non_recurring": 9
+   },
+   {
+    "target": "techUseNet 2050 TNI01_01",
+    "accuracy": 0.7435714285714285,
+    "n_classes_incl_non_recurring": 9
+   },
+   {
+    "target": "techStocks 2050 Emi01_02",
+    "accuracy": 0.7507142857142857,
+    "n_classes_incl_non_recurring": 3
+   },
+   {
+    "target": "techStocks 2050 Res01_01",
+    "accuracy": 0.7507142857142857,
+    "n_classes_incl_non_recurring": 236
+   },
+   {
+    "target": "techStocks 2050 Res02_05",
+    "accuracy": 0.7507142857142857,
+    "n_classes_incl_non_recurring": 236
+   },
+   {
+    "target": "techStocks 2050 Res03_05",
+    "accuracy": 0.7507142857142857,
+    "n_classes_incl_non_recurring": 236
+   },
+   {
+    "target": "techStocks 2050 Ser01_01",
+    "accuracy": 0.7507142857142857,
+    "n_classes_incl_non_recurring": 236
+   },
+   {
+    "target": "techUseNet 2050 Emi01_02",
+    "accuracy": 0.7507142857142857,
+    "n_classes_incl_non_recurring": 3
+   },
+   {
+    "target": "techUseNet 2050 Res01_01",
+    "accuracy": 0.7507142857142857,
+    "n_classes_incl_non_recurring": 236
+   },
+   {
+    "target": "techUseNet 2050 Res02_05",
+    "accuracy": 0.7507142857142857,
+    "n_classes_incl_non_recurring": 236
+   },
+   {
+    "target": "techUseNet 2050 Res03_05",
+    "accuracy": 0.7507142857142857,
+    "n_classes_incl_non_recurring": 236
+   },
+   {
+    "target": "techUseNet 2050 Ser01_01",
+    "accuracy": 0.7507142857142857,
+    "n_classes_incl_non_recurring": 236
+   },
+   {
+    "target": "techStocks 2050 Res04_05",
+    "accuracy": 0.7521428571428571,
+    "n_classes_incl_non_recurring": 231
+   },
+   {
+    "target": "techUseNet 2050 Res04_05",
+    "accuracy": 0.7521428571428571,
+    "n_classes_incl_non_recurring": 231
+   },
+   {
+    "target": "techUseNet 2050 RFP04_01",
+    "accuracy": 0.765,
+    "n_classes_incl_non_recurring": 10
+   },
+   {
+    "target": "techUseNet 2050 LTN01_04",
+    "accuracy": 0.7939914163090128,
+    "n_classes_incl_non_recurring": 2
+   },
+   {
+    "target": "techStocks 2050 LTN01_04",
+    "accuracy": 0.795,
+    "n_classes_incl_non_recurring": 2
+   }
+  ],
+  "ten_lowest_targets": [
+   {
+    "target": "techStocks 2050 IFG01_02",
+    "accuracy": 0.6614285714285715,
+    "n_classes_incl_non_recurring": 14,
+    "majority_class_baseline_accuracy": 0.4614285714285714,
+    "recurring_values": [
+     "0",
+     "0.057959",
+     "0.057962",
+     "0.157291",
+     "0.157298",
+     "0.157305",
+     "0.159354",
+     "0.255674",
+     "0.255685",
+     "0.26053",
+     "0.260542",
+     "0.260554",
+     "1.998816"
+    ]
+   },
+   {
+    "target": "techStocks 2050 RFP03_01",
+    "accuracy": 0.6671428571428571,
+    "n_classes_incl_non_recurring": 13,
+    "majority_class_baseline_accuracy": 0.41285714285714287,
+    "recurring_values": [
+     "18.455109",
+     "30.660326",
+     "36.44011",
+     "36.79211",
+     "39.515953",
+     "40.43741",
+     "41.105297",
+     "41.140114",
+     "45.140118",
+     "48.94398",
+     "63.5",
+     "155.59839"
+    ]
+   },
+   {
+    "target": "techUseNet 2050 EPF01_02",
+    "accuracy": 0.6671428571428571,
+    "n_classes_incl_non_recurring": 13,
+    "majority_class_baseline_accuracy": 0.41285714285714287,
+    "recurring_values": [
+     "46.13777",
+     "76.65082",
+     "91.10027",
+     "91.98027",
+     "98.78988",
+     "101.09351",
+     "102.763245",
+     "102.85028",
+     "112.850296",
+     "122.359955",
+     "158.75",
+     "388.99597"
+    ]
+   },
+   {
+    "target": "techUseNet 2050 RFP03_01",
+    "accuracy": 0.6671428571428571,
+    "n_classes_incl_non_recurring": 13,
+    "majority_class_baseline_accuracy": 0.41285714285714287,
+    "recurring_values": [
+     "18.455109",
+     "30.660326",
+     "36.44011",
+     "36.79211",
+     "39.515953",
+     "40.43741",
+     "41.105297",
+     "41.140114",
+     "45.140118",
+     "48.94398",
+     "63.5",
+     "155.59839"
+    ]
+   },
+   {
+    "target": "techUseNet 2050 Gas05_01",
+    "accuracy": 0.6935714285714286,
+    "n_classes_incl_non_recurring": 8,
+    "majority_class_baseline_accuracy": 0.5042857142857143,
+    "recurring_values": [
+     "0",
+     "1.82781",
+     "4.960338",
+     "5.025172",
+     "8.062956",
+     "8.216107",
+     "8.216108"
+    ]
+   },
+   {
+    "target": "techStocks 2050 TNI01_06",
+    "accuracy": 0.7071428571428572,
+    "n_classes_incl_non_recurring": 7,
+    "majority_class_baseline_accuracy": 0.5185714285714286,
+    "recurring_values": [
+     "0",
+     "46.85972",
+     "127.168594",
+     "128.83073",
+     "206.71066",
+     "210.637"
+    ]
+   },
+   {
+    "target": "techUseNet 2050 TNI01_06",
+    "accuracy": 0.7071428571428572,
+    "n_classes_incl_non_recurring": 7,
+    "majority_class_baseline_accuracy": 0.5185714285714286,
+    "recurring_values": [
+     "0",
+     "9.231364",
+     "25.052214",
+     "25.379656",
+     "40.722",
+     "41.495487"
+    ]
+   },
+   {
+    "target": "techStocks 2050 Gas05_01",
+    "accuracy": 0.71,
+    "n_classes_incl_non_recurring": 7,
+    "majority_class_baseline_accuracy": 0.5014285714285714,
+    "recurring_values": [
+     "0",
+     "0.057959",
+     "0.157291",
+     "0.159347",
+     "0.255675",
+     "0.260531"
+    ]
+   },
+   {
+    "target": "comPrices 2050 Blast Furnace Gas",
+    "accuracy": 0.7164285714285714,
+    "n_classes_incl_non_recurring": 2,
+    "majority_class_baseline_accuracy": 0.6357142857142857,
+    "recurring_values": [
+     "0"
+    ]
+   },
+   {
+    "target": "techUseNet 2050 RFP01_01",
+    "accuracy": 0.7271428571428571,
+    "n_classes_incl_non_recurring": 9,
+    "majority_class_baseline_accuracy": 0.41928571428571426,
+    "recurring_values": [
+     "0",
+     "1.835988",
+     "2.235989",
+     "2.23947",
+     "2.306259",
+     "2.398405",
+     "2.670789",
+     "2.705989"
+    ]
+   }
+  ],
+  "majority_class_baseline": {
+   "mean_accuracy": 0.749848003087019,
+   "median_accuracy": 0.7749999999999999,
+   "mean_accuracy_minus_baseline": 0.14624538751309635,
+   "median_accuracy_minus_baseline": 0.13071428571428573,
+   "n_targets_accuracy_below_baseline": 3,
+   "n_targets_accuracy_equal_to_baseline": 1,
+   "targets_accuracy_at_or_below_baseline": [
+    {
+     "target": "Electricity capacity_Dispatch_share 2050 Dispatch",
+     "accuracy": 0.9707142857142858,
+     "baseline": 0.9714285714285714
+    },
+    {
+     "target": "Electricity capacity_Renewable_share 2050 Renewable",
+     "accuracy": 0.975,
+     "baseline": 0.975
+    },
+    {
+     "target": "Electricity generation_Dispatch_share 2050 Dispatch",
+     "accuracy": 0.9807142857142858,
+     "baseline": 0.9814285714285714
+    },
+    {
+     "target": "Electricity generation_Renewable_share 2050 Renewable",
+     "accuracy": 0.9785714285714285,
+     "baseline": 0.98
+    }
+   ]
+  },
+  "accuracy_by_number_of_classes_incl_non_recurring": {
+   "2 classes": {
+    "n_targets": 116,
+    "mean_accuracy": 0.9206639347635516,
+    "median_accuracy": 0.9335714285714286,
+    "min_accuracy": 0.7164285714285714,
+    "max_accuracy": 0.9978571428571429
+   },
+   "3-5 classes": {
+    "n_targets": 59,
+    "mean_accuracy": 0.9118379940904855,
+    "median_accuracy": 0.925,
+    "min_accuracy": 0.7507142857142857,
+    "max_accuracy": 0.9807142857142858
+   },
+   "6-20 classes": {
+    "n_targets": 23,
+    "mean_accuracy": 0.7793478260869564,
+    "median_accuracy": 0.7435714285714285,
+    "min_accuracy": 0.6614285714285715,
+    "max_accuracy": 0.975
+   },
+   "21-99 classes": {
+    "n_targets": 8,
+    "mean_accuracy": 0.9407142857142857,
+    "median_accuracy": 0.9485714285714286,
+    "min_accuracy": 0.8964285714285715,
+    "max_accuracy": 0.9692857142857143
+   },
+   "100+ classes": {
+    "n_targets": 10,
+    "mean_accuracy": 0.7509999999999999,
+    "median_accuracy": 0.7507142857142857,
+    "min_accuracy": 0.7507142857142857,
+    "max_accuracy": 0.7521428571428571
+   }
+  },
+  "total_target_scenario_cases": 302390,
+  "total_misclassified_cases": 31420,
+  "overall_case_weighted_accuracy": 0.8960944475677106
+ },
+ "identical_accuracy_patterns": {
+  "definition": "identical accuracy on all five splits and the same number of classes at seed 7 (stock/use pairs and technologies with the same activity pattern)",
+  "n_distinct_patterns": 131,
+  "n_targets_sharing_a_pattern_with_another_target": 155,
+  "group_size_counts": {
+   "1": 61,
+   "2": 63,
+   "3": 3,
+   "4": 3,
+   "8": 1
+  }
+ },
+ "across_five_splits": {
+  "seeds": [
+   7,
+   17,
+   27,
+   37,
+   47
+  ],
+  "sd_definition": "sample SD (ddof = 1) of the five per-split accuracies of one target",
+  "mean_of_per_target_sd": 0.006720440679158716,
+  "median_of_per_target_sd": 0.00602714945992258,
+  "max_per_target_sd": 0.01783284060607374,
+  "target_with_max_sd": "techStocks 2050 HTI01_15",
+  "max_per_target_range": 0.04499999999999993,
+  "target_with_max_range": "techStocks 2050 HTI01_15",
+  "mean_of_per_target_range": 0.016637500675713,
+  "n_targets_range_ge_0.05": 0,
+  "n_targets_range_ge_0.10": 0,
+  "per_split_summary_not_pooled": {
+   "7": {
+    "mean": 0.8960933906001153,
+    "median": 0.92,
+    "n_ge_0.95": 56,
+    "n_below_0.80": 29
+   },
+   "17": {
+    "mean": 0.8946748178100272,
+    "median": 0.9228571428571428,
+    "n_ge_0.95": 49,
+    "n_below_0.80": 30
+   },
+   "27": {
+    "mean": 0.89538278065366,
+    "median": 0.9221428571428572,
+    "n_ge_0.95": 47,
+    "n_below_0.80": 28
+   },
+   "37": {
+    "mean": 0.8934348495984183,
+    "median": 0.9185714285714286,
+    "n_ge_0.95": 49,
+    "n_below_0.80": 27
+   },
+   "47": {
+    "mean": 0.8946055011328957,
+    "median": 0.9171428571428571,
+    "n_ge_0.95": 56,
+    "n_below_0.80": 28
+   }
+  },
+  "selection_rule_top20": "largest sample SD of the five split accuracies, ties broken by larger range and then by target name; no information about the accuracy level is used",
+  "top20_most_variable_targets": [
+   {
+    "rank": 1,
+    "target": "techStocks 2050 HTI01_15",
+    "sd": 0.01783284060607374,
+    "range": 0.04499999999999993,
+    "seed7": 0.825,
+    "seed17": 0.8171428571428572,
+    "seed27": 0.8621428571428571,
+    "seed37": 0.8364285714285714,
+    "seed47": 0.8471428571428572
+   },
+   {
+    "rank": 2,
+    "target": "techStocks 2050 RFP03_01",
+    "sd": 0.0169136462234324,
+    "range": 0.043571428571428594,
+    "seed7": 0.6671428571428571,
+    "seed17": 0.6321428571428571,
+    "seed27": 0.6607142857142857,
+    "seed37": 0.6492857142857142,
+    "seed47": 0.6757142857142857
+   },
+   {
+    "rank": 3,
+    "target": "techUseNet 2050 EPF01_02",
+    "sd": 0.0169136462234324,
+    "range": 0.043571428571428594,
+    "seed7": 0.6671428571428571,
+    "seed17": 0.6321428571428571,
+    "seed27": 0.6607142857142857,
+    "seed37": 0.6492857142857142,
+    "seed47": 0.6757142857142857
+   },
+   {
+    "rank": 4,
+    "target": "techUseNet 2050 RFP03_01",
+    "sd": 0.0169136462234324,
+    "range": 0.043571428571428594,
+    "seed7": 0.6671428571428571,
+    "seed17": 0.6321428571428571,
+    "seed27": 0.6607142857142857,
+    "seed37": 0.6492857142857142,
+    "seed47": 0.6757142857142857
+   },
+   {
+    "rank": 5,
+    "target": "techStocks 2050 LTN01_02",
+    "sd": 0.015506746392247158,
+    "range": 0.03785714285714292,
+    "seed7": 0.8171428571428572,
+    "seed17": 0.8278571428571428,
+    "seed27": 0.8471428571428572,
+    "seed37": 0.8114285714285714,
+    "seed47": 0.8092857142857143
+   },
+   {
+    "rank": 6,
+    "target": "techStocks 2050 TAI01_01",
+    "sd": 0.013854197035923933,
+    "range": 0.0357142857142857,
+    "seed7": 0.8964285714285715,
+    "seed17": 0.9214285714285714,
+    "seed27": 0.9042857142857142,
+    "seed37": 0.8914285714285715,
+    "seed47": 0.8857142857142857
+   },
+   {
+    "rank": 7,
+    "target": "techUseNet 2050 TAI01_01",
+    "sd": 0.013854197035923933,
+    "range": 0.0357142857142857,
+    "seed7": 0.8964285714285715,
+    "seed17": 0.9214285714285714,
+    "seed27": 0.9042857142857142,
+    "seed37": 0.8914285714285715,
+    "seed47": 0.8857142857142857
+   },
+   {
+    "rank": 8,
+    "target": "techStocks 2050 Res01_01",
+    "sd": 0.013328655642055166,
+    "range": 0.029999999999999916,
+    "seed7": 0.7507142857142857,
+    "seed17": 0.7378571428571429,
+    "seed27": 0.7507142857142857,
+    "seed37": 0.7285714285714285,
+    "seed47": 0.7207142857142858
+   },
+   {
+    "rank": 9,
+    "target": "techStocks 2050 Res02_05",
+    "sd": 0.013328655642055166,
+    "range": 0.029999999999999916,
+    "seed7": 0.7507142857142857,
+    "seed17": 0.7378571428571429,
+    "seed27": 0.7507142857142857,
+    "seed37": 0.7285714285714285,
+    "seed47": 0.7207142857142858
+   },
+   {
+    "rank": 10,
+    "target": "techStocks 2050 Res03_05",
+    "sd": 0.013328655642055166,
+    "range": 0.029999999999999916,
+    "seed7": 0.7507142857142857,
+    "seed17": 0.7378571428571429,
+    "seed27": 0.7507142857142857,
+    "seed37": 0.7285714285714285,
+    "seed47": 0.7207142857142858
+   },
+   {
+    "rank": 11,
+    "target": "techStocks 2050 Ser01_01",
+    "sd": 0.013328655642055166,
+    "range": 0.029999999999999916,
+    "seed7": 0.7507142857142857,
+    "seed17": 0.7378571428571429,
+    "seed27": 0.7507142857142857,
+    "seed37": 0.7285714285714285,
+    "seed47": 0.7207142857142858
+   },
+   {
+    "rank": 12,
+    "target": "techUseNet 2050 Res01_01",
+    "sd": 0.013328655642055166,
+    "range": 0.029999999999999916,
+    "seed7": 0.7507142857142857,
+    "seed17": 0.7378571428571429,
+    "seed27": 0.7507142857142857,
+    "seed37": 0.7285714285714285,
+    "seed47": 0.7207142857142858
+   },
+   {
+    "rank": 13,
+    "target": "techUseNet 2050 Res02_05",
+    "sd": 0.013328655642055166,
+    "range": 0.029999999999999916,
+    "seed7": 0.7507142857142857,
+    "seed17": 0.7378571428571429,
+    "seed27": 0.7507142857142857,
+    "seed37": 0.7285714285714285,
+    "seed47": 0.7207142857142858
+   },
+   {
+    "rank": 14,
+    "target": "techUseNet 2050 Res03_05",
+    "sd": 0.013328655642055166,
+    "range": 0.029999999999999916,
+    "seed7": 0.7507142857142857,
+    "seed17": 0.7378571428571429,
+    "seed27": 0.7507142857142857,
+    "seed37": 0.7285714285714285,
+    "seed47": 0.7207142857142858
+   },
+   {
+    "rank": 15,
+    "target": "techUseNet 2050 Ser01_01",
+    "sd": 0.013328655642055166,
+    "range": 0.029999999999999916,
+    "seed7": 0.7507142857142857,
+    "seed17": 0.7378571428571429,
+    "seed27": 0.7507142857142857,
+    "seed37": 0.7285714285714285,
+    "seed47": 0.7207142857142858
+   },
+   {
+    "rank": 16,
+    "target": "techStocks 2050 Res04_05",
+    "sd": 0.013059909053657143,
+    "range": 0.027142857142857135,
+    "seed7": 0.7521428571428571,
+    "seed17": 0.7457142857142857,
+    "seed27": 0.7514285714285714,
+    "seed37": 0.725,
+    "seed47": 0.7278571428571429
+   },
+   {
+    "rank": 17,
+    "target": "techUseNet 2050 Res04_05",
+    "sd": 0.013059909053657143,
+    "range": 0.027142857142857135,
+    "seed7": 0.7521428571428571,
+    "seed17": 0.7457142857142857,
+    "seed27": 0.7514285714285714,
+    "seed37": 0.725,
+    "seed47": 0.7278571428571429
+   },
+   {
+    "rank": 18,
+    "target": "techStocks 2050 HTI01_16",
+    "sd": 0.012873006086935774,
+    "range": 0.03428571428571425,
+    "seed7": 0.9192857142857143,
+    "seed17": 0.9107142857142857,
+    "seed27": 0.905,
+    "seed37": 0.885,
+    "seed47": 0.8992857142857142
+   },
+   {
+    "rank": 19,
+    "target": "techUseNet 2050 HTI01_16",
+    "sd": 0.012873006086935774,
+    "range": 0.03428571428571425,
+    "seed7": 0.9192857142857143,
+    "seed17": 0.9107142857142857,
+    "seed27": 0.905,
+    "seed37": 0.885,
+    "seed47": 0.8992857142857142
+   },
+   {
+    "rank": 20,
+    "target": "techStocks 2050 IOC01_01",
+    "sd": 0.012641041031787955,
+    "range": 0.03428571428571425,
+    "seed7": 0.8,
+    "seed17": 0.8242857142857143,
+    "seed27": 0.82,
+    "seed37": 0.8342857142857143,
+    "seed47": 0.815
+   }
+  ],
+  "tied_with_rank_20_but_not_shown": [
+   "techUseNet 2050 IOC01_01"
+  ],
+  "top20_most_variable_distinct_patterns": [
+   {
+    "rank_among_distinct_patterns": 1,
+    "target": "techStocks 2050 HTI01_15",
+    "n_targets_with_identical_pattern": 1,
+    "sd": 0.01783284060607374,
+    "range": 0.04499999999999993
+   },
+   {
+    "rank_among_distinct_patterns": 2,
+    "target": "techStocks 2050 RFP03_01",
+    "n_targets_with_identical_pattern": 3,
+    "sd": 0.0169136462234324,
+    "range": 0.043571428571428594
+   },
+   {
+    "rank_among_distinct_patterns": 3,
+    "target": "techStocks 2050 LTN01_02",
+    "n_targets_with_identical_pattern": 1,
+    "sd": 0.015506746392247158,
+    "range": 0.03785714285714292
+   },
+   {
+    "rank_among_distinct_patterns": 4,
+    "target": "techStocks 2050 TAI01_01",
+    "n_targets_with_identical_pattern": 2,
+    "sd": 0.013854197035923933,
+    "range": 0.0357142857142857
+   },
+   {
+    "rank_among_distinct_patterns": 5,
+    "target": "techStocks 2050 Res01_01",
+    "n_targets_with_identical_pattern": 8,
+    "sd": 0.013328655642055166,
+    "range": 0.029999999999999916
+   },
+   {
+    "rank_among_distinct_patterns": 6,
+    "target": "techStocks 2050 Res04_05",
+    "n_targets_with_identical_pattern": 2,
+    "sd": 0.013059909053657143,
+    "range": 0.027142857142857135
+   },
+   {
+    "rank_among_distinct_patterns": 7,
+    "target": "techStocks 2050 HTI01_16",
+    "n_targets_with_identical_pattern": 2,
+    "sd": 0.012873006086935774,
+    "range": 0.03428571428571425
+   },
+   {
+    "rank_among_distinct_patterns": 8,
+    "target": "techStocks 2050 IOC01_01",
+    "n_targets_with_identical_pattern": 2,
+    "sd": 0.012641041031787955,
+    "range": 0.03428571428571425
+   },
+   {
+    "rank_among_distinct_patterns": 9,
+    "target": "techStocks 2050 ICH01_01",
+    "n_targets_with_identical_pattern": 2,
+    "sd": 0.01229526207072281,
+    "range": 0.03214285714285714
+   },
+   {
+    "rank_among_distinct_patterns": 10,
+    "target": "techUseNet 2050 LTN01_04",
+    "n_targets_with_identical_pattern": 1,
+    "sd": 0.012124410767901923,
+    "range": 0.029327610872675214
+   },
+   {
+    "rank_among_distinct_patterns": 11,
+    "target": "techStocks 2050 TNB01_02",
+    "n_targets_with_identical_pattern": 2,
+    "sd": 0.012111303541295141,
+    "range": 0.03285714285714292
+   },
+   {
+    "rank_among_distinct_patterns": 12,
+    "target": "techStocks 2050 LTN01_04",
+    "n_targets_with_identical_pattern": 1,
+    "sd": 0.011883791053191687,
+    "range": 0.027857142857142914
+   },
+   {
+    "rank_among_distinct_patterns": 13,
+    "target": "techStocks 2050 IFG01_02",
+    "n_targets_with_identical_pattern": 1,
+    "sd": 0.011588171308956171,
+    "range": 0.026428571428571468
+   },
+   {
+    "rank_among_distinct_patterns": 14,
+    "target": "Electricity capacity_Carrier_sum 2050 Wind onshore",
+    "n_targets_with_identical_pattern": 2,
+    "sd": 0.010792571141147716,
+    "range": 0.027142857142857135
+   },
+   {
+    "rank_among_distinct_patterns": 15,
+    "target": "techUseNet 2050 RFP04_01",
+    "n_targets_with_identical_pattern": 1,
+    "sd": 0.010707140474601851,
+    "range": 0.021428571428571463
+   },
+   {
+    "rank_among_distinct_patterns": 16,
+    "target": "techUseNet 2050 EPO01_01",
+    "n_targets_with_identical_pattern": 1,
+    "sd": 0.010456420740094497,
+    "range": 0.027142857142857246
+   },
+   {
+    "rank_among_distinct_patterns": 17,
+    "target": "techStocks 2050 RFB03_01",
+    "n_targets_with_identical_pattern": 2,
+    "sd": 0.010271816006998606,
+    "range": 0.027142857142857135
+   },
+   {
+    "rank_among_distinct_patterns": 18,
+    "target": "techStocks 2050 IBM01_06",
+    "n_targets_with_identical_pattern": 2,
+    "sd": 0.010232002616840008,
+    "range": 0.024285714285714355
+   },
+   {
+    "rank_among_distinct_patterns": 19,
+    "target": "techStocks 2050 Amm01_02",
+    "n_targets_with_identical_pattern": 2,
+    "sd": 0.010197038385567372,
+    "range": 0.027142857142857135
+   },
+   {
+    "rank_among_distinct_patterns": 20,
+    "target": "Electricity capacity_Carrier_share 2050 Nuclear",
+    "n_targets_with_identical_pattern": 1,
+    "sd": 0.010164463907684058,
+    "range": 0.023571428571428577
+   }
+  ]
+ },
+ "logged_main_run_for_comparison": {
+  "source": "Correlations.xlsx classifier_accuracy of the same 216 targets",
+  "mean_accuracy": 0.8960933906001153,
+  "median_accuracy": 0.92,
+  "n_accuracy_ge_0.95": 56,
+  "n_accuracy_below_0.80": 29
+ },
+ "sensitivity_cohort_rows_seed7_18_targets_replaced": {
+  "n_targets": 216,
+  "mean_accuracy": 0.8960747354497356,
+  "median_accuracy": 0.92,
+  "n_accuracy_ge_0.95": 56,
+  "share_accuracy_ge_0.95": 0.25925925925925924,
+  "n_accuracy_below_0.80": 29
+ },
+ "sensitivity_219_targets_seed7": {
+  "targets": [
+   "Electricity capacity_Carrier_share 2050 Wind onshore",
+   "Electricity generation_Carrier_share 2050 Wind onshore",
+   "Storage Flexibility Capacity 2050"
+  ],
+  "seed7_n_targets": 219,
+  "seed7_mean_accuracy": 0.8918644530902637,
+  "seed7_median_accuracy": 0.92,
+  "seed7_n_accuracy_ge_0.95": 57,
+  "seed7_share_accuracy_ge_0.95": 0.2602739726027397,
+  "seed7_n_accuracy_below_0.80": 31
+ }
+}

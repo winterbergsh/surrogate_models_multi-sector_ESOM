@@ -1,0 +1,146 @@
+technology,name_exact_from_Tech_ID_name_unit.csv,true_valid_in_archive_9331
+Agr04_01,Fuel based Machinery - Agriculture,True
+Agr04_02,Hybrid Machinery - Agriculture,True
+Amm01_02,Haber Bosch with H2 from SMR wCCUS - Ammonia Production,True
+Amm01_05,Haber Bosch with electrolyzer - Ammonia Production,True
+Amm01_07,Imported Ammonia - Ammonia Production,True
+Amm01_08,Haber Bosch with eSMR and CC - Ammonia Production,True
+EPB01_02,Imported Wood EU,True
+EPR01_04,Geothermal Energy,True
+Emi01_01,CO2 Storage,True
+Emi01_02,CO2 from Direct Air Capture under ETS scheme,True
+Emi01_03,CO2 from Direct Air Capture outside ETS scheme,True
+FHI01_02,Natural Gas Furnace wCCUS - FH Industry,True
+FHI01_04,Biomass Furnace wCCUS - FH Industry,True
+FHI01_05,Hydrogen Furnace - FH Industry,True
+FHI01_06,Electric Furnace - FH Industry,True
+Gas01_04,LNG decompression station - Final Gas,True
+Gas03_01,LD to HD compressor - Final Gas,False
+Gas04_01,Gas from Manure Digestion - Final Gas,True
+Gas05_01,HD to LD compressor - Final Gas,False
+HTI01_02,Boiler Gas wCCS - HT Heat for Industry,False
+HTI01_07,Boiler Biomass - HT Heat for Industry,False
+HTI01_08,Boiler Biomass wCCS - HT Heat for Industry,False
+HTI01_10,CHP Gas wCCS - HT Heat for Industry,False
+HTI01_15,CHP Biomass wCCS - HT Heat for Industry,False
+HTI01_16,Electric Boiler - HT Heat for Industry,False
+HTI01_17,Boiler H2 - HT Heat for Industry,False
+Hyd01_01,Gas Reforming - Hydrogen Production,True
+Hyd01_04,Alkaline Electrolyzer - Hydrogen Production,False
+Hyd01_06,Solid Oxide Electrolyzer - Hydrogen Production,False
+Hyd03_01,Imported Hydrogen (liquid) - Hydrogen Production,True
+Hyd04_02,HD to LD compressor - Hydrogen Production,False
+IBM01_06,Hisarna biomass wCCUS (cryogenic) - Steel Production,True
+IBM01_07,Direct reduction from natural gas - Steel Production,True
+IBM01_08,Direct reduction from hydrogen  - Steel Production,True
+IBM01_09,Direct reduction from hydrogen w/biomass - Steel Production,True
+IBM01_10,Low temperature electro winning (ULCOWIN) - Steel Production,True
+IBM01_15,DRI-fed EAF - Steel Production,True
+ICH01_01,Existing naphtha steam cracker - Petrochemical industry,True
+ICH01_02,Existing naphtha steam cracker wCCUS (MEA postcombustion) - Petrochemical industry,True
+ICH01_03,Existing bio-naphtha steam cracker wCCUS (MEA postcombustion) - Petrochemical industry,True
+ICH01_04,Existing syn-naphtha steam cracker wCCUS (MEA postcombustion) - Petrochemical industry,True
+ICH01_05,Electrified naphtha steam cracker - Petrochemical industry,True
+ICH01_12,Methanol to olefins - Petrochemical industry,True
+ICH01_14,Propylene from PDH alkenation of LPG - Petrochemicals,True
+ICH01_17,Butadiene imports - Petrochemical industry,True
+ICH01_38,Biomass to aromatics,True
+ICH01_39,Imported aromatics,True
+ICH01_40,CO2 electrolysis,True
+ICH01_41,Propylene from PDH alkenation of Bio LPG - Petrochemicals,True
+ICH01_42,Existing bionaphtha steam cracker - Petrochemical industry,True
+ICL01_01,Chlor - alkali finite gap brine electrolysis - Chlorine production,True
+ICS01_01,"Conventional kilns + preparation, drying, treatment  - Ceramics production",True
+ICS01_02,"Electric kilns + preparation, drying, treatment - Ceramics production",True
+IGS01_01,Conventional furnaces + post-melting  - Glass production,True
+IGS01_02,Efficient furnaces + post-melting  - Glass production,True
+IGS01_03,Electric cold-top furnaces + post-melting  - Glass production,True
+IMM01_01,Standard Machinery - Industry,True
+IMM01_03,Electric Machinery - Industry,True
+IOC01_01,Reference remaining chemicals - Other ETS chemicals,True
+IOC01_02,Improved remaining chemicals (bio feedstock) - Other ETS chemicals,True
+IOC01_03,Improved remaining chemicals (syn feedstock) - Other ETS chemicals,True
+ION01_01,Reference other non-ETS industry - Other non-ETS Industry,True
+ION01_02,Improved other non-ETS industry (bio feedstock) - Other non-ETS Industry,True
+ION01_03,Improved other non-ETS industry (syn feedstock) - Other non-ETS Industry,True
+LTI01_03,Heat Pump Electricity - LT Heat for Industry,True
+LTN01_01,Boiler Gas - LT Heat for Network,True
+LTN01_02,Boiler Gas wCCS - LT Heat for Network,False
+LTN01_03,Boiler Biomass - LT Heat for Network,True
+LTN01_04,Boiler Biomass wCCS - LT Heat for Network,False
+LTN01_05,Geothermal Gas HP - LT Heat for Network,True
+LTN01_07,Boiler Hydrogen - LT Heat for Network,False
+LTR01_01,Boiler Gas - LT Heat for Houses,False
+LTR01_02,Boiler Gas wWood Stove - LT Heat for Houses,False
+LTR01_03,District Heating - LT Heat for Houses,False
+LTR02_04,Electric Heat Pump Air - LT Heat for Houses,False
+LTS01_03,District Heating - LT Heat for Services,False
+LTS01_06,Electric Heat Pump Air - LT Heat for Services,False
+LTS01_10,Boiler Hydrogen - LT Heat for Services,True
+PEU01_03,Electricity Export to EU,True
+PNL01_03,CCGT - Power NL,True
+PNL01_04,CCGT wCCS - Power NL,False
+PNL01_06,GT - Power NL,True
+PNL01_08,Hydrogen CCGT - Power NL,True
+PNL01_10,Nuclear - Gen III - Power NL,True
+PNL01_11,Nuclear SMR - Power NL,True
+PNL01_12,Biomass - Power NL,True
+PNL01_13,Biomass wCCS - Power NL,False
+PNL01_14,Onshore Wind - Power NL,True
+PNL01_15,Offshore Wind - Power NL,False
+PNL01_16,Solar PV - Residential - Power NL,False
+PNL01_17,Solar PV - Rest - Power NL,False
+PNL01_18,Electricity from Hydro - Power NL,True
+PNL04_01,Electricity Import from EU - Power NL,True
+PNL06_01,Transformer from HV to LV - Power NL,True
+RFB02_02,Biodiesel oriented hydro pyrolisis - Refineries,True
+RFB03_01,Biokerosene oriented hydro pyrolisis - Refineries,True
+RFB03_03,Biokerosene from HEFA,True
+RFP03_01,Deep cracking refinery - Refineries,True
+RFS01_01,Syndiesel oriented Fischer Tropsch - Refineries,True
+RFS02_04,E-Kerosene oriented methanol to fuels incl. methanol production,True
+RFS03_01,Syngas from biomass indirect gasification with pure stream capture - Refineries,True
+RFS03_02,Syngas from CO2 and H2 RWGS - Refineries,True
+RFS03_04,Syngas from SMR,True
+RFS03_05,Syngas from biomass indirect gasification with pure stream and flue gas capture - Refineries,True
+RFS04_01,Methanol from syngas - Refineries,True
+RFS04_02,Methanol direct synthesis from CO2 and H2 - Refineries,True
+Res01_01,Dummy standard electricity consumption - Residential,True
+Res02_05,House with insulation A+ - Residential Flats,True
+Res03_05,House with insulation A+ - Residential Terrace,True
+Res04_03,House with insulation B - Residential Dwellings,True
+Res04_04,House with insulation A - Residential Dwellings,True
+Res04_05,House with insulation A+ - Residential Dwellings,True
+Ser01_01,Dummy standard electricity consumption - Services,True
+Ser02_02,Space with insulation DC - Services,True
+Ser02_03,Space with insulation B - Services,True
+Ser02_05,Space with insulation A+ - Services,True
+TAI01_01,Conventional Airplane,True
+TAI01_02,Bio Kerosene Airplane,True
+TAI01_05,E-Kerosene Airplane,True
+TNB01_01,Heavy Oil Ship - International,True
+TNB01_02,Vegetable Oil Ship - International,True
+TNB01_03,ICE Ship - International,True
+TNB01_04,Bio Diesel Ship - International,True
+TNB01_06,LNG Ship - International,True
+TNB01_07,Ammonia Ship - International,True
+TNI01_01,Heavy Oil Ship - Inland,True
+TNI01_03,ICE Ship - Inland,True
+TNI01_06,CNG Ship - Inland,True
+TNI01_07,Ammonia Ship - Inland,True
+TOT01_01,Dummy consumption - Other Transport,True
+TOT01_02,Dummy electrified consumption - Other Transport,True
+TRB01_01,ICE Vehicle - Bus,True
+TRB01_06,Electric Battery Vehicle - Bus,True
+TRB01_07,Hydrogen Fuel Cell Vehicle - Bus,True
+TRC01_08,Electric Battery Vehicle - Cars,True
+TRH01_02,ICE efficient Vehicle - HDV,True
+TRH01_06,Electric Battery Vehicle - HDV,True
+TRH01_08,Hydrogen Fuel Cell Vehicle - HDV,True
+neE01_04,Indirect - CH4 Agriculture,True
+neE01_05,Indirect - N2O Agriculture,True
+neE02_09,MACC Component 2 - neGHG CH4 Enteric Fermentation,True
+neE02_10,MACC Component 3 - neGHG CH4 Enteric Fermentation,True
+neE02_12,MACC Component 2 - neGHG CH4 Manure Management,True
+neE02_17,MACC Component 3 - neGHG N2O Fertilizer,True
+neE02_20,MACC Component 3 - neGHG N2O Manure Management,True

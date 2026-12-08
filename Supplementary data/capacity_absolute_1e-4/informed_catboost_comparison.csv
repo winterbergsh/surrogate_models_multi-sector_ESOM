@@ -1,0 +1,5 @@
+method,mean_nmae,violation_rate_pct
+CatBoost individual,0.29444836016444237,4.776132404181185
+CatBoost joint,0.2958164578375639,2.764808362369338
+Classifier-regressor,0.206051846043416,5.275261324041812
+Informed classifier-regressor,0.2056324433129044,0.0

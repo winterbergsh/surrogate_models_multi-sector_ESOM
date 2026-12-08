@@ -1,0 +1,168 @@
+group_id,group_type,outputs,true_bound_valid_in_development,in_main_results_roster
+0,technology stock/use,techStocks 2050 Agr04_01 | techUseNet 2050 Agr04_01,True,False
+1,technology stock/use,techStocks 2050 Agr04_02 | techUseNet 2050 Agr04_02,True,False
+2,technology stock/use,techStocks 2050 Amm01_02 | techUseNet 2050 Amm01_02,True,True
+3,technology stock/use,techStocks 2050 Amm01_05 | techUseNet 2050 Amm01_05,True,True
+4,technology stock/use,techStocks 2050 Amm01_07 | techUseNet 2050 Amm01_07,True,True
+5,technology stock/use,techStocks 2050 Amm01_08 | techUseNet 2050 Amm01_08,True,True
+6,technology stock/use,techStocks 2050 EPB01_02 | techUseNet 2050 EPB01_02,True,True
+7,technology stock/use,techStocks 2050 EPR01_04 | techUseNet 2050 EPR01_04,True,False
+8,technology stock/use,techStocks 2050 Emi01_01 | techUseNet 2050 Emi01_01,True,True
+9,technology stock/use,techStocks 2050 Emi01_02 | techUseNet 2050 Emi01_02,True,True
+10,technology stock/use,techStocks 2050 Emi01_03 | techUseNet 2050 Emi01_03,True,False
+11,technology stock/use,techStocks 2050 FHI01_02 | techUseNet 2050 FHI01_02,True,True
+12,technology stock/use,techStocks 2050 FHI01_04 | techUseNet 2050 FHI01_04,True,True
+13,technology stock/use,techStocks 2050 FHI01_05 | techUseNet 2050 FHI01_05,True,False
+14,technology stock/use,techStocks 2050 FHI01_06 | techUseNet 2050 FHI01_06,True,True
+15,technology stock/use,techStocks 2050 Gas01_04 | techUseNet 2050 Gas01_04,True,False
+16,technology stock/use,techStocks 2050 Gas03_01 | techUseNet 2050 Gas03_01,False,False
+17,technology stock/use,techStocks 2050 Gas04_01 | techUseNet 2050 Gas04_01,True,False
+18,technology stock/use,techStocks 2050 Gas05_01 | techUseNet 2050 Gas05_01,False,True
+19,technology stock/use,techStocks 2050 HTI01_02 | techUseNet 2050 HTI01_02,False,True
+20,technology stock/use,techStocks 2050 HTI01_07 | techUseNet 2050 HTI01_07,False,True
+21,technology stock/use,techStocks 2050 HTI01_08 | techUseNet 2050 HTI01_08,False,False
+22,technology stock/use,techStocks 2050 HTI01_10 | techUseNet 2050 HTI01_10,False,False
+23,technology stock/use,techStocks 2050 HTI01_15 | techUseNet 2050 HTI01_15,False,True
+24,technology stock/use,techStocks 2050 HTI01_16 | techUseNet 2050 HTI01_16,False,True
+25,technology stock/use,techStocks 2050 HTI01_17 | techUseNet 2050 HTI01_17,False,False
+26,technology stock/use,techStocks 2050 Hyd01_01 | techUseNet 2050 Hyd01_01,True,True
+27,technology stock/use,techStocks 2050 Hyd01_04 | techUseNet 2050 Hyd01_04,False,True
+28,technology stock/use,techStocks 2050 Hyd01_06 | techUseNet 2050 Hyd01_06,False,False
+29,technology stock/use,techStocks 2050 Hyd03_01 | techUseNet 2050 Hyd03_01,True,True
+30,technology stock/use,techStocks 2050 Hyd04_02 | techUseNet 2050 Hyd04_02,False,False
+31,technology stock/use,techStocks 2050 IBM01_06 | techUseNet 2050 IBM01_06,True,True
+32,technology stock/use,techStocks 2050 IBM01_07 | techUseNet 2050 IBM01_07,True,True
+33,technology stock/use,techStocks 2050 IBM01_08 | techUseNet 2050 IBM01_08,True,True
+34,technology stock/use,techStocks 2050 IBM01_09 | techUseNet 2050 IBM01_09,True,True
+35,technology stock/use,techStocks 2050 IBM01_10 | techUseNet 2050 IBM01_10,True,True
+36,technology stock/use,techStocks 2050 IBM01_15 | techUseNet 2050 IBM01_15,True,False
+37,technology stock/use,techStocks 2050 ICH01_01 | techUseNet 2050 ICH01_01,True,True
+38,technology stock/use,techStocks 2050 ICH01_02 | techUseNet 2050 ICH01_02,True,True
+39,technology stock/use,techStocks 2050 ICH01_03 | techUseNet 2050 ICH01_03,True,True
+40,technology stock/use,techStocks 2050 ICH01_04 | techUseNet 2050 ICH01_04,True,True
+41,technology stock/use,techStocks 2050 ICH01_05 | techUseNet 2050 ICH01_05,True,False
+42,technology stock/use,techStocks 2050 ICH01_12 | techUseNet 2050 ICH01_12,True,True
+43,technology stock/use,techStocks 2050 ICH01_14 | techUseNet 2050 ICH01_14,True,True
+44,technology stock/use,techStocks 2050 ICH01_17 | techUseNet 2050 ICH01_17,True,True
+45,technology stock/use,techStocks 2050 ICH01_38 | techUseNet 2050 ICH01_38,True,True
+46,technology stock/use,techStocks 2050 ICH01_39 | techUseNet 2050 ICH01_39,True,True
+47,technology stock/use,techStocks 2050 ICH01_40 | techUseNet 2050 ICH01_40,True,True
+48,technology stock/use,techStocks 2050 ICH01_41 | techUseNet 2050 ICH01_41,True,True
+49,technology stock/use,techStocks 2050 ICH01_42 | techUseNet 2050 ICH01_42,True,True
+50,technology stock/use,techStocks 2050 ICL01_01 | techUseNet 2050 ICL01_01,True,True
+51,technology stock/use,techStocks 2050 ICS01_01 | techUseNet 2050 ICS01_01,True,True
+52,technology stock/use,techStocks 2050 ICS01_02 | techUseNet 2050 ICS01_02,True,True
+53,technology stock/use,techStocks 2050 IGS01_01 | techUseNet 2050 IGS01_01,True,False
+54,technology stock/use,techStocks 2050 IGS01_02 | techUseNet 2050 IGS01_02,True,False
+55,technology stock/use,techStocks 2050 IGS01_03 | techUseNet 2050 IGS01_03,True,False
+56,technology stock/use,techStocks 2050 IMM01_01 | techUseNet 2050 IMM01_01,True,True
+57,technology stock/use,techStocks 2050 IMM01_03 | techUseNet 2050 IMM01_03,True,True
+58,technology stock/use,techStocks 2050 IOC01_01 | techUseNet 2050 IOC01_01,True,True
+59,technology stock/use,techStocks 2050 IOC01_02 | techUseNet 2050 IOC01_02,True,True
+60,technology stock/use,techStocks 2050 IOC01_03 | techUseNet 2050 IOC01_03,True,False
+61,technology stock/use,techStocks 2050 ION01_01 | techUseNet 2050 ION01_01,True,False
+62,technology stock/use,techStocks 2050 ION01_02 | techUseNet 2050 ION01_02,True,False
+63,technology stock/use,techStocks 2050 ION01_03 | techUseNet 2050 ION01_03,True,False
+64,technology stock/use,techStocks 2050 LTI01_03 | techUseNet 2050 LTI01_03,True,True
+65,technology stock/use,techStocks 2050 LTN01_01 | techUseNet 2050 LTN01_01,True,True
+66,technology stock/use,techStocks 2050 LTN01_02 | techUseNet 2050 LTN01_02,False,True
+67,technology stock/use,techStocks 2050 LTN01_03 | techUseNet 2050 LTN01_03,True,False
+68,technology stock/use,techStocks 2050 LTN01_04 | techUseNet 2050 LTN01_04,False,True
+69,technology stock/use,techStocks 2050 LTN01_05 | techUseNet 2050 LTN01_05,True,True
+70,technology stock/use,techStocks 2050 LTN01_07 | techUseNet 2050 LTN01_07,False,True
+71,technology stock/use,techStocks 2050 LTR01_01 | techUseNet 2050 LTR01_01,False,False
+72,technology stock/use,techStocks 2050 LTR01_02 | techUseNet 2050 LTR01_02,False,False
+73,technology stock/use,techStocks 2050 LTR01_03 | techUseNet 2050 LTR01_03,False,True
+74,technology stock/use,techStocks 2050 LTR02_04 | techUseNet 2050 LTR02_04,False,True
+75,technology stock/use,techStocks 2050 LTS01_03 | techUseNet 2050 LTS01_03,False,True
+76,technology stock/use,techStocks 2050 LTS01_06 | techUseNet 2050 LTS01_06,False,False
+77,technology stock/use,techStocks 2050 LTS01_10 | techUseNet 2050 LTS01_10,True,False
+78,technology stock/use,techStocks 2050 PEU01_03 | techUseNet 2050 PEU01_03,True,True
+79,technology stock/use,techStocks 2050 PNL01_03 | techUseNet 2050 PNL01_03,True,True
+80,technology stock/use,techStocks 2050 PNL01_04 | techUseNet 2050 PNL01_04,False,False
+81,technology stock/use,techStocks 2050 PNL01_06 | techUseNet 2050 PNL01_06,True,False
+82,technology stock/use,techStocks 2050 PNL01_08 | techUseNet 2050 PNL01_08,True,True
+83,technology stock/use,techStocks 2050 PNL01_10 | techUseNet 2050 PNL01_10,True,True
+84,technology stock/use,techStocks 2050 PNL01_11 | techUseNet 2050 PNL01_11,True,True
+85,technology stock/use,techStocks 2050 PNL01_12 | techUseNet 2050 PNL01_12,True,True
+86,technology stock/use,techStocks 2050 PNL01_13 | techUseNet 2050 PNL01_13,False,False
+87,technology stock/use,techStocks 2050 PNL01_14 | techUseNet 2050 PNL01_14,True,True
+88,technology stock/use,techStocks 2050 PNL01_15 | techUseNet 2050 PNL01_15,False,True
+89,technology stock/use,techStocks 2050 PNL01_16 | techUseNet 2050 PNL01_16,False,True
+90,technology stock/use,techStocks 2050 PNL01_17 | techUseNet 2050 PNL01_17,False,True
+91,technology stock/use,techStocks 2050 PNL01_18 | techUseNet 2050 PNL01_18,True,False
+92,technology stock/use,techStocks 2050 PNL04_01 | techUseNet 2050 PNL04_01,True,True
+93,technology stock/use,techStocks 2050 PNL06_01 | techUseNet 2050 PNL06_01,True,True
+94,technology stock/use,techStocks 2050 RFB02_02 | techUseNet 2050 RFB02_02,True,True
+95,technology stock/use,techStocks 2050 RFB03_01 | techUseNet 2050 RFB03_01,True,True
+96,technology stock/use,techStocks 2050 RFB03_03 | techUseNet 2050 RFB03_03,True,False
+97,technology stock/use,techStocks 2050 RFP03_01 | techUseNet 2050 RFP03_01,True,True
+98,technology stock/use,techStocks 2050 RFS01_01 | techUseNet 2050 RFS01_01,True,False
+99,technology stock/use,techStocks 2050 RFS02_04 | techUseNet 2050 RFS02_04,True,True
+100,technology stock/use,techStocks 2050 RFS03_01 | techUseNet 2050 RFS03_01,True,True
+101,technology stock/use,techStocks 2050 RFS03_02 | techUseNet 2050 RFS03_02,True,False
+102,technology stock/use,techStocks 2050 RFS03_04 | techUseNet 2050 RFS03_04,True,True
+103,technology stock/use,techStocks 2050 RFS03_05 | techUseNet 2050 RFS03_05,True,False
+104,technology stock/use,techStocks 2050 RFS04_01 | techUseNet 2050 RFS04_01,True,True
+105,technology stock/use,techStocks 2050 RFS04_02 | techUseNet 2050 RFS04_02,True,False
+106,technology stock/use,techStocks 2050 Res01_01 | techUseNet 2050 Res01_01,True,True
+107,technology stock/use,techStocks 2050 Res02_05 | techUseNet 2050 Res02_05,True,True
+108,technology stock/use,techStocks 2050 Res03_05 | techUseNet 2050 Res03_05,True,True
+109,technology stock/use,techStocks 2050 Res04_03 | techUseNet 2050 Res04_03,True,False
+110,technology stock/use,techStocks 2050 Res04_04 | techUseNet 2050 Res04_04,True,False
+111,technology stock/use,techStocks 2050 Res04_05 | techUseNet 2050 Res04_05,True,True
+112,technology stock/use,techStocks 2050 Ser01_01 | techUseNet 2050 Ser01_01,True,True
+113,technology stock/use,techStocks 2050 Ser02_02 | techUseNet 2050 Ser02_02,True,False
+114,technology stock/use,techStocks 2050 Ser02_03 | techUseNet 2050 Ser02_03,True,True
+115,technology stock/use,techStocks 2050 Ser02_05 | techUseNet 2050 Ser02_05,True,True
+116,technology stock/use,techStocks 2050 TAI01_01 | techUseNet 2050 TAI01_01,True,True
+117,technology stock/use,techStocks 2050 TAI01_02 | techUseNet 2050 TAI01_02,True,True
+118,technology stock/use,techStocks 2050 TAI01_05 | techUseNet 2050 TAI01_05,True,True
+119,technology stock/use,techStocks 2050 TNB01_01 | techUseNet 2050 TNB01_01,True,True
+120,technology stock/use,techStocks 2050 TNB01_02 | techUseNet 2050 TNB01_02,True,True
+121,technology stock/use,techStocks 2050 TNB01_03 | techUseNet 2050 TNB01_03,True,True
+122,technology stock/use,techStocks 2050 TNB01_04 | techUseNet 2050 TNB01_04,True,True
+123,technology stock/use,techStocks 2050 TNB01_06 | techUseNet 2050 TNB01_06,True,True
+124,technology stock/use,techStocks 2050 TNB01_07 | techUseNet 2050 TNB01_07,True,True
+125,technology stock/use,techStocks 2050 TNI01_01 | techUseNet 2050 TNI01_01,True,True
+126,technology stock/use,techStocks 2050 TNI01_03 | techUseNet 2050 TNI01_03,True,True
+127,technology stock/use,techStocks 2050 TNI01_06 | techUseNet 2050 TNI01_06,True,True
+128,technology stock/use,techStocks 2050 TNI01_07 | techUseNet 2050 TNI01_07,True,True
+129,technology stock/use,techStocks 2050 TOT01_01 | techUseNet 2050 TOT01_01,True,True
+130,technology stock/use,techStocks 2050 TOT01_02 | techUseNet 2050 TOT01_02,True,True
+131,technology stock/use,techStocks 2050 TRB01_01 | techUseNet 2050 TRB01_01,True,False
+132,technology stock/use,techStocks 2050 TRB01_06 | techUseNet 2050 TRB01_06,True,False
+133,technology stock/use,techStocks 2050 TRB01_07 | techUseNet 2050 TRB01_07,True,False
+134,technology stock/use,techStocks 2050 TRC01_08 | techUseNet 2050 TRC01_08,True,True
+135,technology stock/use,techStocks 2050 TRH01_02 | techUseNet 2050 TRH01_02,True,False
+136,technology stock/use,techStocks 2050 TRH01_06 | techUseNet 2050 TRH01_06,True,False
+137,technology stock/use,techStocks 2050 TRH01_08 | techUseNet 2050 TRH01_08,True,False
+138,technology stock/use,techStocks 2050 neE01_04 | techUseNet 2050 neE01_04,True,True
+139,technology stock/use,techStocks 2050 neE01_05 | techUseNet 2050 neE01_05,True,True
+140,technology stock/use,techStocks 2050 neE02_09 | techUseNet 2050 neE02_09,True,False
+141,technology stock/use,techStocks 2050 neE02_10 | techUseNet 2050 neE02_10,True,True
+142,technology stock/use,techStocks 2050 neE02_12 | techUseNet 2050 neE02_12,True,True
+143,technology stock/use,techStocks 2050 neE02_17 | techUseNet 2050 neE02_17,True,True
+144,technology stock/use,techStocks 2050 neE02_20 | techUseNet 2050 neE02_20,True,False
+145,electricity share/sum,Electricity capacity_Carrier_share 2050 Biomass | Electricity capacity_Carrier_sum 2050 Biomass,,True
+146,electricity share/sum,Electricity capacity_Carrier_share 2050 Gas | Electricity capacity_Carrier_sum 2050 Gas,,True
+147,electricity share/sum,Electricity capacity_Carrier_share 2050 Hydro | Electricity capacity_Carrier_sum 2050 Hydro,,False
+148,electricity share/sum,Electricity capacity_Carrier_share 2050 Hydrogen | Electricity capacity_Carrier_sum 2050 Hydrogen,,True
+149,electricity share/sum,Electricity capacity_Carrier_share 2050 Nuclear | Electricity capacity_Carrier_sum 2050 Nuclear,,True
+150,electricity share/sum,Electricity capacity_Carrier_share 2050 Solar PV | Electricity capacity_Carrier_sum 2050 Solar PV,,True
+151,electricity share/sum,Electricity capacity_Carrier_share 2050 Wind offshore | Electricity capacity_Carrier_sum 2050 Wind offshore,,True
+152,electricity share/sum,Electricity capacity_Carrier_share 2050 Wind onshore | Electricity capacity_Carrier_sum 2050 Wind onshore,,True
+153,electricity share/sum,Electricity capacity_Dispatch_share 2050 Dispatch | Electricity capacity_Dispatch_sum 2050 Dispatch,,True
+154,electricity share/sum,Electricity capacity_Fossil_share 2050 Fossil | Electricity capacity_Fossil_sum 2050 Fossil,,True
+155,electricity share/sum,Electricity capacity_Renewable_share 2050 Renewable | Electricity capacity_Renewable_sum 2050 Renewable,,True
+156,electricity share/sum,Electricity generation_Carrier_share 2050 Biomass | Electricity generation_Carrier_sum 2050 Biomass,,True
+157,electricity share/sum,Electricity generation_Carrier_share 2050 Gas | Electricity generation_Carrier_sum 2050 Gas,,True
+158,electricity share/sum,Electricity generation_Carrier_share 2050 Hydro | Electricity generation_Carrier_sum 2050 Hydro,,False
+159,electricity share/sum,Electricity generation_Carrier_share 2050 Hydrogen | Electricity generation_Carrier_sum 2050 Hydrogen,,True
+160,electricity share/sum,Electricity generation_Carrier_share 2050 Nuclear | Electricity generation_Carrier_sum 2050 Nuclear,,True
+161,electricity share/sum,Electricity generation_Carrier_share 2050 Solar PV | Electricity generation_Carrier_sum 2050 Solar PV,,True
+162,electricity share/sum,Electricity generation_Carrier_share 2050 Wind offshore | Electricity generation_Carrier_sum 2050 Wind offshore,,True
+163,electricity share/sum,Electricity generation_Carrier_share 2050 Wind onshore | Electricity generation_Carrier_sum 2050 Wind onshore,,True
+164,electricity share/sum,Electricity generation_Dispatch_share 2050 Dispatch | Electricity generation_Dispatch_sum 2050 Dispatch,,True
+165,electricity share/sum,Electricity generation_Fossil_share 2050 Fossil | Electricity generation_Fossil_sum 2050 Fossil,,True
+166,electricity share/sum,Electricity generation_Renewable_share 2050 Renewable | Electricity generation_Renewable_sum 2050 Renewable,,True

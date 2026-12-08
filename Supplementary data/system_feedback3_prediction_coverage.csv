@@ -1,0 +1,1477 @@
+protocol,seed,method,technology,has_2050_use_prediction,has_2050_stock_prediction,prediction_rows,aligned_to_seed7_truth_order,finite_predictions,complete_and_verified,source
+fixed-config,7,direct,Amm01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,Amm01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,Amm01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,EPB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,Emi01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,Emi01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,FHI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,FHI01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,FHI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,HTI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,HTI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,HTI01_16,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,Hyd01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,IBM01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,IBM01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,IBM01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,ICH01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,ICH01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,ICH01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,ICH01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,ICH01_14,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,ICH01_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,ICH01_38,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,ICH01_39,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,ICH01_40,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,ICH01_41,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,ICH01_42,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,ICL01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,ICS01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,ICS01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,IMM01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,IMM01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,IOC01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,IOC01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,LTI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,LTN01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,LTN01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,LTN01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,LTR01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,LTR02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,LTS01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,PEU01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,PNL01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,PNL01_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,PNL01_11,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,PNL01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,PNL04_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,PNL06_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,RFB02_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,RFB03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,RFP03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,RFS02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,RFS03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,RFS03_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,Res01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,Res02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,Res03_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,Res04_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,Ser01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,Ser02_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,Ser02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TAI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TAI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TAI01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TNB01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TNB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TNB01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TNB01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TNB01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TNB01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TNI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TNI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TNI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TNI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TOT01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TOT01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,TRC01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,neE01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,neE01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,neE02_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,neE02_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,direct,neE02_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,Amm01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,Amm01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,Amm01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,EPB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,Emi01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,Emi01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,FHI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,FHI01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,FHI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,HTI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,HTI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,HTI01_16,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,Hyd01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,IBM01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,IBM01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,IBM01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,ICH01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,ICH01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,ICH01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,ICH01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,ICH01_14,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,ICH01_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,ICH01_38,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,ICH01_39,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,ICH01_40,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,ICH01_41,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,ICH01_42,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,ICL01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,ICS01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,ICS01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,IMM01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,IMM01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,IOC01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,IOC01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,LTI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,LTN01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,LTN01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,LTN01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,LTR01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,LTR02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,LTS01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,PEU01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,PNL01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,PNL01_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,PNL01_11,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,PNL01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,PNL04_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,PNL06_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,RFB02_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,RFB03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,RFP03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,RFS02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,RFS03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,RFS03_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,Res01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,Res02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,Res03_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,Res04_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,Ser01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,Ser02_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,Ser02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TAI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TAI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TAI01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TNB01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TNB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TNB01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TNB01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TNB01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TNB01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TNI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TNI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TNI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TNI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TOT01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TOT01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,TRC01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,neE01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,neE01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,neE02_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,neE02_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,7,classreg,neE02_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,Amm01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,Amm01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,Amm01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,EPB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,Emi01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,Emi01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,FHI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,FHI01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,FHI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,HTI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,HTI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,HTI01_16,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,Hyd01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,IBM01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,IBM01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,IBM01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,ICH01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,ICH01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,ICH01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,ICH01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,ICH01_14,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,ICH01_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,ICH01_38,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,ICH01_39,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,ICH01_40,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,ICH01_41,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,ICH01_42,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,ICL01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,ICS01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,ICS01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,IMM01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,IMM01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,IOC01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,IOC01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,LTI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,LTN01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,LTN01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,LTN01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,LTR01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,LTR02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,LTS01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,PEU01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,PNL01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,PNL01_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,PNL01_11,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,PNL01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,PNL04_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,PNL06_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,RFB02_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,RFB03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,RFP03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,RFS02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,RFS03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,RFS03_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,Res01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,Res02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,Res03_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,Res04_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,Ser01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,Ser02_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,Ser02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TAI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TAI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TAI01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TNB01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TNB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TNB01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TNB01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TNB01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TNB01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TNI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TNI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TNI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TNI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TOT01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TOT01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,TRC01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,neE01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,neE01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,neE02_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,neE02_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,direct,neE02_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,Amm01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,Amm01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,Amm01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,EPB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,Emi01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,Emi01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,FHI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,FHI01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,FHI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,HTI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,HTI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,HTI01_16,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,Hyd01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,IBM01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,IBM01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,IBM01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,ICH01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,ICH01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,ICH01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,ICH01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,ICH01_14,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,ICH01_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,ICH01_38,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,ICH01_39,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,ICH01_40,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,ICH01_41,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,ICH01_42,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,ICL01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,ICS01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,ICS01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,IMM01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,IMM01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,IOC01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,IOC01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,LTI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,LTN01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,LTN01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,LTN01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,LTR01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,LTR02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,LTS01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,PEU01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,PNL01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,PNL01_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,PNL01_11,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,PNL01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,PNL04_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,PNL06_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,RFB02_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,RFB03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,RFP03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,RFS02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,RFS03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,RFS03_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,Res01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,Res02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,Res03_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,Res04_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,Ser01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,Ser02_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,Ser02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TAI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TAI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TAI01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TNB01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TNB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TNB01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TNB01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TNB01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TNB01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TNI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TNI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TNI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TNI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TOT01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TOT01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,TRC01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,neE01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,neE01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,neE02_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,neE02_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,11,classreg,neE02_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,Amm01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,Amm01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,Amm01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,EPB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,Emi01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,Emi01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,FHI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,FHI01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,FHI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,HTI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,HTI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,HTI01_16,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,Hyd01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,IBM01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,IBM01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,IBM01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,ICH01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,ICH01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,ICH01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,ICH01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,ICH01_14,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,ICH01_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,ICH01_38,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,ICH01_39,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,ICH01_40,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,ICH01_41,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,ICH01_42,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,ICL01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,ICS01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,ICS01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,IMM01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,IMM01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,IOC01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,IOC01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,LTI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,LTN01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,LTN01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,LTN01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,LTR01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,LTR02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,LTS01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,PEU01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,PNL01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,PNL01_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,PNL01_11,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,PNL01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,PNL04_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,PNL06_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,RFB02_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,RFB03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,RFP03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,RFS02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,RFS03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,RFS03_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,Res01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,Res02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,Res03_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,Res04_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,Ser01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,Ser02_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,Ser02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TAI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TAI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TAI01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TNB01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TNB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TNB01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TNB01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TNB01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TNB01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TNI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TNI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TNI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TNI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TOT01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TOT01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,TRC01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,neE01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,neE01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,neE02_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,neE02_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,direct,neE02_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,Amm01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,Amm01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,Amm01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,EPB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,Emi01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,Emi01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,FHI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,FHI01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,FHI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,HTI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,HTI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,HTI01_16,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,Hyd01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,IBM01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,IBM01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,IBM01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,ICH01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,ICH01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,ICH01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,ICH01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,ICH01_14,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,ICH01_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,ICH01_38,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,ICH01_39,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,ICH01_40,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,ICH01_41,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,ICH01_42,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,ICL01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,ICS01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,ICS01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,IMM01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,IMM01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,IOC01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,IOC01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,LTI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,LTN01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,LTN01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,LTN01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,LTR01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,LTR02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,LTS01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,PEU01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,PNL01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,PNL01_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,PNL01_11,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,PNL01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,PNL04_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,PNL06_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,RFB02_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,RFB03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,RFP03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,RFS02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,RFS03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,RFS03_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,Res01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,Res02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,Res03_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,Res04_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,Ser01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,Ser02_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,Ser02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TAI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TAI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TAI01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TNB01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TNB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TNB01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TNB01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TNB01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TNB01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TNI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TNI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TNI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TNI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TOT01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TOT01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,TRC01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,neE01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,neE01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,neE02_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,neE02_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,23,classreg,neE02_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,Amm01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,Amm01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,Amm01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,EPB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,Emi01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,Emi01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,FHI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,FHI01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,FHI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,HTI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,HTI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,HTI01_16,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,Hyd01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,IBM01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,IBM01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,IBM01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,ICH01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,ICH01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,ICH01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,ICH01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,ICH01_14,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,ICH01_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,ICH01_38,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,ICH01_39,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,ICH01_40,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,ICH01_41,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,ICH01_42,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,ICL01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,ICS01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,ICS01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,IMM01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,IMM01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,IOC01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,IOC01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,LTI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,LTN01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,LTN01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,LTN01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,LTR01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,LTR02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,LTS01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,PEU01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,PNL01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,PNL01_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,PNL01_11,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,PNL01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,PNL04_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,PNL06_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,RFB02_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,RFB03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,RFP03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,RFS02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,RFS03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,RFS03_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,Res01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,Res02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,Res03_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,Res04_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,Ser01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,Ser02_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,Ser02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TAI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TAI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TAI01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TNB01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TNB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TNB01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TNB01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TNB01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TNB01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TNI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TNI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TNI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TNI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TOT01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TOT01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,TRC01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,neE01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,neE01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,neE02_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,neE02_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,direct,neE02_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,Amm01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,Amm01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,Amm01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,EPB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,Emi01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,Emi01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,FHI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,FHI01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,FHI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,HTI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,HTI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,HTI01_16,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,Hyd01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,IBM01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,IBM01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,IBM01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,ICH01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,ICH01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,ICH01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,ICH01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,ICH01_14,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,ICH01_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,ICH01_38,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,ICH01_39,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,ICH01_40,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,ICH01_41,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,ICH01_42,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,ICL01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,ICS01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,ICS01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,IMM01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,IMM01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,IOC01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,IOC01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,LTI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,LTN01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,LTN01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,LTN01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,LTR01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,LTR02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,LTS01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,PEU01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,PNL01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,PNL01_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,PNL01_11,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,PNL01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,PNL04_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,PNL06_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,RFB02_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,RFB03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,RFP03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,RFS02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,RFS03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,RFS03_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,Res01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,Res02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,Res03_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,Res04_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,Ser01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,Ser02_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,Ser02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TAI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TAI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TAI01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TNB01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TNB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TNB01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TNB01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TNB01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TNB01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TNI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TNI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TNI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TNI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TOT01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TOT01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,TRC01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,neE01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,neE01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,neE02_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,neE02_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,37,classreg,neE02_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,Amm01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,Amm01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,Amm01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,EPB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,Emi01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,Emi01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,FHI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,FHI01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,FHI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,HTI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,HTI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,HTI01_16,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,Hyd01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,IBM01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,IBM01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,IBM01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,ICH01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,ICH01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,ICH01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,ICH01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,ICH01_14,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,ICH01_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,ICH01_38,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,ICH01_39,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,ICH01_40,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,ICH01_41,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,ICH01_42,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,ICL01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,ICS01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,ICS01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,IMM01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,IMM01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,IOC01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,IOC01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,LTI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,LTN01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,LTN01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,LTN01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,LTR01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,LTR02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,LTS01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,PEU01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,PNL01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,PNL01_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,PNL01_11,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,PNL01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,PNL04_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,PNL06_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,RFB02_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,RFB03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,RFP03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,RFS02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,RFS03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,RFS03_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,Res01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,Res02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,Res03_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,Res04_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,Ser01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,Ser02_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,Ser02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TAI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TAI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TAI01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TNB01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TNB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TNB01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TNB01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TNB01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TNB01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TNI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TNI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TNI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TNI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TOT01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TOT01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,TRC01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,neE01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,neE01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,neE02_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,neE02_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,direct,neE02_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,Amm01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,Amm01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,Amm01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,EPB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,Emi01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,Emi01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,FHI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,FHI01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,FHI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,HTI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,HTI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,HTI01_16,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,Hyd01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,IBM01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,IBM01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,IBM01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,ICH01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,ICH01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,ICH01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,ICH01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,ICH01_14,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,ICH01_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,ICH01_38,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,ICH01_39,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,ICH01_40,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,ICH01_41,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,ICH01_42,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,ICL01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,ICS01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,ICS01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,IMM01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,IMM01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,IOC01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,IOC01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,LTI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,LTN01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,LTN01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,LTN01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,LTR01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,LTR02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,LTS01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,PEU01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,PNL01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,PNL01_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,PNL01_11,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,PNL01_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,PNL04_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,PNL06_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,RFB02_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,RFB03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,RFP03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,RFS02_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,RFS03_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,RFS03_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,Res01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,Res02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,Res03_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,Res04_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,Ser01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,Ser02_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,Ser02_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TAI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TAI01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TAI01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TNB01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TNB01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TNB01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TNB01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TNB01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TNB01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TNI01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TNI01_03,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TNI01_06,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TNI01_07,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TOT01_01,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TOT01_02,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,TRC01_08,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,neE01_04,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,neE01_05,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,neE02_10,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,neE02_12,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+fixed-config,53,classreg,neE02_17,True,True,1400,True,True,True,saved fixed-config system prediction parquet
+tuned,7,direct,Amm01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,Amm01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,Amm01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,EPB01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,Emi01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,Emi01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,FHI01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,FHI01_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,FHI01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,HTI01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,HTI01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,HTI01_16,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,Hyd01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,IBM01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,IBM01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,IBM01_08,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,ICH01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,ICH01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,ICH01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,ICH01_12,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,ICH01_14,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,ICH01_17,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,ICH01_38,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,ICH01_39,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,ICH01_40,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,ICH01_41,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,ICH01_42,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,ICL01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,ICS01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,ICS01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,IMM01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,IMM01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,IOC01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,IOC01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,LTI01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,LTN01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,LTN01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,LTN01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,LTR01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,LTR02_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,LTS01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,PEU01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,PNL01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,PNL01_10,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,PNL01_11,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,PNL01_12,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,PNL04_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,PNL06_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,RFB02_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,RFB03_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,RFP03_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,RFS02_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,RFS03_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,RFS03_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,Res01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,Res02_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,Res03_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,Res04_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,Ser01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,Ser02_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,Ser02_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TAI01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TAI01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TAI01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TNB01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TNB01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TNB01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TNB01_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TNB01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TNB01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TNI01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TNI01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TNI01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TNI01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TOT01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TOT01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,TRC01_08,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,neE01_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,neE01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,neE02_10,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,neE02_12,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,direct,neE02_17,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,Amm01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,Amm01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,Amm01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,EPB01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,Emi01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,Emi01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,FHI01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,FHI01_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,FHI01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,HTI01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,HTI01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,HTI01_16,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,Hyd01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,IBM01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,IBM01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,IBM01_08,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,ICH01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,ICH01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,ICH01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,ICH01_12,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,ICH01_14,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,ICH01_17,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,ICH01_38,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,ICH01_39,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,ICH01_40,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,ICH01_41,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,ICH01_42,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,ICL01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,ICS01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,ICS01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,IMM01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,IMM01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,IOC01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,IOC01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,LTI01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,LTN01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,LTN01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,LTN01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,LTR01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,LTR02_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,LTS01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,PEU01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,PNL01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,PNL01_10,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,PNL01_11,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,PNL01_12,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,PNL04_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,PNL06_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,RFB02_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,RFB03_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,RFP03_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,RFS02_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,RFS03_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,RFS03_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,Res01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,Res02_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,Res03_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,Res04_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,Ser01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,Ser02_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,Ser02_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TAI01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TAI01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TAI01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TNB01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TNB01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TNB01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TNB01_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TNB01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TNB01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TNI01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TNI01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TNI01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TNI01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TOT01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TOT01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,TRC01_08,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,neE01_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,neE01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,neE02_10,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,neE02_12,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,hurdle,neE02_17,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,Amm01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,Amm01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,Amm01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,EPB01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,Emi01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,Emi01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,FHI01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,FHI01_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,FHI01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,HTI01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,HTI01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,HTI01_16,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,Hyd01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,IBM01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,IBM01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,IBM01_08,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,ICH01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,ICH01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,ICH01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,ICH01_12,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,ICH01_14,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,ICH01_17,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,ICH01_38,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,ICH01_39,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,ICH01_40,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,ICH01_41,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,ICH01_42,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,ICL01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,ICS01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,ICS01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,IMM01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,IMM01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,IOC01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,IOC01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,LTI01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,LTN01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,LTN01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,LTN01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,LTR01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,LTR02_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,LTS01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,PEU01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,PNL01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,PNL01_10,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,PNL01_11,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,PNL01_12,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,PNL04_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,PNL06_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,RFB02_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,RFB03_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,RFP03_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,RFS02_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,RFS03_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,RFS03_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,Res01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,Res02_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,Res03_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,Res04_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,Ser01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,Ser02_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,Ser02_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TAI01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TAI01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TAI01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TNB01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TNB01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TNB01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TNB01_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TNB01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TNB01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TNI01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TNI01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TNI01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TNI01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TOT01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TOT01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,TRC01_08,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,neE01_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,neE01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,neE02_10,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,neE02_12,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,classreg,neE02_17,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,Amm01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,Amm01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,Amm01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,EPB01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,Emi01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,Emi01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,FHI01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,FHI01_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,FHI01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,HTI01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,HTI01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,HTI01_16,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,Hyd01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,IBM01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,IBM01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,IBM01_08,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,ICH01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,ICH01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,ICH01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,ICH01_12,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,ICH01_14,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,ICH01_17,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,ICH01_38,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,ICH01_39,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,ICH01_40,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,ICH01_41,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,ICH01_42,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,ICL01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,ICS01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,ICS01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,IMM01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,IMM01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,IOC01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,IOC01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,LTI01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,LTN01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,LTN01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,LTN01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,LTR01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,LTR02_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,LTS01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,PEU01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,PNL01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,PNL01_10,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,PNL01_11,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,PNL01_12,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,PNL04_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,PNL06_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,RFB02_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,RFB03_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,RFP03_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,RFS02_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,RFS03_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,RFS03_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,Res01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,Res02_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,Res03_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,Res04_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,Ser01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,Ser02_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,Ser02_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TAI01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TAI01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TAI01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TNB01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TNB01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TNB01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TNB01_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TNB01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TNB01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TNI01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TNI01_03,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TNI01_06,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TNI01_07,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TOT01_01,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TOT01_02,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,TRC01_08,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,neE01_04,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,neE01_05,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,neE02_10,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,neE02_12,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+tuned,7,quantile,neE02_17,True,True,1400,True,True,True,saved main-results tuned prediction parquet
+fixed-config,7,informed,Amm01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,Amm01_05,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,Amm01_07,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,EPB01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,Emi01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,Emi01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,FHI01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,FHI01_04,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,FHI01_06,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,HTI01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,HTI01_07,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,HTI01_16,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,Hyd01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,IBM01_06,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,IBM01_07,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,IBM01_08,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,ICH01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,ICH01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,ICH01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,ICH01_12,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,ICH01_14,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,ICH01_17,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,ICH01_38,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,ICH01_39,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,ICH01_40,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,ICH01_41,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,ICH01_42,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,ICL01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,ICS01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,ICS01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,IMM01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,IMM01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,IOC01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,IOC01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,LTI01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,LTN01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,LTN01_05,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,LTN01_07,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,LTR01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,LTR02_04,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,LTS01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,PEU01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,PNL01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,PNL01_10,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,PNL01_11,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,PNL01_12,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,PNL04_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,PNL06_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,RFB02_02,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,RFB03_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,RFP03_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,RFS02_04,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,RFS03_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,RFS03_04,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,Res01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,Res02_05,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,Res03_05,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,Res04_05,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,Ser01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,Ser02_03,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,Ser02_05,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TAI01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TAI01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TAI01_05,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TNB01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TNB01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TNB01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TNB01_04,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TNB01_06,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TNB01_07,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TNI01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TNI01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TNI01_06,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TNI01_07,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TOT01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TOT01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,TRC01_08,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,neE01_04,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,neE01_05,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,neE02_10,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,neE02_12,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,informed,neE02_17,True,True,1400,True,True,True,saved informed per-technology CSV
+fixed-config,7,control,Amm01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,Amm01_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,Amm01_07,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,EPB01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,Emi01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,Emi01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,FHI01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,FHI01_04,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,FHI01_06,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,HTI01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,HTI01_07,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,HTI01_16,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,Hyd01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,IBM01_06,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,IBM01_07,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,IBM01_08,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,ICH01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,ICH01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,ICH01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,ICH01_12,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,ICH01_14,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,ICH01_17,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,ICH01_38,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,ICH01_39,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,ICH01_40,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,ICH01_41,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,ICH01_42,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,ICL01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,ICS01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,ICS01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,IMM01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,IMM01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,IOC01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,IOC01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,LTI01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,LTN01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,LTN01_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,LTN01_07,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,LTR01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,LTR02_04,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,LTS01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,PEU01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,PNL01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,PNL01_10,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,PNL01_11,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,PNL01_12,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,PNL04_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,PNL06_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,RFB02_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,RFB03_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,RFP03_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,RFS02_04,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,RFS03_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,RFS03_04,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,Res01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,Res02_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,Res03_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,Res04_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,Ser01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,Ser02_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,Ser02_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TAI01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TAI01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TAI01_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TNB01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TNB01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TNB01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TNB01_04,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TNB01_06,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TNB01_07,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TNI01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TNI01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TNI01_06,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TNI01_07,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TOT01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TOT01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,TRC01_08,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,neE01_04,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,neE01_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,neE02_10,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,neE02_12,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+fixed-config,7,control,neE02_17,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,informed,Amm01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,Amm01_05,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,Amm01_07,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,EPB01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,Emi01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,Emi01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,FHI01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,FHI01_04,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,FHI01_06,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,HTI01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,HTI01_07,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,HTI01_16,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,Hyd01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,IBM01_06,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,IBM01_07,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,IBM01_08,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,ICH01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,ICH01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,ICH01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,ICH01_12,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,ICH01_14,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,ICH01_17,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,ICH01_38,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,ICH01_39,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,ICH01_40,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,ICH01_41,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,ICH01_42,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,ICL01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,ICS01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,ICS01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,IMM01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,IMM01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,IOC01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,IOC01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,LTI01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,LTN01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,LTN01_05,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,LTN01_07,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,LTR01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,LTR02_04,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,LTS01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,PEU01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,PNL01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,PNL01_10,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,PNL01_11,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,PNL01_12,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,PNL04_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,PNL06_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,RFB02_02,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,RFB03_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,RFP03_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,RFS02_04,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,RFS03_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,RFS03_04,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,Res01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,Res02_05,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,Res03_05,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,Res04_05,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,Ser01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,Ser02_03,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,Ser02_05,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TAI01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TAI01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TAI01_05,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TNB01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TNB01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TNB01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TNB01_04,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TNB01_06,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TNB01_07,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TNI01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TNI01_03,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TNI01_06,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TNI01_07,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TOT01_01,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TOT01_02,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,TRC01_08,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,neE01_04,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,neE01_05,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,neE02_10,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,neE02_12,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,informed,neE02_17,True,True,1400,True,True,True,saved informed per-technology CSV
+tuned,7,control,Amm01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,Amm01_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,Amm01_07,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,EPB01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,Emi01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,Emi01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,FHI01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,FHI01_04,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,FHI01_06,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,HTI01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,HTI01_07,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,HTI01_16,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,Hyd01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,IBM01_06,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,IBM01_07,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,IBM01_08,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,ICH01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,ICH01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,ICH01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,ICH01_12,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,ICH01_14,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,ICH01_17,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,ICH01_38,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,ICH01_39,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,ICH01_40,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,ICH01_41,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,ICH01_42,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,ICL01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,ICS01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,ICS01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,IMM01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,IMM01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,IOC01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,IOC01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,LTI01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,LTN01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,LTN01_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,LTN01_07,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,LTR01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,LTR02_04,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,LTS01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,PEU01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,PNL01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,PNL01_10,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,PNL01_11,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,PNL01_12,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,PNL04_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,PNL06_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,RFB02_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,RFB03_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,RFP03_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,RFS02_04,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,RFS03_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,RFS03_04,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,Res01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,Res02_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,Res03_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,Res04_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,Ser01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,Ser02_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,Ser02_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TAI01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TAI01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TAI01_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TNB01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TNB01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TNB01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TNB01_04,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TNB01_06,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TNB01_07,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TNI01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TNI01_03,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TNI01_06,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TNI01_07,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TOT01_01,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TOT01_02,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,TRC01_08,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,neE01_04,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,neE01_05,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,neE02_10,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,neE02_12,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV
+tuned,7,control,neE02_17,True,True,1400,True,True,True,saved XGB_HYBRID_tuned per-technology CSV

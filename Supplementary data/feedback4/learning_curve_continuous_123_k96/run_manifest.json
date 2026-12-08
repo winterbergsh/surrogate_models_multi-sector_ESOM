@@ -1,0 +1,415 @@
+{
+  "status": "complete",
+  "updated_utc": "2026-11-19T01:17:14.677+00:00",
+  "start_utc": "2026-11-18T16:08:12.903+00:00",
+  "elapsed_seconds": 30522.40771484375,
+  "worker_count_requested": 96,
+  "targets_total": 123,
+  "sizes": [
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    6000,
+    7000,
+    7931
+  ],
+  "data": {
+    "roster": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\R1\\Supplementary data\\feedback4\\learning_curve_continuous_123\\continuous_target_roster.csv",
+    "roster_sha256": "68a06a02c4b271b56cee006b50d862012ca9435a7f0ff80243b8fb52e6eb126c",
+    "accuracy_reference": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\R1\\Supplementary data\\feedback4\\learning_curve_continuous_123\\learning_curve_continuous_123_per_target.csv",
+    "accuracy_reference_sha256": "13860084ab264bcddfcfb09eec19c2150843d7c8afb20c0f47975055f72649a2",
+    "seed7_split": "7931 development / 1400 fixed test from 9331 retained rows",
+    "nested_subset": "train[default_rng(707).permutation(7931)[:size]]",
+    "fixed_test_scenario_ids_sha256": "f27dc6c95bfb3e93ca477e0b92a1ebf31fc14b5f19152a87730dba00d19dc95f",
+    "nested_subset_scenario_ids_sha256": {
+      "500": "87b768f9c5042dc7496ee8b1125e5fd0df3a6235c5324ca21f7f77c7c839bd52",
+      "1000": "93723e90bab83833b0af4677b102bd6fbb228853a507c39e9566ac1eeae90df3",
+      "2000": "c470114bb6128aa82a13b9fe2d10b9ea8ecd1cb44d0d5bf7694d00528f0a67b1",
+      "3000": "7ca0461a8533ce64a36c77d97fd8a52623e7595db117488b6b7cc4925bd52213",
+      "4000": "ebaa65d464dbf819919cd4318ae8ae66458898a4f12682296960e069d8a1d452",
+      "5000": "e199bee05af121e82f0f2fbefa85ad367195a9c2e072e358f83f960fa852d17b",
+      "6000": "b0b3e78ab5a4b59f19c1d7714b95008ab97d501f62d0c38104143bac9af34e0c",
+      "7000": "c6f35b955f964fa9c2d5a2090f8d674180a94a46db2504c0483b9c3b90b1651f",
+      "7931": "f22e923fd5e99ef71b032bc03d04b4e771e07ce827d872018099335bf89b525d"
+    },
+    "input_parameters_sha256": "f15f4f7dc10dd0889cb74475549cd4de2f029513cd4bc0f214b97358bf2913b6",
+    "model_results_sha256": "eb494b2a9dbb9278b75c3340c52455b535bbf5660cab9da29a029c6718c0f440"
+  },
+  "protocol": {
+    "n_iter": 10,
+    "cv_folds": 6,
+    "random_state": 7,
+    "randomized_search_n_jobs": 96,
+    "xgboost_n_jobs": 1,
+    "blas_threads": 1,
+    "timer": "perf_counter from immediately before category preparation through the regressor RandomizedSearchCV.fit including refit; includes the prompt-required one-class classifier search/refit for targets with no recurring values; excludes data loading, scaling, test prediction and metric calculation",
+    "searches": "fb_common CLF_DIST/REG_DIST, matching fb2_lc_run search definitions; RandomizedSearchCV accuracy for classifier and negative RMSE for regressor; six-fold CV with fb_common KFold fallback for class-count errors",
+    "pool": "joblib threading backend with n_jobs=96 because the Windows loky backend fails above its 61-worker handle limit; one warm-up before timed records; one reusable thread pool context for all searches; targets and sizes run sequentially",
+    "fit_details": "Per-fold fit and score wall times recorded by estimator/scorer instrumentation; CV results also retain aggregate candidate timings; refit recorded separately.",
+    "backend_attempt_history": [
+      {
+        "backend": "loky",
+        "status": "failed_during_warmup_before_any_target_fit",
+        "reason": "Windows WaitForMultipleObjects raised ValueError at 98 handles for the requested 96-worker pool; the 97 orphaned worker/manager processes were terminated."
+      },
+      {
+        "backend": "threading",
+        "status": "selected_for_rerun",
+        "reason": "Retains RandomizedSearchCV n_jobs=96 without loky process-handle limits; XGBoost and BLAS remain single-threaded."
+      }
+    ],
+    "implementation_notes": {
+      "two_class_classifier": "The learning curve retains RobustXGBC binary-logistic classification for two-class category/REST fits; the main single-target script uses multiclass softprob.",
+      "one_class_timer": "The one-class branch includes the main pipeline's one-class classifier search/refit in the measured training interval.",
+      "timing_instrumentation": "Per-fold fit/score event logging is included in the RandomizedSearchCV wall timer; its I/O overhead was not measured separately."
+    }
+  },
+  "environment": {
+    "python": "3.11.14",
+    "python_executable": "C:\\Users\\fattahia\\AppData\\Local\\miniconda3\\envs\\p311\\python.exe",
+    "platform": "Windows-10-10.0.26100-SP0",
+    "processor": "AMD64 Family 26 Model 2 Stepping 1, AuthenticAMD",
+    "logical_processors": 96,
+    "physical_cores": 48,
+    "xgboost": "3.1.3",
+    "scikit_learn": "1.5.2",
+    "numpy": "2.4.1",
+    "pandas": "2.3.3",
+    "psutil": "7.2.1",
+    "joblib": "1.5.3",
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "cpu_model": "AMD EPYC 9475F 48-Core Processor"
+  },
+  "outputs": {
+    "per_target_csv": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\learning_curve_continuous_123_k96_per_target.csv",
+    "summary_csv": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\learning_curve_continuous_123_k96_summary.csv",
+    "fit_score_details_jsonl": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\cv_fit_score_details.jsonl",
+    "load_samples_csv": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\system_load.csv",
+    "run_manifest": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\run_manifest.json",
+    "process_affinity_observation": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\process_affinity_observation.json",
+    "gate_refresh_per_target_csv": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\gate_refresh\\gate_refresh_per_target.csv",
+    "gate_refresh_cv_fit_score_details_jsonl": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\gate_refresh\\gate_refresh_cv_fit_score_details.jsonl",
+    "gate_refresh_system_load_csv": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\gate_refresh\\gate_refresh_system_load.csv",
+    "benchmark_gate_per_target_csv": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\gate_refresh\\benchmark_gate_per_target.csv",
+    "benchmark_gate_cv_fit_score_details_jsonl": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\gate_refresh\\benchmark_gate_cv_fit_score_details.jsonl",
+    "gate_refresh_manifest": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\gate_refresh\\gate_refresh_manifest.json",
+    "fit_score_details_jsonl_gzip": {
+      "path": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\cv_fit_score_details.jsonl.gz",
+      "sha256": "24556b87714dbd038ae8f4d5ab3ea971d009888abf620ed943dbdd6ba142c534"
+    },
+    "analysis_figure": {
+      "path": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\figures\\learning_curve_continuous_123_k96_time.png",
+      "sha256": "66b36708189c41f67dd8b69a0becb3ba4a910654f42abbec83dd372348639a2c"
+    },
+    "supplement_figure": {
+      "path": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\R1\\Supplementary figures\\Figure_S4_training_time_continuous_123_R1.png",
+      "sha256": "66b36708189c41f67dd8b69a0becb3ba4a910654f42abbec83dd372348639a2c"
+    },
+    "supplementary_material": {
+      "path": "C:\\Users\\shwin\\Paper\\surrogate_test_sabine\\paper revision 1\\R1\\Supplementary material_R1.docx",
+      "sha256": "a413cec4b1b651172dd58366d18f8c1ede379509aa3deaa5f7f3708feb6dce20"
+    },
+    "response_to_reviewers": {
+      "path": "C:\\Users\\shwin\\Paper\\surrogate_test_sabine\\paper revision 1\\Response to Reviewers_R1.docx",
+      "sha256": "86a0bf54019a29cbca0c8f59049d93d3db2cbbcfd2dad87795246fce63055f78"
+    },
+    "clean_manuscript": {
+      "path": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\Manuscript_Clean_R1.docx",
+      "sha256": "6cbf3d74a22b39bfa66c9b8f83ee44e6706dcefec56f7d4c8f481004cbb3d576"
+    },
+    "tracked_manuscript": {
+      "path": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\Manuscript_Tracked_R1.docx",
+      "sha256": "fd61f6a67773128d142d62db244300a1c19fe86b91ff6234260bda1548dee7e0"
+    },
+    "reproduction_readme": {
+      "path": "C:\\Users\\shwin\\Paper\\surrogate_test_sabine\\paper revision 1\\R1\\Supplementary data\\feedback4\\learning_curve_continuous_123_k96\\README.txt",
+      "sha256": "39eb1044277b9b5165e6c908775ce42d3ddb433739efd9aa842c693ac7f5dd30"
+    },
+    "prior_figure_s4_before_k96": {
+      "path": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\figure_s4_before_k96.png",
+      "sha256": "2857dd666b8e18d677e93d77c5d1908af2472c7e174d9ae3159bc9f9415e25d3"
+    },
+    "supplementary_data_package": "R1/Supplementary data/feedback4/learning_curve_continuous_123_k96",
+    "nrmse_learning_curve_figure": {
+      "path": "C:\\Users\\shwin\\Paper\\surrogate_test_sabine\\paper revision 1\\R1\\Supplementary figures\\Figure_S34_NRMSE_continuous_123_R1.png",
+      "sha256": "1e3d2789b4bbd4bae34b40bc4eed68b97f171fb1e29b7fc987d0b3fa88f7d3ea"
+    },
+    "nmae_learning_curve_figure": {
+      "path": "C:\\Users\\shwin\\Paper\\surrogate_test_sabine\\paper revision 1\\R1\\Supplementary figures\\Figure_S35_NMAE_continuous_123_R1.png",
+      "sha256": "df920706f7501b31adabd9b91e24d158d108f7e8813faec841aa416cd376c897"
+    }
+  },
+  "summary": [
+    {
+      "size": 500,
+      "targets": 123,
+      "mean": 15.865334485388717,
+      "median": 15.328677500132471,
+      "q25": 13.689730500103906,
+      "q75": 18.6308495500125
+    },
+    {
+      "size": 1000,
+      "targets": 123,
+      "mean": 17.256544213836666,
+      "median": 16.861879900097847,
+      "q25": 15.588199199875817,
+      "q75": 17.338517949916422
+    },
+    {
+      "size": 2000,
+      "targets": 123,
+      "mean": 21.63014010323696,
+      "median": 20.016180399805307,
+      "q25": 19.23723164969124,
+      "q75": 21.204926200211048
+    },
+    {
+      "size": 3000,
+      "targets": 123,
+      "mean": 24.515873261787966,
+      "median": 23.53535209968686,
+      "q25": 22.882460250053555,
+      "q75": 27.069474200252444
+    },
+    {
+      "size": 4000,
+      "targets": 123,
+      "mean": 28.206259474817028,
+      "median": 27.525130099616945,
+      "q25": 26.741270900005475,
+      "q75": 30.535468549933285
+    },
+    {
+      "size": 5000,
+      "targets": 123,
+      "mean": 31.341288847152175,
+      "median": 30.820359000004828,
+      "q25": 30.16717640007846,
+      "q75": 33.53495985013433
+    },
+    {
+      "size": 6000,
+      "targets": 123,
+      "mean": 34.04035946994081,
+      "median": 34.03184249997139,
+      "q25": 32.8664353499189,
+      "q75": 35.73069734987803
+    },
+    {
+      "size": 7000,
+      "targets": 123,
+      "mean": 36.72936385852565,
+      "median": 36.91342320013791,
+      "q25": 35.83682829979807,
+      "q75": 38.627947400091216
+    },
+    {
+      "size": 7931,
+      "targets": 123,
+      "mean": 39.05175083008693,
+      "median": 39.51423259964213,
+      "q25": 38.165866950294,
+      "q75": 40.760932200122625
+    }
+  ],
+  "requested_pairs": 1107,
+  "completed_this_invocation": 1103,
+  "failures_this_invocation": [],
+  "observed_peak_parallel_cv_fits": 60,
+  "completed_rows_total": 1107,
+  "all_accuracy_reference_checks_passed": true,
+  "load_samples": 10123,
+  "benchmark_gate": {
+    "pilot_targets": [
+      [
+        "BioEnergy Imports 2050",
+        7931
+      ],
+      [
+        "comPrices 2050 Heat LT Houses A+,A,B",
+        7931
+      ],
+      [
+        "techStocks 2050 IFH01_01",
+        7931
+      ],
+      [
+        "totalCosts",
+        7931
+      ]
+    ],
+    "pilot_mean_seconds": 36.58642924996093,
+    "main_results_mean_seconds": 34.62384396828262,
+    "table_s6_k96_seconds": 42.36393839993128,
+    "within_30_percent_main_results": true,
+    "within_30_percent_table_s6": true,
+    "full_run_allowed": true,
+    "pilot_rows_preserved_path": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\gate_refresh\\benchmark_gate_per_target.csv",
+    "pilot_rows_used_in_final_curve_means": false
+  },
+  "observed_target_size_pairs": 1107,
+  "missing_target_size_pairs": [],
+  "code_sha256": {
+    "k96_runner": "31fe101fcfce1d5e2f466a4bc86147d3d0298e4c1f6e1c96f6db179b8a3b44fe",
+    "gate_refresh_script": "1b377c3e97bb0ef58718f09d82bf1bb551df02de0746fedc4a53ab276247ebb9",
+    "fb_common": "d204e9d38357abcca638488eadc6bdcaae55091b673b4da3a2449453e3143d8c",
+    "learning_curve_replay": "514db1af872ce54f3b388f3174053e1e95e18812a99b1edcd3b9d5597b42c0db",
+    "original_curve_runner": "a97ad8fe277933732e9134176f2fc48ec712c1aeddccd20900a15434cae0dae2",
+    "main_pipeline": "70433f9e08413c7cec7d5d586854988eb403f50dcc198c33d15943e4bb5fdd5e",
+    "timing_integration_script": "41694e9e6270f2d137bd08c5ff29f63c34bfa8d90c6db3b86f175e4ee49e9f66"
+  },
+  "full_run_end_utc": "2026-11-19T00:36:55.310+00:00",
+  "gate_refresh": {
+    "status": "complete",
+    "start_utc": "2026-11-19T00:40:44.992+00:00",
+    "end_utc": "2026-11-19T00:43:11.566+00:00",
+    "elapsed_seconds": 146.57468032836914,
+    "pairs_refit": [
+      [
+        "BioEnergy Imports 2050",
+        7931
+      ],
+      [
+        "comPrices 2050 Heat LT Houses A+,A,B",
+        7931
+      ],
+      [
+        "techStocks 2050 IFH01_01",
+        7931
+      ],
+      [
+        "totalCosts",
+        7931
+      ]
+    ],
+    "replaced_pilot_rows": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\gate_refresh\\benchmark_gate_per_target.csv",
+    "per_target_csv": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\gate_refresh\\gate_refresh_per_target.csv",
+    "fit_score_details_jsonl": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\gate_refresh\\gate_refresh_cv_fit_score_details.jsonl",
+    "system_load_csv": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\gate_refresh\\gate_refresh_system_load.csv",
+    "pilot_fit_score_details_jsonl": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\gate_refresh\\benchmark_gate_cv_fit_score_details.jsonl",
+    "refresh_per_target_sha256": "64ab4bec9e2d33e4bd19b2c7adb3b764c890f30848befad678061cf0b412b2c5",
+    "refresh_details_sha256": "db4b7983aa2bc78a4c90c6f548049815ebbc3474ae819805ae4c7cc933854dbb",
+    "postprocessing_recovered_without_refitting": true,
+    "postprocessing_recovery_note": "The first postprocessing attempt raised KeyError('kind') because it expected grouped records, while the actual JSONL contains event-level model/phase rows. All four refits and the merge had completed; this recovery validates and reuses those outputs without refitting."
+  },
+  "active_fit_seconds_full_and_gate_refresh": 30668.98239517212,
+  "validation": {
+    "expected_target_count": 123,
+    "expected_sizes": [
+      500,
+      1000,
+      2000,
+      3000,
+      4000,
+      5000,
+      6000,
+      7000,
+      7931
+    ],
+    "expected_target_size_rows": 1107,
+    "unique_target_size_rows": 1107,
+    "duplicate_target_size_rows": 0,
+    "reference_matching_metric_rows": 1107,
+    "fixed_test_scenario_count": 1400,
+    "cv_detail_event_rows": 135054,
+    "classifier_cv_fit_events": 66420,
+    "classifier_cv_score_events": 66420,
+    "regressor_cv_fit_events": 66420,
+    "regressor_cv_score_events": 66420,
+    "classifier_cv_fit_seconds_sum": 140571.098312926,
+    "classifier_cv_score_seconds_sum": 699.1261012777686,
+    "regressor_cv_fit_seconds_sum": 555813.5288010957,
+    "regressor_cv_score_seconds_sum": 1595.9463081136346,
+    "classifier_refit_events": 1107,
+    "regressor_refit_events": 1107,
+    "classifier_refit_event_seconds_sum": 338.51583030680194,
+    "regressor_refit_event_seconds_sum": 7404.785164810251,
+    "refreshed_gate_detail_event_rows": 488,
+    "preserved_benchmark_gate_detail_event_rows": 488,
+    "all_recorded_fit_and_score_events_match_per_target_rows": true,
+    "refit_event_time_not_compared_with_search_refit_time": true
+  },
+  "process_affinity_observation": {
+    "observed_utc": "2026-11-18T17:20:09+00:00",
+    "process_pid": 10520,
+    "process_start_utc": "2026-11-18T16:08:11+00:00",
+    "logical_processors": 96,
+    "processor_groups": [
+      {
+        "group_id": 0,
+        "logical_processors": 64
+      },
+      {
+        "group_id": 1,
+        "logical_processors": 32
+      }
+    ],
+    "analysis_thread_counts_by_group": {
+      "0": 101
+    },
+    "allowed_processors_per_thread_group": {
+      "0": 64
+    },
+    "thread_count": 101,
+    "concurrency_limit_note": "All observed learning-curve threads were assigned to processor group 0 (64 logical processors); measured peak concurrent CV fits in completed rows was 60."
+  },
+  "load_summary": {
+    "samples": 10171,
+    "other_cpu_logical_equivalent_median": 14.518,
+    "other_cpu_logical_equivalent_p90": 92.948,
+    "available_ram_gb_min": 367.014739968
+  },
+  "run_output_sha256": {
+    "learning_curve_continuous_123_k96_per_target.csv": "d6b044034ac9b569fd400545b5e14a0ce8ca811a4f1a61a5780b2f435bced17a",
+    "learning_curve_continuous_123_k96_summary.csv": "c43218d243bf718b18b88452d9bf5a7cead37f79c799f5071ba4fecea3496d69",
+    "cv_fit_score_details.jsonl": "774d657434aa9983d3c4510cf8aefc33dd66d76393b412d93c8cd502c93daa85",
+    "system_load.csv": "664fc4c61186538699344f4a60cff58419f4fe53fdea8c0b8650c036629fcb40",
+    "gate_refresh\\gate_refresh_per_target.csv": "64ab4bec9e2d33e4bd19b2c7adb3b764c890f30848befad678061cf0b412b2c5",
+    "gate_refresh\\gate_refresh_cv_fit_score_details.jsonl": "db4b7983aa2bc78a4c90c6f548049815ebbc3474ae819805ae4c7cc933854dbb",
+    "gate_refresh\\gate_refresh_system_load.csv": "97b017c86d8dad3b10a9f613cbf193d3b7a57603fbd55035fbeb9bd5a2ee6cc2",
+    "gate_refresh\\gate_refresh_manifest.json": "3e2c1d64e3d3190252aa764754ab1323c71566048dc68ce8f1d6d7624a85b658",
+    "gate_refresh\\benchmark_gate_per_target.csv": "d7f4c74f2d7b52e7a62bf04f06e2c1528ce17879366c29de1f6742705807dafc",
+    "gate_refresh\\benchmark_gate_cv_fit_score_details.jsonl": "9458ef6cdf718f80a3831ec72769faa2f85be55efd629e85935deb1b9a0e47ed",
+    "process_affinity_observation.json": "c56ffaf66a217b01479bae328dc9547a3f3d0e6781b072d98a6b226669b0c3bd"
+  },
+  "delivery": {
+    "fit_score_details": {
+      "raw_path": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\cv_fit_score_details.jsonl",
+      "raw_sha256": "774d657434aa9983d3c4510cf8aefc33dd66d76393b412d93c8cd502c93daa85",
+      "repository_path": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123_k96\\cv_fit_score_details.jsonl.gz",
+      "repository_sha256": "24556b87714dbd038ae8f4d5ab3ea971d009888abf620ed943dbdd6ba142c534",
+      "compression": "gzip",
+      "raw_committed": false
+    },
+    "supplementary_data_package": {
+      "path": "R1/Supplementary data/feedback4/learning_curve_continuous_123_k96",
+      "files": {
+        "continuous_target_roster.csv": "68a06a02c4b271b56cee006b50d862012ca9435a7f0ff80243b8fb52e6eb126c",
+        "learning_curve_continuous_123_k96_per_target.csv": "d6b044034ac9b569fd400545b5e14a0ce8ca811a4f1a61a5780b2f435bced17a",
+        "learning_curve_continuous_123_k96_summary.csv": "c43218d243bf718b18b88452d9bf5a7cead37f79c799f5071ba4fecea3496d69",
+        "cv_fit_score_details.jsonl.gz": "24556b87714dbd038ae8f4d5ab3ea971d009888abf620ed943dbdd6ba142c534",
+        "system_load.csv": "664fc4c61186538699344f4a60cff58419f4fe53fdea8c0b8650c036629fcb40",
+        "process_affinity_observation.json": "c56ffaf66a217b01479bae328dc9547a3f3d0e6781b072d98a6b226669b0c3bd",
+        "README.txt": "39eb1044277b9b5165e6c908775ce42d3ddb433739efd9aa842c693ac7f5dd30",
+        "figures/Figure_S4_training_time_continuous_123_R1.png": "66b36708189c41f67dd8b69a0becb3ba4a910654f42abbec83dd372348639a2c",
+        "figures/learning_curve_continuous_123_k96_time.png": "66b36708189c41f67dd8b69a0becb3ba4a910654f42abbec83dd372348639a2c",
+        "gate_refresh/gate_refresh_per_target.csv": "64ab4bec9e2d33e4bd19b2c7adb3b764c890f30848befad678061cf0b412b2c5",
+        "gate_refresh/gate_refresh_cv_fit_score_details.jsonl": "db4b7983aa2bc78a4c90c6f548049815ebbc3474ae819805ae4c7cc933854dbb",
+        "gate_refresh/gate_refresh_system_load.csv": "97b017c86d8dad3b10a9f613cbf193d3b7a57603fbd55035fbeb9bd5a2ee6cc2",
+        "gate_refresh/benchmark_gate_per_target.csv": "d7f4c74f2d7b52e7a62bf04f06e2c1528ce17879366c29de1f6742705807dafc",
+        "gate_refresh/benchmark_gate_cv_fit_score_details.jsonl": "9458ef6cdf718f80a3831ec72769faa2f85be55efd629e85935deb1b9a0e47ed",
+        "gate_refresh/gate_refresh_manifest.json": "3e2c1d64e3d3190252aa764754ab1323c71566048dc68ce8f1d6d7624a85b658",
+        "figures/Figure_S34_NRMSE_continuous_123_R1.png": "1e3d2789b4bbd4bae34b40bc4eed68b97f171fb1e29b7fc987d0b3fa88f7d3ea",
+        "figures/Figure_S35_NMAE_continuous_123_R1.png": "df920706f7501b31adabd9b91e24d158d108f7e8813faec841aa416cd376c897"
+      }
+    }
+  }
+}

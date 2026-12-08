@@ -1,0 +1,738 @@
+{
+  "created_utc": "2026-11-05T17:13:11+00:00",
+  "task": "Original-search learning curve extended to the exact full development set, with single-thread training times",
+  "main_run_author_configuration": {
+    "cpus": 96,
+    "cross_validation": "CV fits distributed over the server CPUs",
+    "source": "Author's run-configuration record; not stored in result files"
+  },
+  "environment": {
+    "chosen_env": "xgb3.1.3_sk1.5.2",
+    "python_versions_seen": [
+      "xgb3.1.3_sk1.5.2",
+      "xgb3.4.1_sk1.9.1"
+    ],
+    "hardware": {
+      "win32_processor": {
+        "Name": "AMD EPYC 9475F 48-Core Processor               ",
+        "NumberOfCores": 48,
+        "NumberOfLogicalProcessors": 96,
+        "MaxClockSpeed": 3650,
+        "L3CacheSize": 262144
+      }
+    },
+    "worker_cap": 12,
+    "gpu": "none, CPU only",
+    "thread_settings": "OMP/OPENBLAS/MKL/NUMEXPR threads=1; XGBoost n_jobs=1; RandomizedSearchCV n_jobs=1; one process per target"
+  },
+  "protocol": {
+    "targets": 343,
+    "types": {
+      "continuous": 123,
+      "semi-continuous": 220
+    },
+    "sizes": [
+      500,
+      1000,
+      2000,
+      3000,
+      4000,
+      5000,
+      6000,
+      7000,
+      7931
+    ],
+    "cv_folds": 6,
+    "random_search_draws": 10,
+    "seed": 7,
+    "nested_subsets": "tr[np.random.default_rng(14).permutation(7931)[:n]] (seed + 700), identical to run_fb_R1.py",
+    "recurring_threshold": "max(5, round(20 * n / 7931)); halved once if fewer than 10 non-recurring rows remain",
+    "test_set": "fixed 1,400 scenarios of the seed-7 85/15 split; never used for tuning",
+    "metric_scale": "SD of the target over the 7,931 development scenarios",
+    "timer": "perf_counter around category preparation + classifier RandomizedSearchCV.fit (incl. refit) + regressor RandomizedSearchCV.fit (incl. refit); prediction excluded (seconds_predict)"
+  },
+  "reproducibility_vs_stored_curve": {
+    "xgb3.1.3_sk1.5.2": {
+      "pairs_compared": 96,
+      "targets": 12,
+      "sizes": [
+        500,
+        1000,
+        2000,
+        3000,
+        4000,
+        5000,
+        6000,
+        7000
+      ],
+      "max_abs_diff_nmae": 8.326672684688674e-17,
+      "mean_abs_diff_nmae": 2.42861286636753e-17,
+      "max_abs_diff_nrmse": 5.551115123125783e-17,
+      "max_abs_diff_rta5": 1.1102230246251565e-16,
+      "pairs_with_abs_diff_nmae_above_1e-9": 0,
+      "all_same_n_recurring_and_threshold": true,
+      "by_size_max_abs_diff_nmae": {
+        "500": 5.551115123125783e-17,
+        "1000": 5.551115123125783e-17,
+        "2000": 5.551115123125783e-17,
+        "3000": 8.326672684688674e-17,
+        "4000": 5.551115123125783e-17,
+        "5000": 8.326672684688674e-17,
+        "6000": 5.551115123125783e-17,
+        "7000": 5.551115123125783e-17
+      },
+      "replica_vs_fb_fit_classreg_max_abs_prediction_difference": 0.0,
+      "replica_vs_fb_fit_classreg_pairs": 6
+    },
+    "xgb3.4.1_sk1.9.1": {
+      "pairs_compared": 6,
+      "targets": 6,
+      "sizes": [
+        500
+      ],
+      "max_abs_diff_nmae": 0.01645321159798846,
+      "mean_abs_diff_nmae": 0.00481040201466737,
+      "max_abs_diff_nrmse": 0.015905223069485164,
+      "max_abs_diff_rta5": 0.010000000000000009,
+      "pairs_with_abs_diff_nmae_above_1e-9": 6,
+      "all_same_n_recurring_and_threshold": true,
+      "by_size_max_abs_diff_nmae": {
+        "500": 0.01645321159798846
+      },
+      "replica_vs_fb_fit_classreg_max_abs_prediction_difference": 0.0,
+      "replica_vs_fb_fit_classreg_pairs": 6
+    }
+  },
+  "decision": {
+    "estimated_hours_full_nine_size_rerun_on_12_workers": 29.187349868514303,
+    "estimate_basis": "stored per-fit seconds x median new/old time ratio per size from the timed pilot targets, plus measured full-size seconds",
+    "median_new_over_old_time_ratio_by_size": {
+      "500": 0.4865460873582691,
+      "1000": 0.5009231517912656,
+      "2000": 0.48568144485262155,
+      "3000": 0.48992463236366274,
+      "4000": 0.4616156012423171,
+      "5000": 0.5177729823650237,
+      "6000": 0.49246720275731004,
+      "7000": 0.507547294074411
+    },
+    "threshold_hours": 6,
+    "action": "stored eight sizes kept (accuracy not rerun except for the pilot/pre-screen targets); new full-size point and timing run for all 343 targets",
+    "note": ""
+  },
+  "rows_per_size_in_curve_v2_metrics": {
+    "500": 343,
+    "1000": 343,
+    "2000": 343,
+    "3000": 343,
+    "4000": 343,
+    "5000": 343,
+    "6000": 343,
+    "7000": 343,
+    "7931": 343
+  },
+  "accuracy_rows_taken_from_rerun_for_pilot_targets": true,
+  "io": {
+    "rows_read": 445,
+    "duplicate_rows_dropped": 0,
+    "error_records": 0
+  },
+  "run_logs": {
+    "run_log_main": [
+      {
+        "event": "start",
+        "stage": "main",
+        "env": "xgb3.1.3_sk1.5.2",
+        "python": "C:\\Users\\fattahia\\AppData\\Local\\miniconda3\\envs\\p311\\python.exe",
+        "python_version": "3.11.14",
+        "xgboost": "3.1.3",
+        "sklearn": "1.5.2",
+        "numpy": "2.4.1",
+        "pandas": "2.3.3",
+        "platform": "Windows-10-10.0.26100-SP0",
+        "workers": 12,
+        "tasks_total": 343,
+        "tasks_todo": 343,
+        "fits_todo": 427,
+        "start_utc": "2026-11-02T09:34:06.532+00:00",
+        "verify_fb": false
+      },
+      {
+        "event": "end",
+        "stage": "main",
+        "env": "xgb3.1.3_sk1.5.2",
+        "end_utc": "2026-11-02T16:08:31.138+00:00",
+        "wall_seconds": 23664.60090780258,
+        "tasks_finished": 343
+      }
+    ],
+    "run_log_prescreen": [
+      {
+        "event": "start",
+        "stage": "prescreen",
+        "env": "xgb3.4.1_sk1.9.1",
+        "python": "C:\\Users\\fattahia\\AppData\\Local\\surrogate-stock-use-venv\\Scripts\\python.exe",
+        "python_version": "3.12.10",
+        "xgboost": "3.4.1",
+        "sklearn": "1.9.1",
+        "numpy": "2.5.3",
+        "pandas": "3.0.6",
+        "platform": "Windows-2025Server-10.0.26100-SP0",
+        "workers": 6,
+        "tasks_total": 6,
+        "tasks_todo": 6,
+        "fits_todo": 6,
+        "start_utc": "2026-11-02T09:19:17.613+00:00",
+        "verify_fb": true
+      },
+      {
+        "event": "start",
+        "stage": "prescreen",
+        "env": "xgb3.1.3_sk1.5.2",
+        "python": "C:\\Users\\fattahia\\AppData\\Local\\miniconda3\\envs\\p311\\python.exe",
+        "python_version": "3.11.14",
+        "xgboost": "3.1.3",
+        "sklearn": "1.5.2",
+        "numpy": "2.4.1",
+        "pandas": "2.3.3",
+        "platform": "Windows-10-10.0.26100-SP0",
+        "workers": 6,
+        "tasks_total": 6,
+        "tasks_todo": 6,
+        "fits_todo": 12,
+        "start_utc": "2026-11-02T09:19:17.646+00:00",
+        "verify_fb": true
+      },
+      {
+        "event": "end",
+        "stage": "prescreen",
+        "env": "xgb3.4.1_sk1.9.1",
+        "end_utc": "2026-11-02T09:27:42.387+00:00",
+        "wall_seconds": 504.7708857059479,
+        "tasks_finished": 6
+      },
+      {
+        "event": "end",
+        "stage": "prescreen",
+        "env": "xgb3.1.3_sk1.5.2",
+        "end_utc": "2026-11-02T09:33:27.238+00:00",
+        "wall_seconds": 849.5892386436462,
+        "tasks_finished": 6
+      }
+    ]
+  },
+  "worker_overlap": {
+    "peak_concurrent_fits": 12,
+    "distinct_worker_pids": 18,
+    "fits": 439,
+    "first_fit_start_utc": "2026-11-02T09:19:20.082+00:00",
+    "last_fit_end_utc": "2026-11-02T16:08:30.694+00:00",
+    "wall_seconds_first_start_to_last_end": 24550.61154484749,
+    "sum_fit_call_seconds": 285964.84172209946
+  },
+  "worker_overlap_all_stages_both_environments": {
+    "peak_concurrent_fits": 12,
+    "distinct_worker_pids": 24,
+    "fits": 445,
+    "first_fit_start_utc": "2026-11-02T09:19:20.082+00:00",
+    "last_fit_end_utc": "2026-11-02T16:08:30.694+00:00",
+    "wall_seconds_first_start_to_last_end": 24550.61154484749,
+    "sum_fit_call_seconds": 287263.79617829947
+  },
+  "replay_started_after_last_single_thread_fit_ended": true,
+  "system_load": {
+    "feedback2/system_load_main_xgb3.1.3_sk1.5.2.csv": {
+      "samples": 787,
+      "interval_seconds": 30,
+      "median_system_cpu_percent": 59.5,
+      "p90_system_cpu_percent": 67.8,
+      "max_system_cpu_percent": 100.0,
+      "mean_my_cpu_logical_equiv": 11.911334180432021,
+      "median_other_cpu_logical_equiv": 45.16,
+      "p90_other_cpu_logical_equiv": 53.124,
+      "max_other_cpu_logical_equiv": 84.04,
+      "share_samples_other_load_above_48_logical": 0.28589580686149935,
+      "logical_cpus": 96,
+      "median_process_tree_descendants": 12.0,
+      "max_process_tree_descendants": 12,
+      "max_my_cpu_logical_equiv": 11.99
+    },
+    "feedback2/system_load_prescreen_xgb3.1.3_sk1.5.2.csv": {
+      "samples": 27,
+      "interval_seconds": 30,
+      "median_system_cpu_percent": 50.2,
+      "p90_system_cpu_percent": 100.0,
+      "max_system_cpu_percent": 100.0,
+      "mean_my_cpu_logical_equiv": 4.742222222222222,
+      "median_other_cpu_logical_equiv": 43.3,
+      "p90_other_cpu_logical_equiv": 90.014,
+      "max_other_cpu_logical_equiv": 92.01,
+      "share_samples_other_load_above_48_logical": 0.14814814814814814,
+      "logical_cpus": 96,
+      "median_process_tree_descendants": 6.0,
+      "max_process_tree_descendants": 6,
+      "max_my_cpu_logical_equiv": 5.99
+    },
+    "feedback2/system_load_prescreen_xgb3.4.1_sk1.9.1.csv": {
+      "samples": 15,
+      "interval_seconds": 30,
+      "median_system_cpu_percent": 34.9,
+      "p90_system_cpu_percent": 38.599999999999994,
+      "max_system_cpu_percent": 40.4,
+      "mean_my_cpu_logical_equiv": 5.134666666666667,
+      "median_other_cpu_logical_equiv": 27.8,
+      "p90_other_cpu_logical_equiv": 32.687999999999995,
+      "max_other_cpu_logical_equiv": 33.74,
+      "share_samples_other_load_above_48_logical": 0.0,
+      "logical_cpus": 96,
+      "median_process_tree_descendants": 6.0,
+      "max_process_tree_descendants": 6,
+      "max_my_cpu_logical_equiv": 5.87
+    },
+    "feedback2/system_load_replay_k12_xgb3.1.3_sk1.5.2.csv": {
+      "samples": 51,
+      "interval_seconds": 15,
+      "median_system_cpu_percent": 46.5,
+      "p90_system_cpu_percent": 100.0,
+      "max_system_cpu_percent": 100.0,
+      "mean_my_cpu_logical_equiv": 8.506078431372549,
+      "median_other_cpu_logical_equiv": 32.86,
+      "p90_other_cpu_logical_equiv": 91.73,
+      "max_other_cpu_logical_equiv": 96.0,
+      "share_samples_other_load_above_48_logical": 0.39215686274509803,
+      "logical_cpus": 96,
+      "median_process_tree_descendants": 13.0,
+      "max_process_tree_descendants": 13,
+      "max_my_cpu_logical_equiv": 11.99
+    },
+    "feedback2/system_load_replay_k6_xgb3.1.3_sk1.5.2.csv": {
+      "samples": 48,
+      "interval_seconds": 15,
+      "median_system_cpu_percent": 53.2,
+      "p90_system_cpu_percent": 100.0,
+      "max_system_cpu_percent": 100.0,
+      "mean_my_cpu_logical_equiv": 5.132916666666667,
+      "median_other_cpu_logical_equiv": 45.695,
+      "p90_other_cpu_logical_equiv": 90.788,
+      "max_other_cpu_logical_equiv": 95.61,
+      "share_samples_other_load_above_48_logical": 0.375,
+      "logical_cpus": 96,
+      "median_process_tree_descendants": 7.0,
+      "max_process_tree_descendants": 7,
+      "max_my_cpu_logical_equiv": 6.0
+    },
+    "feedback3/system_load_replay_feedback3_k48_xgb3.1.3_sk1.5.2.csv": {
+      "samples": 61,
+      "interval_seconds": 5,
+      "median_system_cpu_percent": 34.0,
+      "p90_system_cpu_percent": 100.0,
+      "max_system_cpu_percent": 100.0,
+      "mean_my_cpu_logical_equiv": 17.57606557377049,
+      "median_other_cpu_logical_equiv": 7.32,
+      "p90_other_cpu_logical_equiv": 86.71,
+      "max_other_cpu_logical_equiv": 96.0,
+      "share_samples_other_load_above_48_logical": 0.2786885245901639,
+      "logical_cpus": 96,
+      "median_process_tree_descendants": 49.0,
+      "max_process_tree_descendants": 49,
+      "max_my_cpu_logical_equiv": 47.96
+    }
+  },
+  "main_results_timers": {
+    "hybrid": {
+      "source": "Single_target/outputs/effect adding classifier/Correlations.xlsx, method XGB_HYBRID_tuned, one row per target (last record)",
+      "all": {
+        "targets": 343,
+        "mean_s": 43.0948285798777,
+        "median_s": 33.6899438002146,
+        "q25_s": 22.94620720006055,
+        "q75_s": 37.204466599971,
+        "min_s": 0.386553900083526,
+        "max_s": 421.676122799981
+      },
+      "continuous": {
+        "targets": 123,
+        "mean_s": 34.62384396828262,
+        "median_s": 34.9636341999284,
+        "q25_s": 33.89557865005915,
+        "q75_s": 36.16673719999375,
+        "min_s": 20.5095024998299,
+        "max_s": 40.2323080999776
+      },
+      "semi-continuous": {
+        "targets": 220,
+        "mean_s": 47.830879067269485,
+        "median_s": 26.490299049997653,
+        "q25_s": 18.370749574948476,
+        "q75_s": 37.75074407510687,
+        "min_s": 0.386553900083526,
+        "max_s": 421.676122799981
+      },
+      "main_data_type:Continuous": {
+        "targets": 127,
+        "mean_s": 37.42986591731085,
+        "median_s": 34.9746482998598,
+        "q25_s": 33.89557865005915,
+        "q75_s": 36.3110168998828,
+        "min_s": 0.386553900083526,
+        "max_s": 240.595343099907
+      },
+      "main_data_type:Discrete": {
+        "targets": 21,
+        "mean_s": 10.673519642839207,
+        "median_s": 8.62655069981701,
+        "q25_s": 8.08557870006188,
+        "q75_s": 10.1759717999957,
+        "min_s": 6.54972729994915,
+        "max_s": 18.0891452000942
+      },
+      "main_data_type:Semi-continuous": {
+        "targets": 195,
+        "mean_s": 50.27584266102537,
+        "median_s": 27.64760320005,
+        "q25_s": 21.1472645000321,
+        "q75_s": 38.2940371498698,
+        "min_s": 12.2514833000022,
+        "max_s": 421.676122799981
+      },
+      "raw_runs_in_log": {
+        "2026-06-02": {
+          "targets": 169,
+          "mean_s": 53.960849766861976,
+          "median_s": 39.29422569996677,
+          "q25_s": 36.53212880005594,
+          "q75_s": 50.25011349993292,
+          "min_s": 0.5022115999599919,
+          "max_s": 519.6881124000065
+        },
+        "2026-06-03": {
+          "targets": 175,
+          "mean_s": 112.34897036571522,
+          "median_s": 48.082424300024286,
+          "q25_s": 39.99230574996909,
+          "q75_s": 62.15747360000387,
+          "min_s": 24.26858729997184,
+          "max_s": 987.535174699966
+        },
+        "2026-06-10": {
+          "targets": 328,
+          "mean_s": 44.09401952712825,
+          "median_s": 33.834329899866134,
+          "q25_s": 23.506898150022607,
+          "q75_s": 37.2168090500636,
+          "min_s": 0.3865539000835269,
+          "max_s": 421.6761227999814
+        },
+        "2026-06-12": {
+          "targets": 24,
+          "mean_s": 17.65927290833012,
+          "median_s": 16.82227920019068,
+          "q25_s": 7.5176028000423685,
+          "q75_s": 25.636245300062,
+          "min_s": 4.137941800057888,
+          "max_s": 38.81369900004938
+        }
+      },
+      "roster_343_by_run_day_of_last_record": {
+        "continuous|2026-06-10": {
+          "targets": 117,
+          "mean_s": 34.576728147001695,
+          "median_s": 34.9548468999564,
+          "q25_s": 33.9244969000574,
+          "q75_s": 35.9453577999956,
+          "min_s": 20.5095024998299,
+          "max_s": 40.2323080999776
+        },
+        "continuous|2026-06-12": {
+          "targets": 6,
+          "mean_s": 35.5426024832607,
+          "median_s": 37.31897754990495,
+          "q25_s": 32.38867387484055,
+          "q75_s": 38.543735449959,
+          "min_s": 30.1067333999089,
+          "max_s": 38.8136990000493
+        },
+        "semi-continuous|2026-06-10": {
+          "targets": 209,
+          "mean_s": 49.59015649186228,
+          "median_s": 27.0983420000411,
+          "q25_s": 19.129692699993,
+          "q75_s": 38.1790296998806,
+          "min_s": 0.386553900083526,
+          "max_s": 421.676122799981
+        },
+        "semi-continuous|2026-06-12": {
+          "targets": 11,
+          "mean_s": 14.404608000006323,
+          "median_s": 17.1539071002043,
+          "q25_s": 8.322204499971114,
+          "q75_s": 18.440338499960397,
+          "min_s": 6.58752340008504,
+          "max_s": 24.146082600113
+        }
+      }
+    },
+    "single": {
+      "source": "Single_target/outputs/test regression methods/surrogate_run_log.csv, method XGB_single, one row per target (all rows are from 2026-06-02)",
+      "all": {
+        "targets": 473,
+        "mean_s": 27.55366311776204,
+        "median_s": 31.444571100058965,
+        "q25_s": 20.95739520003553,
+        "q75_s": 33.77897680003662,
+        "min_s": 0.2260084999725222,
+        "max_s": 43.942186199943535
+      },
+      "continuous": {
+        "targets": 123,
+        "mean_s": 33.18546239675728,
+        "median_s": 33.384004799998365,
+        "q25_s": 32.41557215002831,
+        "q75_s": 34.770915550063364,
+        "min_s": 19.39917820005212,
+        "max_s": 43.942186199943535
+      },
+      "semi-continuous": {
+        "targets": 220,
+        "mean_s": 30.547904554090234,
+        "median_s": 32.12142644996881,
+        "q25_s": 29.22899132501334,
+        "q75_s": 34.082120400009444,
+        "min_s": 0.2260084999725222,
+        "max_s": 37.6988097
+      }
+    }
+  },
+  "main_results_log_checks": {
+    "source": "Single_target/outputs/effect adding classifier/surrogate_run_log.csv, method XGB_HYBRID_tuned",
+    "candidate_lists": "ParameterSampler(fb_common.REG_DIST / CLF_DIST, 10, random_state=7)",
+    "regressor_best_params_logged": 696,
+    "regressor_best_params_equal_to_one_of_the_10_candidates": 696,
+    "regressor_best_candidate_index_counts": {
+      "0": 30,
+      "1": 23,
+      "2": 68,
+      "3": 199,
+      "4": 2,
+      "5": 37,
+      "6": 322,
+      "8": 6,
+      "9": 9
+    },
+    "classifier_params_by_run_day": {
+      "2026-06-02": {
+        "classifier_params_logged": 81,
+        "equal_to_fb_common_CLF_DIST_candidate": 0,
+        "equal_to_fb_common_REG_DIST_candidate": 81
+      },
+      "2026-06-03": {
+        "classifier_params_logged": 138,
+        "equal_to_fb_common_CLF_DIST_candidate": 0,
+        "equal_to_fb_common_REG_DIST_candidate": 138
+      },
+      "2026-06-10": {
+        "classifier_params_logged": 210,
+        "equal_to_fb_common_CLF_DIST_candidate": 210,
+        "equal_to_fb_common_REG_DIST_candidate": 0
+      },
+      "2026-06-12": {
+        "classifier_params_logged": 18,
+        "equal_to_fb_common_CLF_DIST_candidate": 18,
+        "equal_to_fb_common_REG_DIST_candidate": 0
+      }
+    },
+    "execution_order_by_run_day": {
+      "2026-06-02": {
+        "records": 169,
+        "span_hours": 4.074722222222222,
+        "sum_training_time_hours": 2.533162114055465,
+        "median_gap_minus_own_training_time_s": 6.916953100007962,
+        "consecutive_pairs": 168,
+        "pairs_with_gap_shorter_than_own_training_time": 0
+      },
+      "2026-06-03": {
+        "records": 175,
+        "span_hours": 21.448888888888888,
+        "sum_training_time_hours": 5.461408281666712,
+        "median_gap_minus_own_training_time_s": 7.274619799980428,
+        "consecutive_pairs": 174,
+        "pairs_with_gap_shorter_than_own_training_time": 0
+      },
+      "2026-06-10": {
+        "records": 328,
+        "span_hours": 5.658055555555555,
+        "sum_training_time_hours": 4.017455112471685,
+        "median_gap_minus_own_training_time_s": 4.894668200053275,
+        "consecutive_pairs": 327,
+        "pairs_with_gap_shorter_than_own_training_time": 1
+      },
+      "2026-06-12": {
+        "records": 24,
+        "span_hours": 0.37694444444444447,
+        "sum_training_time_hours": 0.11772848605553413,
+        "median_gap_minus_own_training_time_s": 4.244718000059947,
+        "consecutive_pairs": 23,
+        "pairs_with_gap_shorter_than_own_training_time": 0
+      }
+    },
+    "interpretation": "Regressor candidates are the fb_common candidates in all runs. Classifier candidates equal CLF_DIST only in the 2026-06-10 and 2026-06-12 runs (earlier runs used the regressor space for the classifier). Records are written one target at a time (gap between records >= own training time), so a per-target time far below the single-thread sum can only come from parallel CV fits inside a target or faster hardware."
+  },
+  "parallel_model_summary": [
+    {
+      "target_type": "continuous",
+      "metric": "smallest_k_with_modeled_median_below_main_median",
+      "k_value": null,
+      "floor_seconds": 40.83425768878725,
+      "main_run_seconds": 34.9636341999284,
+      "floor_over_main_ratio": 1.167906558434102,
+      "single_thread_over_main_ratio": 17.308478246351267
+    },
+    {
+      "target_type": "semi-continuous",
+      "metric": "smallest_k_with_modeled_median_below_main_median",
+      "k_value": null,
+      "floor_seconds": 27.080340961615246,
+      "main_run_seconds": 26.490299049997653,
+      "floor_over_main_ratio": 1.022273886395316,
+      "single_thread_over_main_ratio": 17.28583996024276
+    }
+  ],
+  "main_vs_single_thread_per_target": {
+    "all": {
+      "targets": 343,
+      "median_single_thread_over_main_ratio": 17.163857902212246,
+      "sum_single_thread_over_sum_main": 17.292362318654607,
+      "mean_single_thread_s": 745.2113898635567,
+      "mean_main_run_s": 43.0948285798777,
+      "spearman_single_thread_vs_main": 0.8824564971993343,
+      "k_with_smallest_sd_log_ratio": {
+        "workers_k": 6,
+        "geometric_mean_main_over_model": 0.30900581721158077,
+        "sd_log_ratio": 0.17434788364288886
+      }
+    },
+    "continuous": {
+      "targets": 123,
+      "median_single_thread_over_main_ratio": 17.038396227052274,
+      "sum_single_thread_over_sum_main": 17.308478246351267,
+      "mean_single_thread_s": 599.2860501300803,
+      "mean_main_run_s": 34.62384396828262,
+      "spearman_single_thread_vs_main": 0.49398950097380406,
+      "k_with_smallest_sd_log_ratio": {
+        "workers_k": 4,
+        "geometric_mean_main_over_model": 0.2080959634190387,
+        "sd_log_ratio": 0.10116991444711772
+      }
+    },
+    "semi-continuous": {
+      "targets": 220,
+      "median_single_thread_over_main_ratio": 17.399547318096964,
+      "sum_single_thread_over_sum_main": 17.28583996024276,
+      "mean_single_thread_s": 826.7969207145459,
+      "mean_main_run_s": 47.830879067269485,
+      "spearman_single_thread_vs_main": 0.9251472137854088,
+      "k_with_smallest_sd_log_ratio": {
+        "workers_k": 6,
+        "geometric_mean_main_over_model": 0.3126647923141287,
+        "sd_log_ratio": 0.20341638981471727
+      }
+    }
+  },
+  "replay_main_convention": {
+    "runs": [
+      {
+        "env": "xgb3.1.3_sk1.5.2",
+        "python": "C:\\Users\\fattahia\\AppData\\Local\\miniconda3\\envs\\p311\\python.exe",
+        "xgboost": "3.1.3",
+        "sklearn": "1.5.2",
+        "platform": "Windows-10-10.0.26100-SP0",
+        "cv_workers": 48,
+        "size": 7931,
+        "targets": [
+          "comPrices 2050 neGHG - Industry - Chemical - CO2",
+          "techStocks 2050 IFH01_01",
+          "techUseNet 2050 EPB01_02",
+          "techUseNet 2050 PNL01_16",
+          "Electricity generation_Carrier_sum 2050 Nuclear",
+          "comPrices 2050 LPG",
+          "techStocks 2050 IBM01_08",
+          "techStocks 2050 ICH01_11",
+          "techUseNet 2050 ICH01_17",
+          "techUseNet 2050 TAI01_01"
+        ],
+        "total_thread_budget": 48,
+        "xgboost_threads_per_fit": 1,
+        "blas_threads_per_worker": 1,
+        "same_candidates_as_fb_common": {
+          "classifier": true,
+          "regressor": true
+        },
+        "start_utc": "2026-11-05T17:05:42.493+00:00",
+        "end_utc": "2026-11-05T17:10:57.362+00:00",
+        "wall_seconds": 314.8685336112976,
+        "timer": "perf_counter from before the classifier search to after the regressor search incl. refits; includes the classifier test prediction, accuracy and confusion matrix; the confusion-matrix plot and the joblib model dump of the main pipeline are not replicated",
+        "peak_worker_cpu_logical_equiv_observed": 47.96,
+        "worker_sampling_interval_seconds": 5.0,
+        "note": "joblib/loky worker processes are reused across targets; sampled process-tree descendants include the coordinating process and are not an exact active-fit count",
+        "replay_started_utc": "2026-11-05T17:05:53.585+00:00",
+        "peak_process_tree_descendants_observed": 49,
+        "worker_activity_samples_during_replay": 60,
+        "oneclass_timing_source": "Existing K=12 replay one-class timings; the K=48 replay did not launch extra one-class fits"
+      }
+    ],
+    "one_class_classifier_search_single_thread": [
+      {
+        "repeat": 1,
+        "rows": 7931,
+        "wall_seconds": 20.209636899991892,
+        "cpu_seconds": 20.125,
+        "start_utc": "2026-11-02T16:11:34.048+00:00",
+        "cv_workers": 1,
+        "refit_seconds": 0.3935120105743408,
+        "sum_cv_fit_seconds": 19.515254020690918,
+        "sum_cv_score_seconds": 0.25647401809692383
+      },
+      {
+        "repeat": 2,
+        "rows": 7931,
+        "wall_seconds": 20.226007499964908,
+        "cpu_seconds": 20.234375,
+        "start_utc": "2026-11-02T16:11:54.258+00:00",
+        "cv_workers": 1,
+        "refit_seconds": 0.387988805770874,
+        "sum_cv_fit_seconds": 19.531225204467777,
+        "sum_cv_score_seconds": 0.2592639923095703
+      },
+      {
+        "repeat": 3,
+        "rows": 7931,
+        "wall_seconds": 20.096219299943186,
+        "cpu_seconds": 20.03125,
+        "start_utc": "2026-11-02T16:12:14.484+00:00",
+        "cv_workers": 1,
+        "refit_seconds": 0.39078783988952637,
+        "sum_cv_fit_seconds": 19.40752100944519,
+        "sum_cv_score_seconds": 0.25036954879760737
+      }
+    ],
+    "rows": 10,
+    "by_type_and_k": {
+      "continuous|K=48": {
+        "targets": 4,
+        "mean_replay_s": 30.59565927501535,
+        "median_replay_s": 31.755976350046694,
+        "mean_single_thread_s": 599.3934687999717,
+        "mean_modeled_s": 36.35110212696923,
+        "median_measured_over_modeled": 0.8357575240359169
+      },
+      "semi-continuous|K=48": {
+        "targets": 6,
+        "mean_replay_s": 30.222983633362066,
+        "median_replay_s": 23.931091399979778,
+        "mean_single_thread_s": 585.3448765999443,
+        "mean_modeled_s": 35.998767713705696,
+        "median_measured_over_modeled": 0.8363465113792565
+      }
+    }
+  }
+}

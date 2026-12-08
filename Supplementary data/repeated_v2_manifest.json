@@ -1,0 +1,648 @@
+{
+  "paper_item": "Reviewer 1 comment 9: uncertainty over repeated splits and seeds",
+  "threads_per_worker": 1,
+  "worker_cap_history": [
+    {
+      "local_time": "2026-11-02 10:52:20",
+      "total_threads": 16,
+      "pool_cap": 16
+    },
+    {
+      "local_time": "2026-11-02 11:05:43",
+      "total_threads": 16,
+      "pool_cap": 15
+    },
+    {
+      "local_time": "2026-11-02 11:26:24",
+      "total_threads": 22,
+      "pool_cap": 21
+    },
+    {
+      "local_time": "2026-11-02 14:43:44",
+      "total_threads": 26,
+      "pool_cap": 25
+    },
+    {
+      "local_time": "2026-11-02 15:00:49",
+      "total_threads": 30,
+      "pool_cap": 29
+    },
+    {
+      "local_time": "2026-11-02 15:05:51",
+      "total_threads": 36,
+      "pool_cap": 35
+    }
+  ],
+  "worker_cap_note": "total_threads = compute-thread budget set by the coordinator; the queue supervisor keeps one thread free for analysis scripts, so pool_cap = total - 1; the controlled experiment's workers were counted inside the pool cap.",
+  "peak_worker_overlap_all_families_from_recorded_task_spans": 35,
+  "peak_worker_overlap_by_cap_era": [
+    {
+      "from_local": "2026-11-02 10:15:29",
+      "to_local": "2026-11-02 11:05:43",
+      "total_thread_cap": 16,
+      "pool_cap_of_queue_supervisor": 16,
+      "peak_concurrent_tasks_all_families": 16,
+      "peak_concurrent_tasks_by_family": {
+        "one_time_tuning": 12,
+        "mlp_gp_timing_and_repeated": 4,
+        "controlled_split_seed": 3
+      },
+      "peak_pool_workers_counted_by_supervisor_at_launch": null,
+      "shard_launches_in_era": 0
+    },
+    {
+      "from_local": "2026-11-02 11:05:43",
+      "to_local": "2026-11-02 11:26:24",
+      "total_thread_cap": 16,
+      "pool_cap_of_queue_supervisor": 15,
+      "peak_concurrent_tasks_all_families": 16,
+      "peak_concurrent_tasks_by_family": {
+        "one_time_tuning": 12,
+        "mlp_gp_timing_and_repeated": 1,
+        "controlled_split_seed": 3
+      },
+      "peak_pool_workers_counted_by_supervisor_at_launch": null,
+      "shard_launches_in_era": 0
+    },
+    {
+      "from_local": "2026-11-02 11:26:24",
+      "to_local": "2026-11-02 14:43:44",
+      "total_thread_cap": 22,
+      "pool_cap_of_queue_supervisor": 21,
+      "peak_concurrent_tasks_all_families": 21,
+      "peak_concurrent_tasks_by_family": {
+        "one_time_tuning": 21,
+        "mlp_gp_timing_and_repeated": 2,
+        "controlled_split_seed": 3
+      },
+      "peak_pool_workers_counted_by_supervisor_at_launch": 21,
+      "shard_launches_in_era": 213
+    },
+    {
+      "from_local": "2026-11-02 14:43:44",
+      "to_local": "2026-11-02 15:00:49",
+      "total_thread_cap": 26,
+      "pool_cap_of_queue_supervisor": 25,
+      "peak_concurrent_tasks_all_families": 25,
+      "peak_concurrent_tasks_by_family": {
+        "one_time_tuning": 18,
+        "mlp_gp_timing_and_repeated": 23
+      },
+      "peak_pool_workers_counted_by_supervisor_at_launch": 25,
+      "shard_launches_in_era": 21
+    },
+    {
+      "from_local": "2026-11-02 15:00:49",
+      "to_local": "2026-11-02 15:05:51",
+      "total_thread_cap": 30,
+      "pool_cap_of_queue_supervisor": 29,
+      "peak_concurrent_tasks_all_families": 29,
+      "peak_concurrent_tasks_by_family": {
+        "one_time_tuning": 2,
+        "tree_refit_all_splits": 5,
+        "mlp_gp_timing_and_repeated": 28
+      },
+      "peak_pool_workers_counted_by_supervisor_at_launch": 29,
+      "shard_launches_in_era": 12
+    },
+    {
+      "from_local": "2026-11-02 15:05:51",
+      "to_local": "2026-11-02 18:52:06",
+      "total_thread_cap": 36,
+      "pool_cap_of_queue_supervisor": 35,
+      "peak_concurrent_tasks_all_families": 35,
+      "peak_concurrent_tasks_by_family": {
+        "tree_refit_all_splits": 35,
+        "retune_check": 35,
+        "mlp_gp_timing_and_repeated": 35
+      },
+      "peak_pool_workers_counted_by_supervisor_at_launch": 35,
+      "shard_launches_in_era": 482
+    }
+  ],
+  "peak_pool_workers_counted_by_supervisor_at_launch": 35,
+  "wall_clock_first_start": "2026-11-02T09:15:29.383+00:00",
+  "wall_clock_last_end": "2026-11-02T17:52:06.115+00:00",
+  "wall_clock_hours_total": 8.610203295879893,
+  "busy_worker_hours_total": 216.08911936799686,
+  "families": {
+    "one_time_tuning": {
+      "result_rows": 1071,
+      "first_start": "2026-11-02T09:15:29.383+00:00",
+      "last_end": "2026-11-02T14:03:51.468+00:00",
+      "wall_hours": 4.806134500967132,
+      "busy_worker_hours": 74.78219964981079,
+      "peak_worker_overlap_within_family": 21,
+      "distinct_worker_processes": 216
+    },
+    "tree_refit_all_splits": {
+      "result_rows": 13720,
+      "first_start": "2026-11-02T14:04:25.395+00:00",
+      "last_end": "2026-11-02T15:36:05.622+00:00",
+      "wall_hours": 1.527841002146403,
+      "busy_worker_hours": 43.0716493073437,
+      "peak_worker_overlap_within_family": 35,
+      "distinct_worker_processes": 232
+    },
+    "retune_check": {
+      "result_rows": 450,
+      "first_start": "2026-11-02T16:13:12.843+00:00",
+      "last_end": "2026-11-02T17:52:06.115+00:00",
+      "wall_hours": 1.648131226764785,
+      "busy_worker_hours": 47.7316490016381,
+      "peak_worker_overlap_within_family": 35,
+      "distinct_worker_processes": 149
+    },
+    "mlp_gp_timing_and_repeated": {
+      "result_rows": 3303,
+      "first_start": "2026-11-02T09:30:35.721+00:00",
+      "last_end": "2026-11-02T16:32:39.408+00:00",
+      "wall_hours": 7.03435757153564,
+      "busy_worker_hours": 41.27338071790007,
+      "peak_worker_overlap_within_family": 35,
+      "distinct_worker_processes": 128
+    },
+    "controlled_split_seed": {
+      "result_rows": 1116,
+      "first_start": "2026-11-02T09:44:53.211+00:00",
+      "last_end": "2026-11-02T12:49:40.216+00:00",
+      "wall_hours": 3.079723695185449,
+      "busy_worker_hours": 9.230240691304207,
+      "peak_worker_overlap_within_family": 3,
+      "distinct_worker_processes": 3
+    }
+  },
+  "coverage": {
+    "tree_methods": {
+      "direct": {
+        "targets": 343,
+        "splits": 10,
+        "target_split_fits": 3430,
+        "target_split_fits_expected": 3430,
+        "targets_with_defined_nmae_every_split": 336,
+        "targets_with_rta5_every_split": 343,
+        "mean_fit_seconds": 10.763765550285317,
+        "median_fit_seconds": 13.138664603233337
+      },
+      "hurdle": {
+        "targets": 343,
+        "splits": 10,
+        "target_split_fits": 3430,
+        "target_split_fits_expected": 3430,
+        "targets_with_defined_nmae_every_split": 336,
+        "targets_with_rta5_every_split": 343,
+        "mean_fit_seconds": 6.147464274108931,
+        "median_fit_seconds": 2.1743539571762085
+      },
+      "classreg": {
+        "targets": 343,
+        "splits": 10,
+        "target_split_fits": 3430,
+        "target_split_fits_expected": 3430,
+        "targets_with_defined_nmae_every_split": 336,
+        "targets_with_rta5_every_split": 343,
+        "mean_fit_seconds": 12.88835735661643,
+        "median_fit_seconds": 3.870402216911317
+      },
+      "quantile": {
+        "targets": 343,
+        "splits": 10,
+        "target_split_fits": 3430,
+        "target_split_fits_expected": 3430,
+        "targets_with_defined_nmae_every_split": 336,
+        "targets_with_rta5_every_split": 343,
+        "mean_fit_seconds": 15.40680859346084,
+        "median_fit_seconds": 10.512800216674805
+      }
+    },
+    "mlp_gp": {
+      "gp": {
+        "targets_planned": 14,
+        "splits_planned": 10,
+        "targets_with_all_splits": 14,
+        "target_split_fits_done": 140,
+        "target_split_fits_planned": 140,
+        "failed_fits": 0,
+        "mean_fit_seconds": 424.0117864514235,
+        "median_fit_seconds": 356.4037560999859,
+        "mean_predict_seconds": 1.9472711464248798
+      },
+      "mlp": {
+        "targets_planned": 316,
+        "splits_planned": 10,
+        "targets_with_all_splits": 316,
+        "target_split_fits_done": 3160,
+        "target_split_fits_planned": 3160,
+        "failed_fits": 0,
+        "mean_fit_seconds": 27.506678028039108,
+        "median_fit_seconds": 24.173876599990763,
+        "mean_predict_seconds": 0.0009157719943064793
+      }
+    },
+    "mlp_gp_timing_fits": {
+      "gp": {
+        "fits": 4,
+        "mean_fit_seconds": 389.3361265999847,
+        "mean_predict_seconds": 2.533979650004767
+      },
+      "mlp": {
+        "fits": 4,
+        "mean_fit_seconds": 27.93777744995896,
+        "mean_predict_seconds": 0.0010232750209979
+      }
+    },
+    "mlp_divergent_fits": {
+      "rule": "MLP fit with NMAE > 2 (post hoc, descriptive filter)",
+      "fits": 14,
+      "targets": [
+        "techStocks 2050 LTR01_01",
+        "techUseNet 2050 ICH01_07",
+        "techUseNet 2050 LTS01_09"
+      ],
+      "largest_nmae": 6011.831299705907
+    },
+    "mlp_gp_seed7_refit_vs_main_results_log": {
+      "gp": {
+        "targets": 14,
+        "median_abs_nmae_difference": 0.0174507021736536,
+        "median_relative_nmae_difference": 0.07647521486890965,
+        "share_relative_nmae_difference_below_10_percent": 0.5,
+        "median_nmae_main_results_log": 0.2892007827758789,
+        "median_nmae_refit_seed7": 0.41945609234330344,
+        "median_abs_rta5_difference": 0.00392857121428575
+      },
+      "mlp": {
+        "targets": 316,
+        "median_abs_nmae_difference": 0.0249463567595802,
+        "median_relative_nmae_difference": 0.08808243838214586,
+        "share_relative_nmae_difference_below_10_percent": 0.5411392405063291,
+        "median_nmae_main_results_log": 0.3232738673686981,
+        "median_nmae_refit_seed7": 0.3108284028834349,
+        "median_abs_rta5_difference": 0.0035714283571428
+      }
+    },
+    "retune_check": {
+      "target_split_pairs": 500,
+      "targets": 50,
+      "splits": 10,
+      "pairs_with_retuned_result": 450,
+      "mean_retuning_seconds": 381.8531920131048,
+      "summary_over_new_splits": {
+        "mean NMAE, direct XGBoost, fixed seed-7 settings": {
+          "splits": 9,
+          "mean": 0.2703893053326563,
+          "sd": 0.0035442772657911,
+          "min": 0.2657706377259462,
+          "max": 0.2754281387065854
+        },
+        "mean NMAE, direct XGBoost, retuned on each split": {
+          "splits": 9,
+          "mean": 0.2736334409781119,
+          "sd": 0.0088855870079346,
+          "min": 0.263296791297795,
+          "max": 0.2894232857193393
+        },
+        "retuned minus fixed, mean NMAE (lower is better)": {
+          "splits": 9,
+          "mean": 0.0032441356454555,
+          "sd": 0.0067199869606918,
+          "min": -0.0059145469812689,
+          "max": 0.0151659157032297
+        },
+        "mean RTA@5%, direct XGBoost, fixed seed-7 settings": {
+          "splits": 9,
+          "mean": 0.2366698412698412,
+          "sd": 0.000944356071629,
+          "min": 0.2354285714285714,
+          "max": 0.2379714285714285
+        },
+        "mean RTA@5%, direct XGBoost, retuned on each split": {
+          "splits": 9,
+          "mean": 0.2371698412698412,
+          "sd": 0.0034653786526654,
+          "min": 0.2305428571428571,
+          "max": 0.2425285714285714
+        },
+        "retuned minus fixed, mean RTA@5% (higher is better)": {
+          "splits": 9,
+          "mean": 0.0005,
+          "sd": 0.0033577886916777,
+          "min": -0.0051999999999999,
+          "max": 0.0060285714285714
+        },
+        "classifier-regressor minus direct (fixed settings), mean NMAE": {
+          "splits": 9,
+          "mean": -0.0750185215587259,
+          "sd": 0.0016340864173645,
+          "min": -0.0779131387798959,
+          "max": -0.0734947160642797
+        },
+        "classifier-regressor minus direct (retuned), mean NMAE": {
+          "splits": 9,
+          "mean": -0.0782626572041815,
+          "sd": 0.0074491088175903,
+          "min": -0.0910832802036422,
+          "max": -0.0695688040342827
+        },
+        "classifier-regressor minus direct (fixed settings), mean RTA@5%": {
+          "splits": 9,
+          "mean": 0.5156746031746032,
+          "sd": 0.0011002731056558,
+          "min": 0.5143000000000001,
+          "max": 0.5171285714285715
+        },
+        "classifier-regressor minus direct (retuned), mean RTA@5%": {
+          "splits": 9,
+          "mean": 0.5151746031746032,
+          "sd": 0.0037690859727916,
+          "min": 0.5082857142857142,
+          "max": 0.5221285714285714
+        },
+        "median |per-target NMAE difference| (retuned vs fixed)": {
+          "splits": 9,
+          "mean": 0.0078761316513248,
+          "sd": 0.0043703165456699,
+          "min": 0.0032269110105372,
+          "max": 0.0168866781319082
+        },
+        "share of targets with lower NMAE after retuning": {
+          "splits": 9,
+          "mean": 0.3266666666666666,
+          "sd": 0.1513274595042155,
+          "min": 0.2,
+          "max": 0.68
+        },
+        "share of targets with higher RTA@5% after retuning": {
+          "splits": 9,
+          "mean": 0.3822222222222222,
+          "sd": 0.1361779881054366,
+          "min": 0.18,
+          "max": 0.66
+        }
+      }
+    },
+    "controlled_experiment": {
+      "GP": {
+        "targets": 12,
+        "fits": 36,
+        "mean_fit_seconds": 368.1109044472331
+      },
+      "MLP": {
+        "targets": 120,
+        "fits": 360,
+        "mean_fit_seconds": 24.663100430281418
+      },
+      "XGB": {
+        "targets": 120,
+        "fits": 360,
+        "mean_fit_seconds": 13.374353028885606
+      },
+      "XGB+classifier": {
+        "targets": 120,
+        "fits": 360,
+        "mean_fit_seconds": 17.222687924441804
+      }
+    },
+    "seed7_refit_vs_main_log": {
+      "classreg": {
+        "targets": 220,
+        "median_abs_nmae_difference": 6.4308525449252585e-09,
+        "max_abs_nmae_difference": 0.2677296759868586,
+        "share_abs_nmae_difference_below_1e-3": 0.9227272727272727,
+        "median_abs_rta5_difference": 0.0,
+        "max_abs_rta5_difference": 0.0189410803635249
+      },
+      "direct": {
+        "targets": 336,
+        "median_abs_nmae_difference": 1.4867387876371652e-08,
+        "max_abs_nmae_difference": 0.2677296759868586,
+        "share_abs_nmae_difference_below_1e-3": 0.9107142857142857,
+        "median_abs_rta5_difference": 0.0,
+        "max_abs_rta5_difference": 0.0136832431328499
+      }
+    }
+  },
+  "failure_lines_in_progress_logs": {
+    "repeated_v2_tuning_progress.log": 0,
+    "repeated_v2_refit_progress.log": 0,
+    "repeated_v2_retune_progress.log": 0,
+    "repeated_v2_mlp_gp_progress.log": 0,
+    "controlled_v2_progress.log": 0,
+    "repeated_v2_queue.log": 0
+  },
+  "span_note": "Overlap is computed from per-task start/end timestamps written by the workers; short one-process smoke tests and the finalisation scripts were run by hand and are not in the spans.",
+  "software": {
+    "python": "3.11.14",
+    "xgboost": "3.1.3",
+    "scikit-learn": "1.5.2",
+    "numpy": "2.4.1",
+    "pandas": "2.3.3",
+    "scipy": "1.17.0",
+    "torch": "2.9.1",
+    "gpytorch": "1.15.1",
+    "autoemulate": "2.0.0",
+    "psutil": "7.2.1",
+    "threadpoolctl": "3.6.0",
+    "joblib": "1.5.3",
+    "matplotlib": "3.10.8",
+    "pyarrow": "22.0.0"
+  },
+  "split_seeds": [
+    7,
+    17,
+    27,
+    37,
+    47,
+    57,
+    67,
+    77,
+    87,
+    97
+  ],
+  "model_seed": "equal to the split seed (as in the earlier ten-split run)",
+  "roster": "343 targets, semi-continuous on the seed-7 development set (earlier ten-split run)",
+  "recurring_threshold": 20,
+  "tuning_protocol": {
+    "cv_splits": 6,
+    "random_search_draws": 10,
+    "seed": 7,
+    "search_spaces": "fb_common.REG_DIST / CLF_DIST",
+    "regressor_scoring": "neg RMSE",
+    "classifier_scoring": "accuracy",
+    "quantile_scoring": "neg MAE (median, alpha 0.5)"
+  },
+  "settings_source_labels": {
+    "main": "main-results log",
+    "tuned_once": "main protocol, tuned once on the seed-7 development set",
+    "fallback": "fallback: generic configuration of the earlier ten-split run (fewer than six training rows, not tunable)"
+  },
+  "caveats": [
+    "Settings come from the main-results logs where they exist, otherwise from the main protocol tuned once on the seed-7 development set; nothing was retuned per split except the 50-target check. The seed-7 development set contains about 85% (in expectation) of every other split's test rows, so the nine other splits are not nested tuning results; repeated_v2_retune_check*.csv tests this directly for direct XGBoost.",
+    "The ten hold-out sets overlap (random 85/15 splits of the same 9,331 scenarios): spreads across splits are descriptive, not independent-sample confidence intervals; no significance claim.",
+    "NMAE and NRMSE are normalised by each split's training SD and undefined for exactly constant training targets (7 targets, 21 target-split pairs); RTA@5% is kept for them.",
+    "The mean NRMSE across targets is dominated by a few heavy-tailed targets and unstable across splits; the median across targets is stable and is reported alongside.",
+    "Hurdle and quantile models do not exist in the main results; their settings are tuned once on seed 7. A few components fell back to the generic configuration because they had fewer than six training rows (see counts).",
+    "MLP and GP re-use the main-results settings inside AutoEmulate 2.0.0 (older version in the main run): rows with an unsupported scheduler or kernel mapping were excluded, each fit uses an internal random 80% of the development set, and seed-7 results are close to but not identical with the main-results logs.",
+    "GP was repeated on a fixed stratified subset only (cost); MLP on every usable roster target. Fixed-settings MLP fits diverged on three targets (NMAE > 2); statistics without them are post hoc and descriptive.",
+    "Wall-clock fit times were measured on a shared, heavily loaded machine and are inflated relative to an idle machine.",
+    "The full-retuning check covers direct XGBoost on 50 targets and the nine new splits only; one retuning fit took about 380 s single-threaded on the loaded machine (not about 45 s). Fixed settings may be slightly favoured by the overlap of the new test rows with the seed-7 development set (hypothesis, not tested)."
+  ],
+  "settings_counts": [
+    {
+      "method": "direct",
+      "component": "regressor",
+      "settings_source": "main protocol, tuned once on the seed-7 development set",
+      "targets": 7
+    },
+    {
+      "method": "direct",
+      "component": "regressor",
+      "settings_source": "main-results log",
+      "targets": 336
+    },
+    {
+      "method": "hurdle",
+      "component": "classifier",
+      "settings_source": "main protocol, tuned once on the seed-7 development set",
+      "targets": 289
+    },
+    {
+      "method": "hurdle",
+      "component": "regressor",
+      "settings_source": "fallback: generic configuration of the earlier ten-split run (fewer than six training rows, not tunable)",
+      "targets": 17
+    },
+    {
+      "method": "hurdle",
+      "component": "regressor",
+      "settings_source": "main protocol, tuned once on the seed-7 development set",
+      "targets": 272
+    },
+    {
+      "method": "hurdle",
+      "component": "regressor",
+      "settings_source": "main-results log",
+      "targets": 54
+    },
+    {
+      "method": "classreg",
+      "component": "classifier",
+      "settings_source": "main protocol, tuned once on the seed-7 development set",
+      "targets": 123
+    },
+    {
+      "method": "classreg",
+      "component": "classifier",
+      "settings_source": "main-results log",
+      "targets": 219
+    },
+    {
+      "method": "classreg",
+      "component": "regressor",
+      "settings_source": "fallback: generic configuration of the earlier ten-split run (fewer than six training rows, not tunable)",
+      "targets": 30
+    },
+    {
+      "method": "classreg",
+      "component": "regressor",
+      "settings_source": "main protocol, tuned once on the seed-7 development set",
+      "targets": 93
+    },
+    {
+      "method": "classreg",
+      "component": "regressor",
+      "settings_source": "main-results log",
+      "targets": 220
+    },
+    {
+      "method": "quantile",
+      "component": "regressor",
+      "settings_source": "main protocol, tuned once on the seed-7 development set",
+      "targets": 343
+    },
+    {
+      "method": "direct",
+      "component": "all components",
+      "settings_source": "every component from main-results log",
+      "targets": 336
+    },
+    {
+      "method": "direct",
+      "component": "all components",
+      "settings_source": "at least one component tuned once (seed 7)",
+      "targets": 7
+    },
+    {
+      "method": "direct",
+      "component": "all components",
+      "settings_source": "at least one component generic fallback",
+      "targets": 0
+    },
+    {
+      "method": "hurdle",
+      "component": "all components",
+      "settings_source": "every component from main-results log",
+      "targets": 54
+    },
+    {
+      "method": "hurdle",
+      "component": "all components",
+      "settings_source": "at least one component tuned once (seed 7)",
+      "targets": 289
+    },
+    {
+      "method": "hurdle",
+      "component": "all components",
+      "settings_source": "at least one component generic fallback",
+      "targets": 17
+    },
+    {
+      "method": "classreg",
+      "component": "all components",
+      "settings_source": "every component from main-results log",
+      "targets": 220
+    },
+    {
+      "method": "classreg",
+      "component": "all components",
+      "settings_source": "at least one component tuned once (seed 7)",
+      "targets": 123
+    },
+    {
+      "method": "classreg",
+      "component": "all components",
+      "settings_source": "at least one component generic fallback",
+      "targets": 30
+    },
+    {
+      "method": "quantile",
+      "component": "all components",
+      "settings_source": "every component from main-results log",
+      "targets": 0
+    },
+    {
+      "method": "quantile",
+      "component": "all components",
+      "settings_source": "at least one component tuned once (seed 7)",
+      "targets": 343
+    },
+    {
+      "method": "quantile",
+      "component": "all components",
+      "settings_source": "at least one component generic fallback",
+      "targets": 0
+    }
+  ],
+  "mlp_gp_settings_coverage": {
+    "gp": {
+      "roster_targets_with_main_log_row": 326,
+      "settings_usable_in_installed_autoemulate": 297,
+      "selected_for_repeated_splits": 14
+    },
+    "mlp": {
+      "roster_targets_with_main_log_row": 327,
+      "settings_usable_in_installed_autoemulate": 316,
+      "selected_for_repeated_splits": 316
+    }
+  }
+}

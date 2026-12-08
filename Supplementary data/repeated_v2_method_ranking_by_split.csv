@@ -1,0 +1,41 @@
+run,metric,seed,order_best_to_worst,rank_direct,rank_hurdle,rank_classreg,rank_quantile,order_of_mean_over_splits,same_order_as_mean_over_splits
+new: main-results settings,nmae,7,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+new: main-results settings,nmae,17,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+new: main-results settings,nmae,27,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+new: main-results settings,nmae,37,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+new: main-results settings,nmae,47,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+new: main-results settings,nmae,57,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+new: main-results settings,nmae,67,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+new: main-results settings,nmae,77,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+new: main-results settings,nmae,87,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+new: main-results settings,nmae,97,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+new: main-results settings,rta5,7,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+new: main-results settings,rta5,17,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+new: main-results settings,rta5,27,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+new: main-results settings,rta5,37,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+new: main-results settings,rta5,47,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+new: main-results settings,rta5,57,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+new: main-results settings,rta5,67,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+new: main-results settings,rta5,77,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+new: main-results settings,rta5,87,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+new: main-results settings,rta5,97,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+old: generic fixed configuration,nmae,7,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+old: generic fixed configuration,nmae,17,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+old: generic fixed configuration,nmae,27,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+old: generic fixed configuration,nmae,37,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+old: generic fixed configuration,nmae,47,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+old: generic fixed configuration,nmae,57,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+old: generic fixed configuration,nmae,67,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+old: generic fixed configuration,nmae,77,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+old: generic fixed configuration,nmae,87,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+old: generic fixed configuration,nmae,97,classreg > hurdle > quantile > direct,4,2,1,3,classreg > hurdle > quantile > direct,True
+old: generic fixed configuration,rta5,7,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+old: generic fixed configuration,rta5,17,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+old: generic fixed configuration,rta5,27,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+old: generic fixed configuration,rta5,37,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+old: generic fixed configuration,rta5,47,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+old: generic fixed configuration,rta5,57,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+old: generic fixed configuration,rta5,67,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+old: generic fixed configuration,rta5,77,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+old: generic fixed configuration,rta5,87,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True
+old: generic fixed configuration,rta5,97,classreg > quantile > hurdle > direct,4,3,1,2,classreg > quantile > hurdle > direct,True

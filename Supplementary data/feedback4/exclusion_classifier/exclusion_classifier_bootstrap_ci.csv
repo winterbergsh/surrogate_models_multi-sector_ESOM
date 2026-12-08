@@ -1,0 +1,100 @@
+label,model,threshold_method,metric,lower_95,upper_95,bootstrap_replicates,bootstrap
+costs,accuracy,default_0.5,accuracy,0.9806666666666667,0.9873333333333333,1000,stratified within true class
+costs,accuracy,default_0.5,precision_excluded,0.4,1.0,1000,stratified within true class
+costs,accuracy,default_0.5,recall_excluded,0.07142857142857142,0.35714285714285715,1000,stratified within true class
+costs,accuracy,default_0.5,f1_excluded,0.12121212121212122,0.5128205128205128,1000,stratified within true class
+costs,accuracy,default_0.5,balanced_accuracy,0.5346952639751553,0.6782317546583851,1000,stratified within true class
+costs,accuracy,default_0.5,missed_excluded_share,0.6428571428571429,0.9285714285714286,1000,stratified within true class
+costs,accuracy,default_0.5,good_scenario_false_alarm_share,0.0,0.0033967391304347825,1000,stratified within true class
+costs,accuracy,default_0.5,roc_auc,0.9807313907220497,0.9954877960015528,1000,stratified within true class
+costs,accuracy,default_0.5,average_precision,0.5202211553791813,0.8330544733208425,1000,stratified within true class
+costs,weighted_ap,default_0.5,accuracy,0.9773333333333334,0.99,1000,stratified within true class
+costs,weighted_ap,default_0.5,precision_excluded,0.4210101867572156,0.7143973214285714,1000,stratified within true class
+costs,weighted_ap,default_0.5,recall_excluded,0.5,0.8571428571428571,1000,stratified within true class
+costs,weighted_ap,default_0.5,f1_excluded,0.4614754098360656,0.7457627118644068,1000,stratified within true class
+costs,weighted_ap,default_0.5,balanced_accuracy,0.7435377038043478,0.9217949340062112,1000,stratified within true class
+costs,weighted_ap,default_0.5,missed_excluded_share,0.14285714285714285,0.5,1000,stratified within true class
+costs,weighted_ap,default_0.5,good_scenario_false_alarm_share,0.005434782608695652,0.014945652173913044,1000,stratified within true class
+costs,weighted_ap,default_0.5,roc_auc,0.9788886597437888,0.9937166391692547,1000,stratified within true class
+costs,weighted_ap,default_0.5,average_precision,0.4924694040131525,0.8152048879591648,1000,stratified within true class
+costs,weighted_ap,train_oof_threshold,accuracy,0.9286666666666666,0.952,1000,stratified within true class
+costs,weighted_ap,train_oof_threshold,precision_excluded,0.2074074074074074,0.28,1000,stratified within true class
+costs,weighted_ap,train_oof_threshold,recall_excluded,1.0,1.0,1000,stratified within true class
+costs,weighted_ap,train_oof_threshold,f1_excluded,0.34355828220858897,0.4375,1000,stratified within true class
+costs,weighted_ap,train_oof_threshold,balanced_accuracy,0.9636548913043479,0.9755434782608696,1000,stratified within true class
+costs,weighted_ap,train_oof_threshold,missed_excluded_share,0.0,0.0,1000,stratified within true class
+costs,weighted_ap,train_oof_threshold,good_scenario_false_alarm_share,0.04891304347826087,0.07269021739130435,1000,stratified within true class
+costs,weighted_ap,train_oof_threshold,roc_auc,0.9788886597437888,0.9937166391692547,1000,stratified within true class
+costs,weighted_ap,train_oof_threshold,average_precision,0.4924694040131525,0.8152048879591648,1000,stratified within true class
+co2,accuracy,default_0.5,accuracy,0.9726666666666667,0.986,1000,stratified within true class
+co2,accuracy,default_0.5,precision_excluded,0.8076923076923077,0.9474130240856378,1000,stratified within true class
+co2,accuracy,default_0.5,recall_excluded,0.6511627906976745,0.8372093023255814,1000,stratified within true class
+co2,accuracy,default_0.5,f1_excluded,0.7368421052631579,0.8721088794926004,1000,stratified within true class
+co2,accuracy,default_0.5,balanced_accuracy,0.8220453274563337,0.9157846370185191,1000,stratified within true class
+co2,accuracy,default_0.5,missed_excluded_share,0.16279069767441862,0.3488372093023256,1000,stratified within true class
+co2,accuracy,default_0.5,good_scenario_false_alarm_share,0.0028111739745403123,0.010608203677510608,1000,stratified within true class
+co2,accuracy,default_0.5,roc_auc,0.9862144748528009,0.9960202789381928,1000,stratified within true class
+co2,accuracy,default_0.5,average_precision,0.8699797541279647,0.9499824247647362,1000,stratified within true class
+co2,weighted_ap,default_0.5,accuracy,0.966,0.982,1000,stratified within true class
+co2,weighted_ap,default_0.5,precision_excluded,0.6634591584158416,0.8131868131868132,1000,stratified within true class
+co2,weighted_ap,default_0.5,recall_excluded,0.7906976744186046,0.9302325581395349,1000,stratified within true class
+co2,weighted_ap,default_0.5,f1_excluded,0.7309487822962414,0.8540540540540541,1000,stratified within true class
+co2,weighted_ap,default_0.5,balanced_accuracy,0.8843870267425413,0.9569833229170093,1000,stratified within true class
+co2,weighted_ap,default_0.5,missed_excluded_share,0.06976744186046512,0.20930232558139536,1000,stratified within true class
+co2,weighted_ap,default_0.5,good_scenario_false_alarm_share,0.012022630834512023,0.02616690240452617,1000,stratified within true class
+co2,weighted_ap,default_0.5,roc_auc,0.9870721769020755,0.9962503289365482,1000,stratified within true class
+co2,weighted_ap,default_0.5,average_precision,0.8756155403781887,0.9533369788126341,1000,stratified within true class
+co2,weighted_ap,train_oof_threshold,accuracy,0.9353333333333333,0.9573333333333334,1000,stratified within true class
+co2,weighted_ap,train_oof_threshold,precision_excluded,0.4692737430167598,0.5763888888888888,1000,stratified within true class
+co2,weighted_ap,train_oof_threshold,recall_excluded,0.9418604651162791,1.0,1000,stratified within true class
+co2,weighted_ap,train_oof_threshold,f1_excluded,0.6319604774016827,0.7265151515151514,1000,stratified within true class
+co2,weighted_ap,train_oof_threshold,balanced_accuracy,0.9419344758396105,0.9756011315417257,1000,stratified within true class
+co2,weighted_ap,train_oof_threshold,missed_excluded_share,0.0,0.05813953488372093,1000,stratified within true class
+co2,weighted_ap,train_oof_threshold,good_scenario_false_alarm_share,0.04384724186704385,0.06718528995756719,1000,stratified within true class
+co2,weighted_ap,train_oof_threshold,roc_auc,0.9870721769020755,0.9962503289365482,1000,stratified within true class
+co2,weighted_ap,train_oof_threshold,average_precision,0.8756155403781887,0.9533369788126341,1000,stratified within true class
+unserved,accuracy,default_0.5,accuracy,0.996,0.998,1000,stratified within true class
+unserved,accuracy,default_0.5,precision_excluded,0.0,1.0,1000,stratified within true class
+unserved,accuracy,default_0.5,recall_excluded,0.0,0.5,1000,stratified within true class
+unserved,accuracy,default_0.5,f1_excluded,0.0,0.6666666666666666,1000,stratified within true class
+unserved,accuracy,default_0.5,balanced_accuracy,0.5,0.75,1000,stratified within true class
+unserved,accuracy,default_0.5,missed_excluded_share,0.5,1.0,1000,stratified within true class
+unserved,accuracy,default_0.5,good_scenario_false_alarm_share,0.0,0.0,1000,stratified within true class
+unserved,accuracy,default_0.5,roc_auc,0.9919678714859437,0.999776885319054,1000,stratified within true class
+unserved,accuracy,default_0.5,average_precision,0.3939346590909091,0.9523809523809524,1000,stratified within true class
+unserved,weighted_ap,default_0.5,accuracy,0.996,1.0,1000,stratified within true class
+unserved,weighted_ap,default_0.5,precision_excluded,0.5,1.0,1000,stratified within true class
+unserved,weighted_ap,default_0.5,recall_excluded,0.3333333333333333,1.0,1000,stratified within true class
+unserved,weighted_ap,default_0.5,f1_excluded,0.36363636363636365,1.0,1000,stratified within true class
+unserved,weighted_ap,default_0.5,balanced_accuracy,0.6656626506024096,1.0,1000,stratified within true class
+unserved,weighted_ap,default_0.5,missed_excluded_share,0.0,0.6666666666666666,1000,stratified within true class
+unserved,weighted_ap,default_0.5,good_scenario_false_alarm_share,0.0,0.002008032128514056,1000,stratified within true class
+unserved,weighted_ap,default_0.5,roc_auc,0.9930778670236502,1.0,1000,stratified within true class
+unserved,weighted_ap,default_0.5,average_precision,0.4610732323232323,1.0,1000,stratified within true class
+unserved,weighted_ap,train_oof_threshold,accuracy,0.9746666666666667,0.988,1000,stratified within true class
+unserved,weighted_ap,train_oof_threshold,precision_excluded,0.13636363636363635,0.25,1000,stratified within true class
+unserved,weighted_ap,train_oof_threshold,recall_excluded,1.0,1.0,1000,stratified within true class
+unserved,weighted_ap,train_oof_threshold,f1_excluded,0.24,0.4,1000,stratified within true class
+unserved,weighted_ap,train_oof_threshold,balanced_accuracy,0.9872824631860777,0.9939759036144578,1000,stratified within true class
+unserved,weighted_ap,train_oof_threshold,missed_excluded_share,0.0,0.0,1000,stratified within true class
+unserved,weighted_ap,train_oof_threshold,good_scenario_false_alarm_share,0.012048192771084338,0.025435073627844713,1000,stratified within true class
+unserved,weighted_ap,train_oof_threshold,roc_auc,0.9930778670236502,1.0,1000,stratified within true class
+unserved,weighted_ap,train_oof_threshold,average_precision,0.4610732323232323,1.0,1000,stratified within true class
+combined,ap_default,default_0.5,accuracy,0.9606666666666667,0.9773333333333334,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_default,default_0.5,precision_excluded,0.6578888098624941,0.7982110091743119,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_default,default_0.5,recall_excluded,0.7604166666666666,0.90625,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_default,default_0.5,f1_excluded,0.7149747524427831,0.8341439285878617,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_default,default_0.5,balanced_accuracy,0.8680911680911682,0.941025641025641,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_default,default_0.5,missed_excluded_share,0.09375,0.23958333333333334,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_default,default_0.5,good_scenario_false_alarm_share,0.014245014245014245,0.029220085470085453,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_default,default_0.5,roc_auc,0.9826286873812916,0.9939835217830009,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_default,default_0.5,average_precision,0.8573683135310755,0.9374245364617597,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_oof_threshold,train_oof_threshold,accuracy,0.906,0.934,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_oof_threshold,train_oof_threshold,precision_excluded,0.4050632911392405,0.49222797927461137,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_oof_threshold,train_oof_threshold,recall_excluded,0.96875,1.0,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_oof_threshold,train_oof_threshold,f1_excluded,0.5748308937680195,0.6570448138179128,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_oof_threshold,train_oof_threshold,balanced_accuracy,0.9380731392450142,0.9633190883190883,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_oof_threshold,train_oof_threshold,missed_excluded_share,0.0,0.03125,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_oof_threshold,train_oof_threshold,good_scenario_false_alarm_share,0.07049501424501424,0.09971509971509972,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_oof_threshold,train_oof_threshold,roc_auc,0.9826286873812916,0.9939835217830009,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score
+combined,ap_oof_threshold,train_oof_threshold,average_precision,0.8573683135310755,0.9374245364617597,1000,stratified within true class; fixed combined OR decision with max filter probability as ranking score

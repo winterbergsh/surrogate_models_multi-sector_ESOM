@@ -1,0 +1,10 @@
+vector,protocol,technologies,technology_codes,technologies_consistent_in_truth,pairs_evaluated,violating_pairs,violating_pair_rate_pct,k_values
+true,both,2,"Agr04_01, ICS01_02",2,2800,0,0.0,"1, 1"
+direct,P1,2,"Agr04_01, ICS01_02",2,2800,0,0.0,"1, 1"
+hurdle,P1,2,"Agr04_01, ICS01_02",2,2800,0,0.0,"1, 1"
+classreg,P1,2,"Agr04_01, ICS01_02",2,2800,0,0.0,"1, 1"
+quantile,P1,2,"Agr04_01, ICS01_02",2,2800,0,0.0,"1, 1"
+direct,P2,2,"Agr04_01, ICS01_02",2,2800,0,0.0,"1, 1"
+hurdle,P2,2,"Agr04_01, ICS01_02",2,2800,0,0.0,"1, 1"
+classreg,P2,2,"Agr04_01, ICS01_02",2,2800,0,0.0,"1, 1"
+quantile,P2,2,"Agr04_01, ICS01_02",2,2800,0,0.0,"1, 1"

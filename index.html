@@ -27,9 +27,9 @@
       <nav class="tabs" role="tablist" aria-label="Dashboard Tabs">
         <button class="tab-btn active" data-tab-target="tab-home" role="tab" aria-selected="true">Home</button>
         <button class="tab-btn" data-tab-target="tab-insights" role="tab" aria-selected="false">Results Dashboard</button>
-        <button class="tab-btn" data-tab-target="tab-supplementary" role="tab" aria-selected="false">Supplementary Materials</button>
         <button class="tab-btn" data-tab-target="tab-data-methods" role="tab" aria-selected="false">Data and Methods</button>
         <button class="tab-btn" data-tab-target="tab-about" role="tab" aria-selected="false">About</button>
+        <button class="tab-btn" data-tab-target="tab-supplementary" role="tab" aria-selected="false">Supplementary Materials</button>
       </nav>
 
       <div id="tab-context" class="tab-context" aria-live="polite"></div>
@@ -108,6 +108,9 @@
           <button class="subchapter-btn supplementary-btn active" data-supp-target="chapter-confusion" role="tab" aria-selected="true">
             1. Confusion matrices classifiers
           </button>
+          <button class="subchapter-btn supplementary-btn" data-supp-target="chapter-supplementary-data" role="tab" aria-selected="false">
+            2. Supplementary data
+          </button>
         </nav>
 
         <div id="chapter-confusion" class="supplementary-chapter active" role="tabpanel">
@@ -141,6 +144,21 @@
             <div class="chart-block">
               <div id="confusion-matrix-chart" class="chart"></div>
             </div>
+          </section>
+        </div>
+
+        <div id="chapter-supplementary-data" class="supplementary-chapter" role="tabpanel" aria-hidden="true">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>Supplementary data</h2>
+              <p>Browse and open files from the Supplementary data folder.</p>
+            </div>
+            <div class="supplementary-data-controls">
+              <label for="supplementary-data-filter">Filter files</label>
+              <input id="supplementary-data-filter" class="text-input" type="search" placeholder="Search file or folder names" />
+            </div>
+            <p id="supplementary-data-status" class="datasheet-hint" aria-live="polite">Loading supplementary files...</p>
+            <div id="supplementary-data-list" class="supplementary-data-list"></div>
           </section>
         </div>
       </div>
@@ -725,6 +743,6 @@
       <p>Dashboard source data is bundled in ./data for direct static hosting on Netlify.</p>
     </footer>
 
-    <script src="./app.js?v=20260812m"></script>
+    <script src="./app.js?v=20261208suppdata2"></script>
   </body>
 </html>

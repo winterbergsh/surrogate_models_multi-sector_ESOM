@@ -1,0 +1,16 @@
+{
+  "informed_roster": 87,
+  "aligned_informed": 82,
+  "catboost_archive_stock_use_pairs": 145,
+  "common_technologies": 82,
+  "excluded_unaligned": [
+    "Gas05_01",
+    "Hyd03_01",
+    "IBM01_09",
+    "ICH01_04",
+    "RFS04_01"
+  ],
+  "aligned_not_in_catboost_pair_archive": [],
+  "weather_dependent_in_common": [],
+  "caveat": "The original 87 cannot all be compared on the same aligned scenarios; the figure uses only the explicitly reported common subset. CatBoost uses fixed untuned settings, classifier-regressor uses five-configuration tuning, and informed predictions use original saved informed fits."
+}

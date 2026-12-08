@@ -1,0 +1,124 @@
+target,target_type
+BioEnergy Imports 2050,continuous
+BioFuel Production 2050,continuous
+Biomass Imports 2050,continuous
+CO2 Storage 2050,continuous
+CO2_Price 2050,continuous
+Daily Flexibility Capacity 2050,continuous
+Electricity capacity_Carrier_share 2050 Solar PV,continuous
+Electricity capacity_Carrier_share 2050 Wind offshore,continuous
+Electricity capacity_Carrier_sum 2050 Solar PV,continuous
+Electricity capacity_Carrier_sum 2050 Wind offshore,continuous
+Electricity capacity_Renewable_sum 2050 Renewable,continuous
+Electricity generation_Carrier_share 2050 Solar PV,continuous
+Electricity generation_Carrier_share 2050 Wind offshore,continuous
+Electricity generation_Carrier_sum 2050 Solar PV,continuous
+Electricity generation_Carrier_sum 2050 Wind offshore,continuous
+Electricity generation_Carrier_sum 2050 Wind onshore,continuous
+Electricity generation_Renewable_sum 2050 Renewable,continuous
+Flexibility Capacity 2050,continuous
+Imported Energy 2050,continuous
+comPrices 2050 Ammonia,continuous
+comPrices 2050 Bio Diesel,continuous
+comPrices 2050 Bio Ethanol,continuous
+comPrices 2050 Bio Kerosene,continuous
+comPrices 2050 Bio Naphtha,continuous
+comPrices 2050 Biomass,continuous
+comPrices 2050 Board production - ETS Industry,continuous
+comPrices 2050 Bunker Aviation,continuous
+comPrices 2050 Bunker Navigation,continuous
+comPrices 2050 Buses,continuous
+comPrices 2050 Ceramics production -ETS Industry,continuous
+comPrices 2050 Domestic Navigation,continuous
+comPrices 2050 Dry organic matter,continuous
+comPrices 2050 Electricity demand - Agricuture,continuous
+comPrices 2050 Electricity demand - Residential,continuous
+comPrices 2050 Electricity demand - Services,continuous
+comPrices 2050 Food production - non-ETS Industry,continuous
+comPrices 2050 Furnace Heat Industry,continuous
+comPrices 2050 Glass production - ETS Industry,continuous
+comPrices 2050 Grasscrops,continuous
+comPrices 2050 Heat HT Industry,continuous
+comPrices 2050 Heat LT Agriculture,continuous
+"comPrices 2050 Heat LT Houses A+,A,B",continuous
+comPrices 2050 Heat LT Houses C-G,continuous
+comPrices 2050 Heat LT Industry,continuous
+comPrices 2050 Heat LT Services,continuous
+comPrices 2050 Heat demand - Agriculture,continuous
+comPrices 2050 Heavy-Duty Vehicles,continuous
+comPrices 2050 Houses - Residential Dwellings,continuous
+comPrices 2050 Houses - Residential Flats,continuous
+comPrices 2050 Houses - Residential Terrace,continuous
+comPrices 2050 Light-Duty Vehicles,continuous
+comPrices 2050 Machinery - Agriculture,continuous
+comPrices 2050 Machinery - Industry,continuous
+comPrices 2050 Motorcycles,continuous
+comPrices 2050 Natural Gas LNG,continuous
+comPrices 2050 Other ETS - Industry,continuous
+comPrices 2050 Other Transport,continuous
+comPrices 2050 Other non-ETS - Industry,continuous
+comPrices 2050 Paper production - ETS Industry,continuous
+comPrices 2050 Passenger Cars,continuous
+comPrices 2050 Rail,continuous
+comPrices 2050 Space - Services,continuous
+comPrices 2050 Starch,continuous
+comPrices 2050 Wood,continuous
+comPrices 2050 neGHG - Agriculture - CH4,continuous
+comPrices 2050 neGHG - Agriculture - N2O,continuous
+comPrices 2050 neGHG - Industry - CH4 ,continuous
+comPrices 2050 neGHG - Industry - Chemical - CO2,continuous
+comPrices 2050 neGHG - Industry - N2O,continuous
+comPrices 2050 neGHG - Industry - Other - CO2,continuous
+comPrices 2050 neGHG - LULUCF,continuous
+techStocks 2050 Amm01_07,continuous
+techStocks 2050 EPB01_02,continuous
+techStocks 2050 Emi01_01,continuous
+techStocks 2050 Hyd03_01,continuous
+techStocks 2050 ICH01_12,continuous
+techStocks 2050 ICH01_17,continuous
+techStocks 2050 ICH01_39,continuous
+techStocks 2050 ICH01_40,continuous
+techStocks 2050 IFC01_01,continuous
+techStocks 2050 IFG01_01,continuous
+techStocks 2050 IFH01_01,continuous
+techStocks 2050 IFL01_01,continuous
+techStocks 2050 IFP01_01,continuous
+techStocks 2050 IFP01_02,continuous
+techStocks 2050 LTI01_03,continuous
+techStocks 2050 LTN01_01,continuous
+techStocks 2050 LTN01_05,continuous
+techStocks 2050 PNL01_15,continuous
+techStocks 2050 PNL01_16,continuous
+techStocks 2050 PNL01_17,continuous
+techStocks 2050 PNL06_01,continuous
+techStocks 2050 TAI01_02,continuous
+techStocks 2050 TNB01_07,continuous
+techStocks 2050 TRC01_08,continuous
+techStocks 2050 neE01_04,continuous
+techStocks 2050 neE01_05,continuous
+techUseNet 2050 Bio01_01,continuous
+techUseNet 2050 EPB01_02,continuous
+techUseNet 2050 EPR01_02,continuous
+techUseNet 2050 EPR01_03,continuous
+techUseNet 2050 Emi01_01,continuous
+techUseNet 2050 Gas01_03,continuous
+techUseNet 2050 ICH01_40,continuous
+techUseNet 2050 ICL01_01,continuous
+techUseNet 2050 LTI01_03,continuous
+techUseNet 2050 LTN01_01,continuous
+techUseNet 2050 PEU01_02,continuous
+techUseNet 2050 PEU01_03,continuous
+techUseNet 2050 PNL01_14,continuous
+techUseNet 2050 PNL01_15,continuous
+techUseNet 2050 PNL01_16,continuous
+techUseNet 2050 PNL01_17,continuous
+techUseNet 2050 PNL04_01,continuous
+techUseNet 2050 PNL06_01,continuous
+techUseNet 2050 TAI01_02,continuous
+techUseNet 2050 TNB01_07,continuous
+techUseNet 2050 TRC01_08,continuous
+techUseNet 2050 neE01_04,continuous
+techUseNet 2050 neE01_05,continuous
+techUseNet 2050 neE02_07,continuous
+techUseNet 2050 neE02_14,continuous
+totalCosts,continuous

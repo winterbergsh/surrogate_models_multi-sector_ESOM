@@ -1,0 +1,62 @@
+row_type,item,model,model_kind,n_outputs,draw,fold,fit_seconds,fold0_sum_seconds_10_draws,fold0_mean_seconds,fold0_max_seconds,estimated_six_fold_cv_worker_hours,estimated_final_fit_worker_hours,estimated_indmain_worker_hours,estimated_total_worker_hours,estimated_wall_hours_with_planned_workers,planned_workers,time_box_hours,start_epoch,end_epoch,worker_pid,note
+timing_job,cv__pilot_all16__d01__f0,pilot_all16,all16,16.0,1.0,0.0,511.9290057000471,,,,,,,,,,,1793610588.7880359,1793611101.211044,12548.0,
+timing_job,cv__pilot_all16__d03__f0,pilot_all16,all16,16.0,3.0,0.0,309.82177879998926,,,,,,,,,,,1793610588.903816,1793610899.1815686,19080.0,
+timing_job,cv__pilot_all16__d04__f0,pilot_all16,all16,16.0,4.0,0.0,244.69593929999974,,,,,,,,,,,1793610589.0322719,1793610833.989939,9188.0,
+timing_job,cv__pilot_all16__d08__f0,pilot_all16,all16,16.0,8.0,0.0,342.36745670007076,,,,,,,,,,,1793610589.0375137,1793610931.715296,12660.0,
+timing_job,cv__pilot_all16__d06__f0,pilot_all16,all16,16.0,6.0,0.0,282.6642443999881,,,,,,,,,,,1793610589.1294374,1793610872.1292632,9964.0,
+timing_job,cv__pilot_all16__d00__f0,pilot_all16,all16,16.0,0.0,0.0,129.6504512000829,,,,,,,,,,,1793610834.0054333,1793610963.817007,9188.0,
+timing_job,cv__pilot_all16__d09__f0,pilot_all16,all16,16.0,9.0,0.0,120.50145079998765,,,,,,,,,,,1793610872.1455688,1793610992.761194,9964.0,
+timing_job,cv__pilot_all16__d02__f0,pilot_all16,all16,16.0,2.0,0.0,75.39731749997009,,,,,,,,,,,1793610899.1986482,1793610974.6564538,19080.0,
+timing_job,cv__pilot_all16__d05__f0,pilot_all16,all16,16.0,5.0,0.0,17.06986060005147,,,,,,,,,,,1793610931.7312799,1793610948.865615,12660.0,
+timing_job,cv__pilot_all16__d07__f0,pilot_all16,all16,16.0,7.0,0.0,39.71855640003923,,,,,,,,,,,1793610948.8759751,1793610988.6348407,12660.0,
+timing_job,cv__pilot_pair_Gas01_04__d01__f0,pilot_pair_Gas01_04,pair,2.0,1.0,0.0,69.21276210003998,,,,,,,,,,,1793610963.8283155,1793611033.3538496,9188.0,
+timing_job,cv__pilot_pair_Gas01_04__d03__f0,pilot_pair_Gas01_04,pair,2.0,3.0,0.0,42.124242099933326,,,,,,,,,,,1793610974.6654937,1793611017.1123405,19080.0,
+timing_job,cv__pilot_pair_Gas01_04__d04__f0,pilot_pair_Gas01_04,pair,2.0,4.0,0.0,36.959498499985784,,,,,,,,,,,1793610988.64523,1793611025.7646377,12660.0,
+timing_job,cv__pilot_pair_Gas01_04__d08__f0,pilot_pair_Gas01_04,pair,2.0,8.0,0.0,59.607537299976684,,,,,,,,,,,1793610992.774254,1793611052.624922,9964.0,
+timing_job,cv__pilot_pair_Gas01_04__d06__f0,pilot_pair_Gas01_04,pair,2.0,6.0,0.0,45.4345420000609,,,,,,,,,,,1793611017.13282,1793611062.7936206,19080.0,
+timing_job,cv__pilot_pair_Gas01_04__d00__f0,pilot_pair_Gas01_04,pair,2.0,0.0,0.0,17.75695180008188,,,,,,,,,,,1793611025.7772968,1793611043.6737025,12660.0,
+timing_job,cv__pilot_pair_Gas01_04__d09__f0,pilot_pair_Gas01_04,pair,2.0,9.0,0.0,20.10795400000643,,,,,,,,,,,1793611033.3713517,1793611053.5922155,9188.0,
+timing_job,cv__pilot_pair_Gas01_04__d02__f0,pilot_pair_Gas01_04,pair,2.0,2.0,0.0,11.34528190002311,,,,,,,,,,,1793611043.6850395,1793611055.0842614,12660.0,
+timing_job,cv__pilot_pair_Gas01_04__d05__f0,pilot_pair_Gas01_04,pair,2.0,5.0,0.0,3.1691981999902055,,,,,,,,,,,1793611052.6419373,1793611055.8661156,9964.0,
+timing_job,cv__pilot_pair_Gas01_04__d07__f0,pilot_pair_Gas01_04,pair,2.0,7.0,0.0,5.664241999969818,,,,,,,,,,,1793610533.9527698,1793610539.731234,23948.0,
+timing_job,cv__pilot_ind_techStocks_2050_Gas01_04__d01__f0,pilot_ind_techStocks_2050_Gas01_04,individual_retuned,1.0,1.0,0.0,8.172345000086352,,,,,,,,,,,1793611053.6035364,1793611061.836611,9188.0,
+timing_job,cv__pilot_ind_techStocks_2050_Gas01_04__d03__f0,pilot_ind_techStocks_2050_Gas01_04,individual_retuned,1.0,3.0,0.0,5.56209060002584,,,,,,,,,,,1793611055.0942662,1793611060.71785,12660.0,
+timing_job,cv__pilot_ind_techStocks_2050_Gas01_04__d04__f0,pilot_ind_techStocks_2050_Gas01_04,individual_retuned,1.0,4.0,0.0,6.7697534000035375,,,,,,,,,,,1793611055.8768537,1793611062.6886184,9964.0,
+timing_job,cv__pilot_ind_techStocks_2050_Gas01_04__d08__f0,pilot_ind_techStocks_2050_Gas01_04,individual_retuned,1.0,8.0,0.0,9.981391899986193,,,,,,,,,,,1793611060.727869,1793611070.7533019,12660.0,
+timing_job,cv__pilot_ind_techStocks_2050_Gas01_04__d06__f0,pilot_ind_techStocks_2050_Gas01_04,individual_retuned,1.0,6.0,0.0,9.298026300035417,,,,,,,,,,,1793611061.8443413,1793611071.199706,9188.0,
+timing_job,cv__pilot_ind_techStocks_2050_Gas01_04__d00__f0,pilot_ind_techStocks_2050_Gas01_04,individual_retuned,1.0,0.0,0.0,3.122134300065227,,,,,,,,,,,1793611062.7023132,1793611065.8565662,9964.0,
+timing_job,cv__pilot_ind_techStocks_2050_Gas01_04__d09__f0,pilot_ind_techStocks_2050_Gas01_04,individual_retuned,1.0,9.0,0.0,3.8443556000711396,,,,,,,,,,,1793611062.805803,1793611066.6741056,19080.0,
+timing_job,cv__pilot_ind_techStocks_2050_Gas01_04__d02__f0,pilot_ind_techStocks_2050_Gas01_04,individual_retuned,1.0,2.0,0.0,1.316669800085947,,,,,,,,,,,1793611065.8653874,1793611067.1966856,9964.0,
+timing_job,cv__pilot_ind_techStocks_2050_Gas01_04__d05__f0,pilot_ind_techStocks_2050_Gas01_04,individual_retuned,1.0,5.0,0.0,1.1301450000610203,,,,,,,,,,,1793611066.6814153,1793611067.8241572,19080.0,
+timing_job,cv__pilot_ind_techStocks_2050_Gas01_04__d07__f0,pilot_ind_techStocks_2050_Gas01_04,individual_retuned,1.0,7.0,0.0,1.2282632000278682,,,,,,,,,,,1793611067.203994,1793611068.4420497,9964.0,
+timing_job,cv__pair_g048__d01__f0,pair_g048,pair,2.0,1.0,0.0,169.65336400002707,,,,,,,,,,,1793611067.8307762,1793611237.9200737,19080.0,
+timing_job,cv__pair_g048__d03__f0,pair_g048,pair,2.0,3.0,0.0,70.96295099996496,,,,,,,,,,,1793611068.4496655,1793611139.78529,9964.0,
+timing_job,cv__pair_g048__d04__f0,pair_g048,pair,2.0,4.0,0.0,51.32717489998322,,,,,,,,,,,1793611070.7655106,1793611122.261785,12660.0,
+timing_job,cv__pair_g048__d08__f0,pair_g048,pair,2.0,8.0,0.0,60.365749999997206,,,,,,,,,,,1793611071.2084553,1793611131.7986128,9188.0,
+timing_job,cv__pair_g048__d06__f0,pair_g048,pair,2.0,6.0,0.0,60.03036950004753,,,,,,,,,,,1793611101.2368274,1793611161.491389,12548.0,
+timing_job,cv__pair_g048__d00__f0,pair_g048,pair,2.0,0.0,0.0,11.49506820004899,,,,,,,,,,,1793611122.2744977,1793611133.8839371,12660.0,
+timing_job,cv__pair_g048__d09__f0,pair_g048,pair,2.0,9.0,0.0,21.166994099970907,,,,,,,,,,,1793611131.8155937,1793611153.0911705,9188.0,
+timing_job,cv__pair_g048__d02__f0,pair_g048,pair,2.0,2.0,0.0,18.435043799923733,,,,,,,,,,,1793611133.892785,1793611152.3821375,12660.0,
+timing_job,cv__pair_g048__d05__f0,pair_g048,pair,2.0,5.0,0.0,3.3647933000465855,,,,,,,,,,,1793611139.8046525,1793611143.2247336,9964.0,
+timing_job,cv__pair_g048__d07__f0,pair_g048,pair,2.0,7.0,0.0,7.512018500012346,,,,,,,,,,,1793611143.2336948,1793611150.7810445,9964.0,
+timing_job,cv__pair_g106__d01__f0,pair_g106,pair,2.0,1.0,0.0,155.268595200032,,,,,,,,,,,1793611150.7903655,1793611306.4578063,9964.0,
+timing_job,cv__pair_g106__d03__f0,pair_g106,pair,2.0,3.0,0.0,73.78363590000663,,,,,,,,,,,1793611152.3917708,1793611226.526169,12660.0,
+timing_job,cv__pair_g106__d04__f0,pair_g106,pair,2.0,4.0,0.0,55.41850369994063,,,,,,,,,,,1793611153.1041522,1793611208.74127,9188.0,
+timing_job,cv__pair_g106__d08__f0,pair_g106,pair,2.0,8.0,0.0,44.14531930000521,,,,,,,,,,,1793611161.5056717,1793611205.8183753,12548.0,
+timing_job,cv__pair_g106__d06__f0,pair_g106,pair,2.0,6.0,0.0,48.21479120000731,,,,,,,,,,,1793611205.8323011,1793611254.3145936,12548.0,
+timing_job,cv__pair_g106__d00__f0,pair_g106,pair,2.0,0.0,0.0,3.7426384000573307,,,,,,,,,,,1793611208.7576175,1793611212.5777986,9188.0,
+timing_job,cv__pair_g106__d09__f0,pair_g106,pair,2.0,9.0,0.0,14.755700599984266,,,,,,,,,,,1793611212.5888398,1793611227.444015,9188.0,
+timing_job,cv__pair_g106__d02__f0,pair_g106,pair,2.0,2.0,0.0,19.520000700023957,,,,,,,,,,,1793611226.5445402,1793611246.1191752,12660.0,
+timing_job,cv__pair_g106__d05__f0,pair_g106,pair,2.0,5.0,0.0,3.644839199958369,,,,,,,,,,,1793611227.4546921,1793611231.1608548,9188.0,
+timing_job,cv__pair_g106__d07__f0,pair_g106,pair,2.0,7.0,0.0,8.319708700058982,,,,,,,,,,,1793611231.1732178,1793611239.5301204,9188.0,
+timing_model_summary,pilot_all16,pilot_all16,all16,16.0,,0.0,2073.8160614002263,2073.8160614002263,207.38160614002263,511.9290057000471,3.4563601023337105,,,,,,,,,,single-thread seconds for 10 random-search draws on fold 0; six-fold CV estimated as 6 x fold 0
+timing_model_summary,pilot_pair_Gas01_04,pilot_pair_Gas01_04,pair,2.0,,0.0,311.3822099000681,311.3822099000681,31.13822099000681,69.21276210003998,0.5189703498334469,,,,,,,,,,single-thread seconds for 10 random-search draws on fold 0; six-fold CV estimated as 6 x fold 0
+timing_model_summary,pilot_ind_techStocks_2050_Gas01_04,pilot_ind_techStocks_2050_Gas01_04,individual_retuned,1.0,,0.0,50.42517510044854,50.42517510044854,5.0425175100448545,9.981391899986193,0.08404195850074757,,,,,,,,,,single-thread seconds for 10 random-search draws on fold 0; six-fold CV estimated as 6 x fold 0
+timing_model_summary,pair_g048,pair_g048,pair,2.0,,0.0,474.31352730002254,474.31352730002254,47.43135273000225,169.65336400002707,0.7905225455000375,,,,,,,,,,single-thread seconds for 10 random-search draws on fold 0; six-fold CV estimated as 6 x fold 0
+timing_model_summary,pair_g106,pair_g106,pair,2.0,,0.0,426.8137329000747,426.8137329000747,42.68137329000747,155.268595200032,0.7113562215001245,,,,,,,,,,single-thread seconds for 10 random-search draws on fold 0; six-fold CV estimated as 6 x fold 0
+plan_estimate,e1,9 tuned models,,665.0,,,,,,,7.608122901001286,0.7608122901001289,0.1344671336011961,8.503402324702611,1.7006804649405223,5.0,2.0,,,,plan jobs: 665; single-thread estimates from the fold-0 timing proxies above; the E1 time box covers e1 and e1_indtuned together
+plan_estimate,e1_indtuned,16 tuned models,,1040.0,,,,,,,1.3446713360119606,0.13446713360119608,0.0,1.4791384696131566,0.2958276939226313,5.0,2.0,,,,plan jobs: 1040; single-thread estimates from the fold-0 timing proxies above; the E1 time box covers e1 and e1_indtuned together
+plan_estimate,e2,40 tuned models,,2520.0,,,,,,,30.037575340003258,0.6007515068000653,0.1344671336011961,30.77279398040452,6.154558796080904,5.0,3.0,,,,plan jobs: 2520; single-thread estimates from the fold-0 timing proxies above
+decision,E2 cost per archive pair,,,,,,,,,,,,,0.7693198495101126,0.1538639699020225,5.0,,,,,"tuning (six-fold CV x ten draws), one refit on the seed-7 development set, two individual refits with logged settings"
+decision,E2 scope,,,,,,,,,,,,,91.54906209170339,18.309812418340677,5.0,3.0,,,,all 119 validated pairs exceed the 3 h box; E2 therefore uses a seeded random order of the 119 validated pairs and completes as many pairs as the deadline allows
+decision,E3,,,,,,,,,,,,,,,,,,,,skipped unless E1 and E2 finish before the deadline; each classifier-regressor tuning adds a further tuned model per pair

@@ -1,0 +1,1600 @@
+constraint,key,bound,direction,workbook_column,development_violations,template_consistent_in_development,stock_key
+maximum stock,stock|Res01_01,86.32949403069925,upper,86.0,0,True,
+capacity to activity,use|Res01_01,1.0,capacity,35.0,0,True,stock|Res01_01
+maximum stock,stock|Res01_02,32.0,upper,86.0,0,True,
+capacity to activity,use|Res01_02,1.0,capacity,35.0,0,True,stock|Res01_02
+maximum stock,stock|Res02_01,3142.7815804434335,upper,86.0,0,True,
+capacity to activity,use|Res02_01,1.0,capacity,35.0,0,True,stock|Res02_01
+maximum stock,stock|Res02_02,3142.7815804434335,upper,86.0,0,True,
+capacity to activity,use|Res02_02,1.0,capacity,35.0,0,True,stock|Res02_02
+maximum stock,stock|Res02_03,3142.7815804434335,upper,86.0,0,True,
+capacity to activity,use|Res02_03,1.0,capacity,35.0,0,True,stock|Res02_03
+maximum stock,stock|Res02_04,3142.7815804434335,upper,86.0,0,True,
+capacity to activity,use|Res02_04,1.0,capacity,35.0,0,True,stock|Res02_04
+maximum stock,stock|Res02_05,3142.7815804434335,upper,86.0,4339,False,
+capacity to activity,use|Res02_05,1.0,capacity,35.0,0,True,stock|Res02_05
+maximum stock,stock|Res03_01,3642.867538374076,upper,86.0,0,True,
+capacity to activity,use|Res03_01,1.0,capacity,35.0,0,True,stock|Res03_01
+maximum stock,stock|Res03_02,3642.867538374076,upper,86.0,0,True,
+capacity to activity,use|Res03_02,1.0,capacity,35.0,0,True,stock|Res03_02
+maximum stock,stock|Res03_03,3642.867538374076,upper,86.0,0,True,
+capacity to activity,use|Res03_03,1.0,capacity,35.0,0,True,stock|Res03_03
+maximum stock,stock|Res03_04,3642.867538374076,upper,86.0,0,True,
+capacity to activity,use|Res03_04,1.0,capacity,35.0,0,True,stock|Res03_04
+maximum stock,stock|Res03_05,3642.867538374076,upper,86.0,5926,False,
+capacity to activity,use|Res03_05,1.0,capacity,35.0,0,True,stock|Res03_05
+maximum stock,stock|Res04_01,1882.866742467311,upper,86.0,0,True,
+capacity to activity,use|Res04_01,1.0,capacity,35.0,0,True,stock|Res04_01
+maximum stock,stock|Res04_02,1882.866742467311,upper,86.0,0,True,
+capacity to activity,use|Res04_02,1.0,capacity,35.0,0,True,stock|Res04_02
+maximum stock,stock|Res04_03,1882.866742467311,upper,86.0,0,True,
+capacity to activity,use|Res04_03,1.0,capacity,35.0,0,True,stock|Res04_03
+maximum stock,stock|Res04_04,1882.866742467311,upper,86.0,0,True,
+capacity to activity,use|Res04_04,1.0,capacity,35.0,0,True,stock|Res04_04
+maximum stock,stock|Res04_05,1882.866742467311,upper,86.0,4857,False,
+capacity to activity,use|Res04_05,1.0,capacity,35.0,0,True,stock|Res04_05
+maximum stock,stock|Ser01_01,190.28800098702055,upper,86.0,1759,False,
+capacity to activity,use|Ser01_01,1.0,capacity,35.0,0,True,stock|Ser01_01
+maximum stock,stock|Ser01_02,40.0,upper,86.0,0,True,
+capacity to activity,use|Ser01_02,1.0,capacity,35.0,0,True,stock|Ser01_02
+maximum stock,stock|Ser02_01,668.4136459970739,upper,86.0,0,True,
+capacity to activity,use|Ser02_01,1.0,capacity,35.0,0,True,stock|Ser02_01
+maximum stock,stock|Ser02_02,668.4136459970739,upper,86.0,0,True,
+capacity to activity,use|Ser02_02,1.0,capacity,35.0,0,True,stock|Ser02_02
+maximum stock,stock|Ser02_03,668.4136459970739,upper,86.0,0,True,
+capacity to activity,use|Ser02_03,1.0,capacity,35.0,0,True,stock|Ser02_03
+maximum stock,stock|Ser02_04,668.4136459970739,upper,86.0,0,True,
+capacity to activity,use|Ser02_04,1.0,capacity,35.0,0,True,stock|Ser02_04
+maximum stock,stock|Ser02_05,668.4136459970739,upper,86.0,2335,False,
+capacity to activity,use|Ser02_05,1.0,capacity,35.0,0,True,stock|Ser02_05
+maximum stock,stock|Agr01_01,38.39277521915867,upper,86.0,0,True,
+capacity to activity,use|Agr01_01,1.0,capacity,35.0,0,True,stock|Agr01_01
+maximum stock,stock|Agr02_01,72.53,upper,86.0,0,True,
+capacity to activity,use|Agr02_01,1.0,capacity,35.0,0,True,stock|Agr02_01
+maximum stock,stock|Agr04_01,25.2,upper,86.0,0,True,
+capacity to activity,use|Agr04_01,1.0,capacity,35.0,0,True,stock|Agr04_01
+maximum stock,stock|Agr04_02,25.2,upper,86.0,0,True,
+capacity to activity,use|Agr04_02,1.0,capacity,35.0,0,True,stock|Agr04_02
+maximum stock,stock|IBM01_01,6.143,upper,86.0,0,True,
+capacity to activity,use|IBM01_01,1.0,capacity,35.0,0,True,stock|IBM01_01
+maximum stock,stock|IBM01_02,6.143,upper,86.0,0,True,
+capacity to activity,use|IBM01_02,1.0,capacity,35.0,0,True,stock|IBM01_02
+maximum stock,stock|IBM01_03,6.143,upper,86.0,0,True,
+capacity to activity,use|IBM01_03,1.0,capacity,35.0,0,True,stock|IBM01_03
+maximum stock,stock|IBM01_04,6.143,upper,86.0,0,True,
+capacity to activity,use|IBM01_04,1.0,capacity,35.0,0,True,stock|IBM01_04
+maximum stock,stock|IBM01_05,6.143,upper,86.0,0,True,
+capacity to activity,use|IBM01_05,1.0,capacity,35.0,0,True,stock|IBM01_05
+maximum stock,stock|IBM01_06,6.143,upper,86.0,1233,False,
+capacity to activity,use|IBM01_06,1.0,capacity,35.0,0,True,stock|IBM01_06
+maximum stock,stock|IBM01_07,6.143,upper,86.0,93,False,
+capacity to activity,use|IBM01_07,1.0,capacity,35.0,0,True,stock|IBM01_07
+maximum stock,stock|IBM01_08,6.143,upper,86.0,176,False,
+capacity to activity,use|IBM01_08,1.0,capacity,35.0,0,True,stock|IBM01_08
+maximum stock,stock|IBM01_09,6.143,upper,86.0,266,False,
+capacity to activity,use|IBM01_09,1.0,capacity,35.0,0,True,stock|IBM01_09
+maximum stock,stock|IBM01_10,6.143,upper,86.0,269,False,
+capacity to activity,use|IBM01_10,1.0,capacity,35.0,0,True,stock|IBM01_10
+maximum stock,stock|IBM01_11,6.143,upper,86.0,0,True,
+capacity to activity,use|IBM01_11,1.0,capacity,35.0,0,True,stock|IBM01_11
+maximum stock,stock|IBM01_12,6.143,upper,86.0,0,True,
+capacity to activity,use|IBM01_12,1.0,capacity,35.0,0,True,stock|IBM01_12
+maximum stock,stock|IBM01_13,6.143,upper,86.0,0,True,
+capacity to activity,use|IBM01_13,1.0,capacity,35.0,0,True,stock|IBM01_13
+maximum stock,stock|IBM01_15,6.143,upper,86.0,0,True,
+capacity to activity,use|IBM01_15,1.0,capacity,35.0,0,True,stock|IBM01_15
+maximum stock,stock|IBM01_16,6.143,upper,86.0,0,True,
+capacity to activity,use|IBM01_16,1.0,capacity,35.0,0,True,stock|IBM01_16
+maximum stock,stock|IBM01_17,6.143,upper,86.0,0,True,
+capacity to activity,use|IBM01_17,1.0,capacity,35.0,0,True,stock|IBM01_17
+maximum stock,stock|IFE01_01,2.16,upper,86.0,0,True,
+capacity to activity,use|IFE01_01,1.0,capacity,35.0,0,True,stock|IFE01_01
+maximum stock,stock|IFE02_02,1.666,upper,86.0,0,True,
+capacity to activity,use|IFE02_02,1.0,capacity,35.0,0,True,stock|IFE02_02
+maximum stock,stock|IFE03_01,1.2,upper,86.0,0,True,
+capacity to activity,use|IFE03_01,1.0,capacity,35.0,0,True,stock|IFE03_01
+maximum stock,stock|ICH01_01,4.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_01,1.0,capacity,35.0,0,True,stock|ICH01_01
+maximum stock,stock|ICH01_02,4.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_02,1.0,capacity,35.0,0,True,stock|ICH01_02
+maximum stock,stock|ICH01_03,4.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_03,1.0,capacity,35.0,0,True,stock|ICH01_03
+maximum stock,stock|ICH01_04,4.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_04,1.0,capacity,35.0,0,True,stock|ICH01_04
+maximum stock,stock|ICH01_05,4.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_05,1.0,capacity,35.0,0,True,stock|ICH01_05
+maximum stock,stock|ICH01_06,4.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_06,1.0,capacity,35.0,0,True,stock|ICH01_06
+maximum stock,stock|ICH01_07,4.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_07,1.0,capacity,35.0,0,True,stock|ICH01_07
+capacity to activity,use|ICH01_08,1.0,capacity,35.0,0,True,stock|ICH01_08
+capacity to activity,use|ICH01_09,1.0,capacity,35.0,0,True,stock|ICH01_09
+capacity to activity,use|ICH01_10,1.0,capacity,35.0,0,True,stock|ICH01_10
+maximum stock,stock|ICH01_11,4.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_11,1.0,capacity,35.0,0,True,stock|ICH01_11
+maximum stock,stock|ICH01_12,4.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_12,1.0,capacity,35.0,0,True,stock|ICH01_12
+maximum stock,stock|ICH01_13,0.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_13,1.0,capacity,35.0,0,True,stock|ICH01_13
+maximum stock,stock|ICH01_14,1.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_14,1.0,capacity,35.0,0,True,stock|ICH01_14
+maximum stock,stock|ICH01_15,0.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_15,1.0,capacity,35.0,0,True,stock|ICH01_15
+maximum stock,stock|ICH01_16,0.1,upper,86.0,0,True,
+capacity to activity,use|ICH01_16,1.0,capacity,35.0,0,True,stock|ICH01_16
+maximum stock,stock|ICH01_17,0.374,upper,86.0,2000,False,
+capacity to activity,use|ICH01_17,1.0,capacity,35.0,0,True,stock|ICH01_17
+maximum stock,stock|ICH01_29,4.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_29,1.0,capacity,35.0,0,True,stock|ICH01_29
+maximum stock,stock|ICH01_30,4.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_30,1.0,capacity,35.0,0,True,stock|ICH01_30
+maximum stock,stock|ICH01_37,5.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_37,1.0,capacity,35.0,0,True,stock|ICH01_37
+maximum stock,stock|ICH01_38,5.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_38,1.0,capacity,35.0,0,True,stock|ICH01_38
+maximum stock,stock|ICH01_39,6.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_39,1.0,capacity,35.0,0,True,stock|ICH01_39
+maximum stock,stock|ICH01_40,4.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_40,1.0,capacity,35.0,0,True,stock|ICH01_40
+maximum stock,stock|ICH01_41,1.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_41,1.0,capacity,35.0,0,True,stock|ICH01_41
+maximum stock,stock|ICH01_42,4.0,upper,86.0,0,True,
+capacity to activity,use|ICH01_42,1.0,capacity,35.0,0,True,stock|ICH01_42
+maximum stock,stock|ICL01_01,5.0,upper,86.0,0,True,
+capacity to activity,use|ICL01_01,1.0,capacity,35.0,0,True,stock|ICL01_01
+maximum stock,stock|IOC01_01,1.0,upper,86.0,0,True,
+capacity to activity,use|IOC01_01,1.0,capacity,35.0,0,True,stock|IOC01_01
+maximum stock,stock|IOC01_02,1.0,upper,86.0,1846,False,
+capacity to activity,use|IOC01_02,1.0,capacity,35.0,0,True,stock|IOC01_02
+maximum stock,stock|IOC01_03,1.0,upper,86.0,0,True,
+capacity to activity,use|IOC01_03,1.0,capacity,35.0,0,True,stock|IOC01_03
+maximum stock,stock|IGS01_01,1.03,upper,86.0,0,True,
+capacity to activity,use|IGS01_01,1.0,capacity,35.0,0,True,stock|IGS01_01
+maximum stock,stock|IGS01_02,1.03,upper,86.0,0,True,
+capacity to activity,use|IGS01_02,1.0,capacity,35.0,0,True,stock|IGS01_02
+maximum stock,stock|IGS01_03,1.03,upper,86.0,0,True,
+capacity to activity,use|IGS01_03,1.0,capacity,35.0,0,True,stock|IGS01_03
+maximum stock,stock|ICS01_01,2.612,upper,86.0,0,True,
+capacity to activity,use|ICS01_01,1.0,capacity,35.0,0,True,stock|ICS01_01
+maximum stock,stock|ICS01_02,2.612,upper,86.0,0,True,
+capacity to activity,use|ICS01_02,1.0,capacity,35.0,0,True,stock|ICS01_02
+maximum stock,stock|IPP01_01,0.87,upper,86.0,0,True,
+capacity to activity,use|IPP01_01,1.0,capacity,35.0,0,True,stock|IPP01_01
+maximum stock,stock|IPP01_02,0.29,upper,86.0,0,True,
+capacity to activity,use|IPP01_02,1.0,capacity,35.0,0,True,stock|IPP01_02
+maximum stock,stock|IPP01_03,0.87,upper,86.0,0,True,
+capacity to activity,use|IPP01_03,1.0,capacity,35.0,0,True,stock|IPP01_03
+maximum stock,stock|IPP01_04,1.7,upper,86.0,0,True,
+capacity to activity,use|IPP01_04,1.0,capacity,35.0,0,True,stock|IPP01_04
+maximum stock,stock|IPP01_05,1.7,upper,86.0,0,True,
+capacity to activity,use|IPP01_05,1.0,capacity,35.0,0,True,stock|IPP01_05
+maximum stock,stock|IFD01_01,1.0,upper,86.0,0,True,
+capacity to activity,use|IFD01_01,1.0,capacity,35.0,0,True,stock|IFD01_01
+maximum stock,stock|IFD01_02,1.0,upper,86.0,0,True,
+capacity to activity,use|IFD01_02,1.0,capacity,35.0,0,True,stock|IFD01_02
+maximum stock,stock|IOE01_01,1.0,upper,86.0,0,True,
+capacity to activity,use|IOE01_01,1.0,capacity,35.0,0,True,stock|IOE01_01
+maximum stock,stock|IOE01_02,1.0,upper,86.0,0,True,
+capacity to activity,use|IOE01_02,1.0,capacity,35.0,0,True,stock|IOE01_02
+maximum stock,stock|ION01_01,1.0,upper,86.0,0,True,
+capacity to activity,use|ION01_01,1.0,capacity,35.0,0,True,stock|ION01_01
+maximum stock,stock|ION01_02,1.0,upper,86.0,0,True,
+capacity to activity,use|ION01_02,1.0,capacity,35.0,0,True,stock|ION01_02
+maximum stock,stock|ION01_03,1.0,upper,86.0,0,True,
+capacity to activity,use|ION01_03,1.0,capacity,35.0,0,True,stock|ION01_03
+maximum stock,stock|ICR01_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|ICR01_01,1.0,capacity,35.0,0,True,stock|ICR01_01
+maximum stock,stock|IMM01_01,25.4,upper,86.0,0,True,
+capacity to activity,use|IMM01_01,1.0,capacity,35.0,0,True,stock|IMM01_01
+maximum stock,stock|IMM01_02,25.4,upper,86.0,0,True,
+capacity to activity,use|IMM01_02,1.0,capacity,35.0,0,True,stock|IMM01_02
+maximum stock,stock|IMM01_03,25.4,upper,86.0,0,True,
+capacity to activity,use|IMM01_03,1.0,capacity,35.0,0,True,stock|IMM01_03
+maximum stock,stock|TRD01_02,1.64,upper,86.0,0,True,
+capacity to activity,use|TRD01_02,2.5,capacity,35.0,0,True,stock|TRD01_02
+maximum stock,stock|TRC01_02,9.98,upper,86.0,0,True,
+capacity to activity,use|TRC01_02,11.1,capacity,35.0,0,True,stock|TRC01_02
+maximum stock,stock|TRC01_03,9.98,upper,86.0,0,True,
+capacity to activity,use|TRC01_03,11.1,capacity,35.0,0,True,stock|TRC01_03
+maximum stock,stock|TRC01_04,9.98,upper,86.0,0,True,
+capacity to activity,use|TRC01_04,11.1,capacity,35.0,0,True,stock|TRC01_04
+maximum stock,stock|TRC01_08,9.98,upper,86.0,3349,False,
+capacity to activity,use|TRC01_08,11.1,capacity,35.0,0,True,stock|TRC01_08
+maximum stock,stock|TRC01_09,9.98,upper,86.0,0,True,
+capacity to activity,use|TRC01_09,11.1,capacity,35.0,0,True,stock|TRC01_09
+maximum stock,stock|TRC01_10,9.98,upper,86.0,0,True,
+capacity to activity,use|TRC01_10,11.1,capacity,35.0,0,True,stock|TRC01_10
+maximum stock,stock|TRC01_11,9.98,upper,86.0,0,True,
+capacity to activity,use|TRC01_11,11.1,capacity,35.0,0,True,stock|TRC01_11
+maximum stock,stock|TRL01_02,0.99,upper,86.0,0,True,
+capacity to activity,use|TRL01_02,20.8,capacity,35.0,0,True,stock|TRL01_02
+maximum stock,stock|TRL01_03,0.99,upper,86.0,0,True,
+capacity to activity,use|TRL01_03,20.8,capacity,35.0,0,True,stock|TRL01_03
+maximum stock,stock|TRL01_04,0.99,upper,86.0,0,True,
+capacity to activity,use|TRL01_04,20.8,capacity,35.0,0,True,stock|TRL01_04
+maximum stock,stock|TRL01_06,0.99,upper,86.0,0,True,
+capacity to activity,use|TRL01_06,20.8,capacity,35.0,0,True,stock|TRL01_06
+maximum stock,stock|TRL01_07,0.99,upper,86.0,0,True,
+capacity to activity,use|TRL01_07,20.8,capacity,35.0,0,True,stock|TRL01_07
+maximum stock,stock|TRL01_08,0.99,upper,86.0,0,True,
+capacity to activity,use|TRL01_08,20.8,capacity,35.0,0,True,stock|TRL01_08
+maximum stock,stock|TRH01_02,143.0,upper,86.0,0,True,
+capacity to activity,use|TRH01_02,0.0575,capacity,35.0,0,True,stock|TRH01_02
+maximum stock,stock|TRH01_03,143.0,upper,86.0,0,True,
+capacity to activity,use|TRH01_03,0.0575,capacity,35.0,0,True,stock|TRH01_03
+maximum stock,stock|TRH01_04,143.0,upper,86.0,0,True,
+capacity to activity,use|TRH01_04,0.0575,capacity,35.0,0,True,stock|TRH01_04
+maximum stock,stock|TRH01_05,143.0,upper,86.0,0,True,
+capacity to activity,use|TRH01_05,0.0575,capacity,35.0,0,True,stock|TRH01_05
+maximum stock,stock|TRH01_06,143.0,upper,86.0,0,True,
+capacity to activity,use|TRH01_06,0.0575,capacity,35.0,0,True,stock|TRH01_06
+maximum stock,stock|TRH01_07,143.0,upper,86.0,0,True,
+capacity to activity,use|TRH01_07,0.0575,capacity,35.0,0,True,stock|TRH01_07
+maximum stock,stock|TRH01_08,143.0,upper,86.0,0,True,
+capacity to activity,use|TRH01_08,0.0575,capacity,35.0,0,True,stock|TRH01_08
+maximum stock,stock|TRB01_01,8.67,upper,86.0,0,True,
+capacity to activity,use|TRB01_01,61.0,capacity,35.0,0,True,stock|TRB01_01
+maximum stock,stock|TRB01_02,8.67,upper,86.0,0,True,
+capacity to activity,use|TRB01_02,61.0,capacity,35.0,0,True,stock|TRB01_02
+maximum stock,stock|TRB01_03,8.67,upper,86.0,0,True,
+capacity to activity,use|TRB01_03,61.0,capacity,35.0,0,True,stock|TRB01_03
+maximum stock,stock|TRB01_04,8.67,upper,86.0,0,True,
+capacity to activity,use|TRB01_04,61.0,capacity,35.0,0,True,stock|TRB01_04
+maximum stock,stock|TRB01_06,8.67,upper,86.0,0,True,
+capacity to activity,use|TRB01_06,61.0,capacity,35.0,0,True,stock|TRB01_06
+maximum stock,stock|TRB01_07,8.67,upper,86.0,0,True,
+capacity to activity,use|TRB01_07,61.0,capacity,35.0,0,True,stock|TRB01_07
+maximum stock,stock|TRR01_01,200.0,upper,86.0,0,True,
+capacity to activity,use|TRR01_01,0.2426,capacity,35.0,0,True,stock|TRR01_01
+maximum stock,stock|TRR01_02,755.24,upper,86.0,0,True,
+capacity to activity,use|TRR01_02,0.2426,capacity,35.0,0,True,stock|TRR01_02
+maximum stock,stock|TNI01_01,300.90999999999997,upper,86.0,0,True,
+capacity to activity,use|TNI01_01,0.197,capacity,35.0,0,True,stock|TNI01_01
+maximum stock,stock|TNI01_02,300.90999999999997,upper,86.0,0,True,
+capacity to activity,use|TNI01_02,0.197,capacity,35.0,0,True,stock|TNI01_02
+maximum stock,stock|TNI01_03,300.90999999999997,upper,86.0,0,True,
+capacity to activity,use|TNI01_03,0.197,capacity,35.0,0,True,stock|TNI01_03
+maximum stock,stock|TNI01_04,300.90999999999997,upper,86.0,0,True,
+capacity to activity,use|TNI01_04,0.197,capacity,35.0,0,True,stock|TNI01_04
+maximum stock,stock|TNI01_05,300.90999999999997,upper,86.0,0,True,
+capacity to activity,use|TNI01_05,0.197,capacity,35.0,0,True,stock|TNI01_05
+maximum stock,stock|TNI01_06,210.63699999999997,upper,86.0,0,True,
+capacity to activity,use|TNI01_06,0.197,capacity,35.0,0,True,stock|TNI01_06
+maximum stock,stock|TNI01_07,300.90999999999997,upper,86.0,0,True,
+capacity to activity,use|TNI01_07,0.197,capacity,35.0,0,True,stock|TNI01_07
+maximum stock,stock|TOT01_01,0.44,upper,86.0,0,True,
+capacity to activity,use|TOT01_01,1.0,capacity,35.0,0,True,stock|TOT01_01
+maximum stock,stock|TOT01_02,0.35200000000000004,upper,86.0,0,True,
+capacity to activity,use|TOT01_02,1.0,capacity,35.0,0,True,stock|TOT01_02
+maximum stock,stock|TOT01_03,1000.0,upper,86.0,0,True,
+capacity to activity,use|TOT01_03,1.0,capacity,35.0,0,True,stock|TOT01_03
+maximum stock,stock|TNB01_01,567.02,upper,86.0,0,True,
+capacity to activity,use|TNB01_01,0.194,capacity,35.0,0,True,stock|TNB01_01
+maximum stock,stock|TNB01_02,567.02,upper,86.0,0,True,
+capacity to activity,use|TNB01_02,0.194,capacity,35.0,0,True,stock|TNB01_02
+maximum stock,stock|TNB01_03,567.02,upper,86.0,0,True,
+capacity to activity,use|TNB01_03,0.194,capacity,35.0,0,True,stock|TNB01_03
+maximum stock,stock|TNB01_04,567.02,upper,86.0,0,True,
+capacity to activity,use|TNB01_04,0.194,capacity,35.0,0,True,stock|TNB01_04
+maximum stock,stock|TNB01_05,567.02,upper,86.0,0,True,
+capacity to activity,use|TNB01_05,0.194,capacity,35.0,0,True,stock|TNB01_05
+maximum stock,stock|TNB01_06,340.212,upper,86.0,0,True,
+capacity to activity,use|TNB01_06,0.194,capacity,35.0,0,True,stock|TNB01_06
+maximum stock,stock|TNB01_07,1000.0,upper,86.0,0,True,
+capacity to activity,use|TNB01_07,0.194,capacity,35.0,0,True,stock|TNB01_07
+maximum stock,stock|TNB01_08,1000.0,upper,86.0,0,True,
+capacity to activity,use|TNB01_08,0.194,capacity,35.0,0,True,stock|TNB01_08
+maximum stock,stock|TNB01_09,1000.0,upper,86.0,0,True,
+maximum use,use|TNB01_09,0.0,upper,100.0,0,True,
+capacity to activity,use|TNB01_09,1.0,capacity,35.0,0,True,stock|TNB01_09
+maximum stock,stock|TNB01_10,1000.0,upper,86.0,0,True,
+maximum use,use|TNB01_10,0.0,upper,100.0,0,True,
+capacity to activity,use|TNB01_10,1.0,capacity,35.0,0,True,stock|TNB01_10
+maximum stock,stock|TAI01_01,1006.95,upper,86.0,0,True,
+capacity to activity,use|TAI01_01,0.576,capacity,35.0,0,True,stock|TAI01_01
+maximum stock,stock|TAI01_02,1006.95,upper,86.0,0,True,
+capacity to activity,use|TAI01_02,0.576,capacity,35.0,0,True,stock|TAI01_02
+maximum stock,stock|TAI01_03,1006.95,upper,86.0,0,True,
+capacity to activity,use|TAI01_03,0.576,capacity,35.0,0,True,stock|TAI01_03
+maximum stock,stock|TAI01_05,1006.95,upper,86.0,0,True,
+capacity to activity,use|TAI01_05,0.576,capacity,35.0,0,True,stock|TAI01_05
+maximum stock,stock|TAI01_06,1000.0,upper,86.0,0,True,
+capacity to activity,use|TAI01_06,1.0,capacity,35.0,0,True,stock|TAI01_06
+maximum stock,stock|TAI01_07,1000.0,upper,86.0,0,True,
+capacity to activity,use|TAI01_07,1.0,capacity,35.0,0,True,stock|TAI01_07
+maximum stock,stock|neE01_01,0.31,upper,86.0,0,True,
+capacity to activity,use|neE01_01,1.0,capacity,35.0,0,True,stock|neE01_01
+maximum stock,stock|neE01_02,0.321,upper,86.0,0,True,
+capacity to activity,use|neE01_02,1.0,capacity,35.0,0,True,stock|neE01_02
+maximum stock,stock|neE01_03,0.166,upper,86.0,0,True,
+capacity to activity,use|neE01_03,1.0,capacity,35.0,0,True,stock|neE01_03
+maximum stock,stock|neE01_04,6.11,upper,86.0,2988,False,
+capacity to activity,use|neE01_04,1.0,capacity,35.0,0,True,stock|neE01_04
+maximum stock,stock|neE01_05,2.58,upper,86.0,3651,False,
+capacity to activity,use|neE01_05,1.0,capacity,35.0,0,True,stock|neE01_05
+maximum stock,stock|neE01_06,0.602,upper,86.0,0,True,
+capacity to activity,use|neE01_06,1.0,capacity,35.0,0,True,stock|neE01_06
+maximum stock,stock|neE01_07,0.696,upper,86.0,0,True,
+capacity to activity,use|neE01_07,1.0,capacity,35.0,0,True,stock|neE01_07
+maximum stock,stock|neE01_08,1.35,upper,86.0,0,True,
+capacity to activity,use|neE01_08,1.0,capacity,35.0,0,True,stock|neE01_08
+maximum stock,stock|neE01_09,0.359,upper,86.0,0,True,
+capacity to activity,use|neE01_09,1.0,capacity,35.0,0,True,stock|neE01_09
+maximum stock,stock|neE01_10,0.541,upper,86.0,0,True,
+capacity to activity,use|neE01_10,1.0,capacity,35.0,0,True,stock|neE01_10
+maximum stock,stock|neE01_11,0.011,upper,86.0,0,True,
+capacity to activity,use|neE01_11,1.0,capacity,35.0,0,True,stock|neE01_11
+maximum stock,stock|neE01_12,0.084,upper,86.0,0,True,
+capacity to activity,use|neE01_12,1.0,capacity,35.0,0,True,stock|neE01_12
+maximum stock,stock|neE01_13,0.0,upper,86.0,0,True,
+capacity to activity,use|neE01_13,1.0,capacity,35.0,0,True,stock|neE01_13
+maximum stock,stock|neE01_14,2.66,upper,86.0,0,True,
+capacity to activity,use|neE01_14,1.0,capacity,35.0,0,True,stock|neE01_14
+minimum stock,stock|PEU01_01,6075.0,lower,79.0,0,True,
+maximum stock,stock|PEU01_01,6075.0,upper,86.0,0,True,
+capacity to activity,use|PEU01_01,1.0,capacity,35.0,0,True,stock|PEU01_01
+maximum stock,stock|PEU01_02,500.0,upper,86.0,0,True,
+capacity to activity,use|PEU01_02,31.536,capacity,35.0,0,True,stock|PEU01_02
+maximum stock,stock|PEU01_03,20.0,upper,86.0,0,True,
+maximum use,use|PEU01_03,80.0,upper,100.0,263,False,
+capacity to activity,use|PEU01_03,31.536,capacity,35.0,0,True,stock|PEU01_03
+maximum stock,stock|PNL01_01,0.0,upper,86.0,0,True,
+capacity to activity,use|PNL01_01,29.0,capacity,35.0,0,True,stock|PNL01_01
+maximum stock,stock|PNL01_02,0.0,upper,86.0,0,True,
+capacity to activity,use|PNL01_02,29.0,capacity,35.0,0,True,stock|PNL01_02
+maximum stock,stock|PNL01_03,30.0,upper,86.0,0,True,
+capacity to activity,use|PNL01_03,29.0,capacity,35.0,0,True,stock|PNL01_03
+maximum stock,stock|PNL01_04,30.0,upper,86.0,0,True,
+capacity to activity,use|PNL01_04,28.0,capacity,35.0,0,True,stock|PNL01_04
+maximum stock,stock|PNL01_05,5.0,upper,86.0,0,True,
+capacity to activity,use|PNL01_05,29.0,capacity,35.0,0,True,stock|PNL01_05
+maximum stock,stock|PNL01_06,2.0,upper,86.0,0,True,
+capacity to activity,use|PNL01_06,29.0,capacity,35.0,0,True,stock|PNL01_06
+maximum stock,stock|PNL01_07,10.0,upper,86.0,0,True,
+capacity to activity,use|PNL01_07,29.0,capacity,35.0,0,True,stock|PNL01_07
+maximum stock,stock|PNL01_08,30.0,upper,86.0,0,True,
+capacity to activity,use|PNL01_08,29.0,capacity,35.0,0,True,stock|PNL01_08
+maximum stock,stock|PNL01_09,0.0,upper,86.0,0,True,
+capacity to activity,use|PNL01_09,28.4,capacity,35.0,0,True,stock|PNL01_09
+maximum stock,stock|PNL01_10,6.0,upper,86.0,0,True,
+capacity to activity,use|PNL01_10,28.4,capacity,35.0,0,True,stock|PNL01_10
+maximum stock,stock|PNL01_11,2.0,upper,86.0,1299,False,
+capacity to activity,use|PNL01_11,28.4,capacity,35.0,0,True,stock|PNL01_11
+maximum stock,stock|PNL01_12,5.0,upper,86.0,0,True,
+capacity to activity,use|PNL01_12,30.0,capacity,35.0,0,True,stock|PNL01_12
+maximum stock,stock|PNL01_13,5.0,upper,86.0,0,True,
+capacity to activity,use|PNL01_13,30.0,capacity,35.0,0,True,stock|PNL01_13
+maximum stock,stock|PNL01_14,7.82,upper,86.0,0,True,
+capacity to activity,use|PNL01_14,6.2,capacity,35.0,0,True,stock|PNL01_14
+maximum stock,stock|PNL01_15,40.0,upper,86.0,2742,False,
+capacity to activity,use|PNL01_15,16.5,capacity,35.0,0,True,stock|PNL01_15
+maximum stock,stock|PNL01_16,13.39,upper,86.0,5372,False,
+capacity to activity,use|PNL01_16,3.3,capacity,35.0,0,True,stock|PNL01_16
+maximum stock,stock|PNL01_17,89.61,upper,86.0,4428,False,
+capacity to activity,use|PNL01_17,3.3,capacity,35.0,0,True,stock|PNL01_17
+maximum stock,stock|PNL01_18,0.04,upper,86.0,0,True,
+capacity to activity,use|PNL01_18,9.1,capacity,35.0,0,True,stock|PNL01_18
+minimum stock,stock|PNL_UD,30.0,lower,79.0,0,True,
+maximum stock,stock|PNL_UD,30.0,upper,86.0,0,True,
+capacity to activity,use|PNL_UD,31.536,capacity,35.0,0,True,stock|PNL_UD
+maximum stock,stock|PNL03_01,30.0,upper,86.0,0,True,
+capacity to activity,use|PNL03_01,31.536,capacity,35.0,0,True,stock|PNL03_01
+maximum stock,stock|PNL03_02,30.0,upper,86.0,0,True,
+capacity to activity,use|PNL03_02,31.536,capacity,35.0,0,True,stock|PNL03_02
+maximum stock,stock|PNL03_03,30.0,upper,86.0,0,True,
+capacity to activity,use|PNL03_03,31.536,capacity,35.0,0,True,stock|PNL03_03
+maximum stock,stock|PNL03_04,30.0,upper,86.0,0,True,
+capacity to activity,use|PNL03_04,31.536,capacity,35.0,0,True,stock|PNL03_04
+maximum stock,stock|PNL04_01,20.0,upper,86.0,0,True,
+maximum use,use|PNL04_01,80.0,upper,100.0,94,False,
+capacity to activity,use|PNL04_01,31.536,capacity,35.0,0,True,stock|PNL04_01
+maximum stock,stock|PNL05_01,100.0,upper,86.0,0,True,
+capacity to activity,use|PNL05_01,31.536,capacity,35.0,0,True,stock|PNL05_01
+maximum stock,stock|PNL06_01,100.0,upper,86.0,0,True,
+capacity to activity,use|PNL06_01,31.536,capacity,35.0,0,True,stock|PNL06_01
+maximum stock,stock|LTR01_01,100.0,upper,86.0,0,True,
+capacity to activity,use|LTR01_01,5.4,capacity,35.0,0,True,stock|LTR01_01
+maximum stock,stock|LTR01_02,100.0,upper,86.0,0,True,
+capacity to activity,use|LTR01_02,5.4,capacity,35.0,0,True,stock|LTR01_02
+maximum stock,stock|LTR01_03,100.0,upper,86.0,0,True,
+capacity to activity,use|LTR01_03,5.4,capacity,35.0,0,True,stock|LTR01_03
+maximum stock,stock|LTR01_04,100.0,upper,86.0,0,True,
+capacity to activity,use|LTR01_04,5.4,capacity,35.0,0,True,stock|LTR01_04
+maximum stock,stock|LTR01_05,100.0,upper,86.0,0,True,
+capacity to activity,use|LTR01_05,5.4,capacity,35.0,0,True,stock|LTR01_05
+maximum stock,stock|LTR01_06,100.0,upper,86.0,0,True,
+capacity to activity,use|LTR01_06,5.4,capacity,35.0,0,True,stock|LTR01_06
+maximum stock,stock|LTR02_01,100.0,upper,86.0,0,True,
+capacity to activity,use|LTR02_01,5.4,capacity,35.0,0,True,stock|LTR02_01
+maximum stock,stock|LTR02_02,100.0,upper,86.0,0,True,
+capacity to activity,use|LTR02_02,5.4,capacity,35.0,0,True,stock|LTR02_02
+maximum stock,stock|LTR02_03,100.0,upper,86.0,0,True,
+capacity to activity,use|LTR02_03,5.4,capacity,35.0,0,True,stock|LTR02_03
+maximum stock,stock|LTR02_04,100.0,upper,86.0,0,True,
+capacity to activity,use|LTR02_04,5.4,capacity,35.0,0,True,stock|LTR02_04
+maximum stock,stock|LTR02_05,100.0,upper,86.0,0,True,
+capacity to activity,use|LTR02_05,5.4,capacity,35.0,0,True,stock|LTR02_05
+maximum stock,stock|LTS01_01,23.0,upper,86.0,0,True,
+capacity to activity,use|LTS01_01,5.4,capacity,35.0,0,True,stock|LTS01_01
+maximum stock,stock|LTS01_03,100.0,upper,86.0,0,True,
+capacity to activity,use|LTS01_03,5.4,capacity,35.0,0,True,stock|LTS01_03
+maximum stock,stock|LTS01_04,100.0,upper,86.0,0,True,
+capacity to activity,use|LTS01_04,5.4,capacity,35.0,0,True,stock|LTS01_04
+maximum stock,stock|LTS01_05,100.0,upper,86.0,0,True,
+capacity to activity,use|LTS01_05,5.4,capacity,35.0,0,True,stock|LTS01_05
+maximum stock,stock|LTS01_06,100.0,upper,86.0,0,True,
+capacity to activity,use|LTS01_06,5.4,capacity,35.0,0,True,stock|LTS01_06
+maximum stock,stock|LTS01_07,100.0,upper,86.0,0,True,
+capacity to activity,use|LTS01_07,5.4,capacity,35.0,0,True,stock|LTS01_07
+maximum stock,stock|LTS01_08,100.0,upper,86.0,0,True,
+capacity to activity,use|LTS01_08,5.4,capacity,35.0,0,True,stock|LTS01_08
+maximum stock,stock|LTS01_09,100.0,upper,86.0,0,True,
+capacity to activity,use|LTS01_09,5.4,capacity,35.0,0,True,stock|LTS01_09
+maximum stock,stock|LTS01_10,100.0,upper,86.0,0,True,
+capacity to activity,use|LTS01_10,5.4,capacity,35.0,0,True,stock|LTS01_10
+maximum stock,stock|LTN01_01,100.0,upper,86.0,0,True,
+capacity to activity,use|LTN01_01,31.536,capacity,35.0,0,True,stock|LTN01_01
+maximum stock,stock|LTN01_02,100.0,upper,86.0,0,True,
+capacity to activity,use|LTN01_02,31.536,capacity,35.0,0,True,stock|LTN01_02
+maximum stock,stock|LTN01_03,100.0,upper,86.0,0,True,
+capacity to activity,use|LTN01_03,31.536,capacity,35.0,0,True,stock|LTN01_03
+maximum stock,stock|LTN01_04,100.0,upper,86.0,0,True,
+capacity to activity,use|LTN01_04,31.536,capacity,35.0,0,True,stock|LTN01_04
+maximum stock,stock|LTN01_05,100.0,upper,86.0,0,True,
+capacity to activity,use|LTN01_05,31.536,capacity,35.0,0,True,stock|LTN01_05
+maximum stock,stock|LTN01_06,100.0,upper,86.0,0,True,
+capacity to activity,use|LTN01_06,1.0,capacity,35.0,0,True,stock|LTN01_06
+maximum stock,stock|LTN01_07,100.0,upper,86.0,0,True,
+capacity to activity,use|LTN01_07,31.536,capacity,35.0,0,True,stock|LTN01_07
+maximum stock,stock|LTN01_08,100.0,upper,86.0,0,True,
+capacity to activity,use|LTN01_08,5.4,capacity,35.0,0,True,stock|LTN01_08
+maximum stock,stock|Agr05_01,3.0,upper,86.0,0,True,
+capacity to activity,use|Agr05_01,31.536,capacity,35.0,0,True,stock|Agr05_01
+maximum stock,stock|Agr05_02,3.0,upper,86.0,0,True,
+capacity to activity,use|Agr05_02,31.536,capacity,35.0,0,True,stock|Agr05_02
+maximum stock,stock|Agr05_03,3.0,upper,86.0,0,True,
+capacity to activity,use|Agr05_03,31.536,capacity,35.0,0,True,stock|Agr05_03
+maximum stock,stock|Agr05_04,3.0,upper,86.0,0,True,
+capacity to activity,use|Agr05_04,31.536,capacity,35.0,0,True,stock|Agr05_04
+maximum stock,stock|Agr05_05,3.0,upper,86.0,0,True,
+capacity to activity,use|Agr05_05,31.536,capacity,35.0,0,True,stock|Agr05_05
+maximum stock,stock|Agr05_06,3.0,upper,86.0,0,True,
+capacity to activity,use|Agr05_06,31.536,capacity,35.0,0,True,stock|Agr05_06
+maximum stock,stock|Agr05_07,100.0,upper,86.0,0,True,
+capacity to activity,use|Agr05_07,5.4,capacity,35.0,0,True,stock|Agr05_07
+maximum stock,stock|HTI01_01,10.0,upper,86.0,0,True,
+capacity to activity,use|HTI01_01,31.536,capacity,35.0,0,True,stock|HTI01_01
+maximum stock,stock|HTI01_02,10.0,upper,86.0,0,True,
+capacity to activity,use|HTI01_02,31.536,capacity,35.0,0,True,stock|HTI01_02
+maximum stock,stock|HTI01_03,10.0,upper,86.0,0,True,
+capacity to activity,use|HTI01_03,31.536,capacity,35.0,0,True,stock|HTI01_03
+maximum stock,stock|HTI01_04,10.0,upper,86.0,0,True,
+capacity to activity,use|HTI01_04,31.536,capacity,35.0,0,True,stock|HTI01_04
+maximum stock,stock|HTI01_07,10.0,upper,86.0,0,True,
+capacity to activity,use|HTI01_07,31.536,capacity,35.0,0,True,stock|HTI01_07
+maximum stock,stock|HTI01_08,3.0,upper,86.0,0,True,
+capacity to activity,use|HTI01_08,31.536,capacity,35.0,0,True,stock|HTI01_08
+maximum stock,stock|HTI01_09,10.0,upper,86.0,0,True,
+capacity to activity,use|HTI01_09,31.536,capacity,35.0,0,True,stock|HTI01_09
+maximum stock,stock|HTI01_10,10.0,upper,86.0,0,True,
+capacity to activity,use|HTI01_10,31.536,capacity,35.0,221,False,stock|HTI01_10
+maximum stock,stock|HTI01_13,0.15,upper,86.0,0,True,
+capacity to activity,use|HTI01_13,31.536,capacity,35.0,0,True,stock|HTI01_13
+maximum stock,stock|HTI01_14,10.0,upper,86.0,0,True,
+capacity to activity,use|HTI01_14,31.536,capacity,35.0,0,True,stock|HTI01_14
+maximum stock,stock|HTI01_15,10.0,upper,86.0,0,True,
+capacity to activity,use|HTI01_15,31.536,capacity,35.0,104,False,stock|HTI01_15
+maximum stock,stock|HTI01_16,100.0,upper,86.0,0,True,
+capacity to activity,use|HTI01_16,5.4,capacity,35.0,0,True,stock|HTI01_16
+maximum stock,stock|HTI01_17,10.0,upper,86.0,0,True,
+capacity to activity,use|HTI01_17,31.536,capacity,35.0,0,True,stock|HTI01_17
+capacity to activity,use|HTI01_18,28.4,capacity,35.0,0,True,stock|HTI01_18
+capacity to activity,use|HTI01_19,28.4,capacity,35.0,0,True,stock|HTI01_19
+maximum stock,stock|LTI01_01,0.5,upper,86.0,0,True,
+capacity to activity,use|LTI01_01,31.536,capacity,35.0,0,True,stock|LTI01_01
+maximum stock,stock|LTI01_02,10.0,upper,86.0,0,True,
+capacity to activity,use|LTI01_02,31.536,capacity,35.0,0,True,stock|LTI01_02
+maximum stock,stock|LTI01_03,10.0,upper,86.0,0,True,
+capacity to activity,use|LTI01_03,31.536,capacity,35.0,0,True,stock|LTI01_03
+maximum stock,stock|LTI01_04,10.0,upper,86.0,0,True,
+capacity to activity,use|LTI01_04,31.536,capacity,35.0,0,True,stock|LTI01_04
+maximum stock,stock|LTI01_05,10.0,upper,86.0,0,True,
+capacity to activity,use|LTI01_05,31.536,capacity,35.0,0,True,stock|LTI01_05
+maximum stock,stock|FHI01_01,30.0,upper,86.0,0,True,
+capacity to activity,use|FHI01_01,1.0,capacity,35.0,0,True,stock|FHI01_01
+maximum stock,stock|FHI01_02,30.0,upper,86.0,0,True,
+capacity to activity,use|FHI01_02,1.0,capacity,35.0,0,True,stock|FHI01_02
+maximum stock,stock|FHI01_03,30.0,upper,86.0,0,True,
+capacity to activity,use|FHI01_03,1.0,capacity,35.0,0,True,stock|FHI01_03
+maximum stock,stock|FHI01_04,30.0,upper,86.0,0,True,
+capacity to activity,use|FHI01_04,1.0,capacity,35.0,0,True,stock|FHI01_04
+maximum stock,stock|FHI01_05,30.0,upper,86.0,0,True,
+capacity to activity,use|FHI01_05,1.0,capacity,35.0,0,True,stock|FHI01_05
+maximum stock,stock|FHI01_06,30.0,upper,86.0,0,True,
+capacity to activity,use|FHI01_06,1.0,capacity,35.0,0,True,stock|FHI01_06
+maximum stock,stock|RFP01_01,300.0,upper,86.0,0,True,
+capacity to activity,use|RFP01_01,1.0,capacity,35.0,0,True,stock|RFP01_01
+maximum stock,stock|RFP02_01,100.0,upper,86.0,0,True,
+capacity to activity,use|RFP02_01,1.0,capacity,35.0,0,True,stock|RFP02_01
+maximum stock,stock|RFP03_01,450.0,upper,86.0,0,True,
+capacity to activity,use|RFP03_01,1.0,capacity,35.0,0,True,stock|RFP03_01
+maximum stock,stock|RFP03_02,500.0,upper,86.0,0,True,
+capacity to activity,use|RFP03_02,1.0,capacity,35.0,0,True,stock|RFP03_02
+maximum stock,stock|RFP03_03,550.0,upper,86.0,0,True,
+capacity to activity,use|RFP03_03,1.0,capacity,35.0,0,True,stock|RFP03_03
+maximum stock,stock|RFP03_04,550.0,upper,86.0,0,True,
+capacity to activity,use|RFP03_04,1.0,capacity,35.0,0,True,stock|RFP03_04
+maximum stock,stock|RFP03_05,20.0,upper,86.0,0,True,
+capacity to activity,use|RFP03_05,1.0,capacity,35.0,0,True,stock|RFP03_05
+maximum stock,stock|RFP03_06,20.0,upper,86.0,0,True,
+capacity to activity,use|RFP03_06,1.0,capacity,35.0,0,True,stock|RFP03_06
+maximum stock,stock|RFP03_13,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFP03_13,1.0,capacity,35.0,0,True,stock|RFP03_13
+maximum stock,stock|RFP04_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFP04_01,1.0,capacity,35.0,0,True,stock|RFP04_01
+maximum stock,stock|RFP05_01,2000.0,upper,86.0,0,True,
+capacity to activity,use|RFP05_01,1.0,capacity,35.0,0,True,stock|RFP05_01
+maximum stock,stock|RFP06_01,500.0,upper,86.0,0,True,
+capacity to activity,use|RFP06_01,1.0,capacity,35.0,0,True,stock|RFP06_01
+maximum stock,stock|RFB00_01,0.0,upper,86.0,0,True,
+capacity to activity,use|RFB00_01,1.0,capacity,35.0,0,True,stock|RFB00_01
+maximum stock,stock|RFB01_01,500.0,upper,86.0,0,True,
+capacity to activity,use|RFB01_01,1.0,capacity,35.0,0,True,stock|RFB01_01
+maximum stock,stock|RFB01_02,500.0,upper,86.0,0,True,
+capacity to activity,use|RFB01_02,1.0,capacity,35.0,0,True,stock|RFB01_02
+maximum stock,stock|RFB01_03,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFB01_03,1.0,capacity,35.0,0,True,stock|RFB01_03
+maximum stock,stock|RFB01_04,0.0,upper,86.0,0,True,
+capacity to activity,use|RFB01_04,1.0,capacity,35.0,0,True,stock|RFB01_04
+maximum stock,stock|RFB02_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFB02_01,1.0,capacity,35.0,0,True,stock|RFB02_01
+maximum stock,stock|RFB02_02,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFB02_02,1.0,capacity,35.0,0,True,stock|RFB02_02
+maximum stock,stock|RFB02_03,0.0,upper,86.0,0,True,
+capacity to activity,use|RFB02_03,1.0,capacity,35.0,0,True,stock|RFB02_03
+maximum stock,stock|RFB03_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFB03_01,1.0,capacity,35.0,0,True,stock|RFB03_01
+maximum stock,stock|RFB03_02,0.0,upper,86.0,0,True,
+capacity to activity,use|RFB03_02,1.0,capacity,35.0,0,True,stock|RFB03_02
+maximum stock,stock|RFB03_03,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFB03_03,1.0,capacity,35.0,0,True,stock|RFB03_03
+maximum stock,stock|RFB03_04,300.0,upper,86.0,0,True,
+capacity to activity,use|RFB03_04,1.0,capacity,35.0,0,True,stock|RFB03_04
+maximum stock,stock|RFS01_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFS01_01,1.0,capacity,35.0,0,True,stock|RFS01_01
+maximum stock,stock|RFS01_02,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFS01_02,1.0,capacity,35.0,0,True,stock|RFS01_02
+maximum stock,stock|RFS02_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFS02_01,1.0,capacity,35.0,0,True,stock|RFS02_01
+maximum stock,stock|RFS02_02,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFS02_02,1.0,capacity,35.0,0,True,stock|RFS02_02
+maximum stock,stock|RFS02_03,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFS02_03,1.0,capacity,35.0,0,True,stock|RFS02_03
+maximum stock,stock|RFS02_04,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFS02_04,1.0,capacity,35.0,0,True,stock|RFS02_04
+maximum stock,stock|RFS03_01,200.0,upper,86.0,0,True,
+capacity to activity,use|RFS03_01,1.0,capacity,35.0,0,True,stock|RFS03_01
+maximum stock,stock|RFS03_05,200.0,upper,86.0,0,True,
+capacity to activity,use|RFS03_05,1.0,capacity,35.0,0,True,stock|RFS03_05
+maximum stock,stock|RFS03_02,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFS03_02,1.0,capacity,35.0,0,True,stock|RFS03_02
+maximum stock,stock|RFS03_03,0.0,upper,86.0,0,True,
+capacity to activity,use|RFS03_03,1.0,capacity,35.0,0,True,stock|RFS03_03
+maximum stock,stock|RFS03_04,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFS03_04,1.0,capacity,35.0,0,True,stock|RFS03_04
+maximum stock,stock|RFS04_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFS04_01,1.0,capacity,35.0,0,True,stock|RFS04_01
+maximum stock,stock|RFS04_02,1000.0,upper,86.0,0,True,
+capacity to activity,use|RFS04_02,1.0,capacity,35.0,0,True,stock|RFS04_02
+maximum stock,stock|RFS04_03,0.0,upper,86.0,0,True,
+capacity to activity,use|RFS04_03,1.0,capacity,35.0,0,True,stock|RFS04_03
+capacity to activity,use|Gas01_01,1.314,capacity,35.0,0,True,stock|Gas01_01
+maximum stock,stock|Gas01_02,1000.0,upper,86.0,0,True,
+capacity to activity,use|Gas01_02,1.0,capacity,35.0,0,True,stock|Gas01_02
+maximum stock,stock|Gas01_03,1500.0,upper,86.0,0,True,
+capacity to activity,use|Gas01_03,1.0,capacity,35.0,0,True,stock|Gas01_03
+maximum stock,stock|Gas01_04,2000.0,upper,86.0,0,True,
+capacity to activity,use|Gas01_04,1.314,capacity,35.0,0,True,stock|Gas01_04
+maximum stock,stock|Gas02_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|Gas02_01,1.314,capacity,35.0,0,True,stock|Gas02_01
+maximum stock,stock|Gas02_02,1000.0,upper,86.0,0,True,
+capacity to activity,use|Gas02_02,1.314,capacity,35.0,0,True,stock|Gas02_02
+maximum stock,stock|Gas03_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|Gas03_01,31.536,capacity,35.0,0,True,stock|Gas03_01
+maximum stock,stock|Gas04_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|Gas04_01,1.0,capacity,35.0,0,True,stock|Gas04_01
+maximum stock,stock|Gas04_02,1000.0,upper,86.0,0,True,
+capacity to activity,use|Gas04_02,1.0,capacity,35.0,0,True,stock|Gas04_02
+maximum stock,stock|Gas04_03,1000.0,upper,86.0,0,True,
+capacity to activity,use|Gas04_03,1.0,capacity,35.0,0,True,stock|Gas04_03
+maximum stock,stock|Gas04_04,1000.0,upper,86.0,0,True,
+capacity to activity,use|Gas04_04,1.0,capacity,35.0,0,True,stock|Gas04_04
+maximum stock,stock|Gas05_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|Gas05_01,31.536,capacity,35.0,0,True,stock|Gas05_01
+maximum stock,stock|Gas06_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|Gas06_01,1.0,capacity,35.0,0,True,stock|Gas06_01
+maximum stock,stock|Hyd01_01,200.0,upper,86.0,0,True,
+capacity to activity,use|Hyd01_01,1.0,capacity,35.0,0,True,stock|Hyd01_01
+maximum stock,stock|Hyd01_02,200.0,upper,86.0,0,True,
+capacity to activity,use|Hyd01_02,1.0,capacity,35.0,0,True,stock|Hyd01_02
+capacity to activity,use|Hyd01_03,1.0,capacity,35.0,0,True,stock|Hyd01_03
+maximum stock,stock|Hyd01_04,1000.0,upper,86.0,0,True,
+capacity to activity,use|Hyd01_04,31.536,capacity,35.0,0,True,stock|Hyd01_04
+maximum stock,stock|Hyd01_05,1000.0,upper,86.0,0,True,
+capacity to activity,use|Hyd01_05,31.536,capacity,35.0,0,True,stock|Hyd01_05
+maximum stock,stock|Hyd01_06,1000.0,upper,86.0,0,True,
+capacity to activity,use|Hyd01_06,31.536,capacity,35.0,0,True,stock|Hyd01_06
+capacity to activity,use|Hyd01_07,1.0,capacity,35.0,0,True,stock|Hyd01_07
+maximum stock,stock|Hyd02_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|Hyd02_01,1.314,capacity,35.0,0,True,stock|Hyd02_01
+maximum stock,stock|Hyd02_02,1000.0,upper,86.0,0,True,
+capacity to activity,use|Hyd02_02,1.314,capacity,35.0,0,True,stock|Hyd02_02
+maximum stock,stock|Hyd03_01,50.0,upper,86.0,6952,False,
+capacity to activity,use|Hyd03_01,1.0,capacity,35.0,0,True,stock|Hyd03_01
+capacity to activity,use|Hyd03_02,1.0,capacity,35.0,0,True,stock|Hyd03_02
+maximum stock,stock|Hyd04_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|Hyd04_01,31.536,capacity,35.0,0,True,stock|Hyd04_01
+maximum stock,stock|Hyd04_02,1000.0,upper,86.0,0,True,
+capacity to activity,use|Hyd04_02,31.536,capacity,35.0,0,True,stock|Hyd04_02
+maximum stock,stock|Amm01_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|Amm01_01,1.0,capacity,35.0,0,True,stock|Amm01_01
+maximum stock,stock|Amm01_02,1000.0,upper,86.0,0,True,
+capacity to activity,use|Amm01_02,1.0,capacity,35.0,0,True,stock|Amm01_02
+capacity to activity,use|Amm01_03,1.0,capacity,35.0,0,True,stock|Amm01_03
+maximum stock,stock|Amm01_04,0.0,upper,86.0,0,True,
+capacity to activity,use|Amm01_04,1.0,capacity,35.0,0,True,stock|Amm01_04
+maximum stock,stock|Amm01_05,1000.0,upper,86.0,0,True,
+capacity to activity,use|Amm01_05,1.0,capacity,35.0,0,True,stock|Amm01_05
+capacity to activity,use|Amm01_06,1.0,capacity,35.0,0,True,stock|Amm01_06
+maximum stock,stock|Amm01_07,50.0,upper,86.0,7001,False,
+capacity to activity,use|Amm01_07,1.0,capacity,35.0,0,True,stock|Amm01_07
+maximum stock,stock|Amm01_08,1000.0,upper,86.0,0,True,
+capacity to activity,use|Amm01_08,1.0,capacity,35.0,0,True,stock|Amm01_08
+maximum stock,stock|Bio01_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|Bio01_01,1.0,capacity,35.0,0,True,stock|Bio01_01
+maximum stock,stock|Bio01_02,1000.0,upper,86.0,0,True,
+capacity to activity,use|Bio01_02,1.0,capacity,35.0,0,True,stock|Bio01_02
+maximum stock,stock|Bio01_03,1000.0,upper,86.0,0,True,
+capacity to activity,use|Bio01_03,1.0,capacity,35.0,0,True,stock|Bio01_03
+maximum stock,stock|EPF01_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|EPF01_01,1.0,capacity,35.0,0,True,stock|EPF01_01
+maximum stock,stock|EPF01_02,3000.0,upper,86.0,0,True,
+capacity to activity,use|EPF01_02,1.0,capacity,35.0,0,True,stock|EPF01_02
+maximum stock,stock|EPF01_04,100.0,upper,86.0,0,True,
+capacity to activity,use|EPF01_04,1.0,capacity,35.0,0,True,stock|EPF01_04
+maximum stock,stock|EPO01_01,500.0,upper,86.0,0,True,
+capacity to activity,use|EPO01_01,1.0,capacity,35.0,0,True,stock|EPO01_01
+maximum stock,stock|EPB01_01,19.8,upper,86.0,0,True,
+capacity to activity,use|EPB01_01,1.0,capacity,35.0,0,True,stock|EPB01_01
+maximum stock,stock|EPB01_02,558.0,upper,86.0,4893,False,
+capacity to activity,use|EPB01_02,1.0,capacity,35.0,0,True,stock|EPB01_02
+capacity to activity,use|EPB01_03,1.0,capacity,35.0,0,True,stock|EPB01_03
+maximum stock,stock|EPB01_04,17.1,upper,86.0,0,True,
+capacity to activity,use|EPB01_04,1.0,capacity,35.0,0,True,stock|EPB01_04
+maximum stock,stock|EPB01_05,6.2,upper,86.0,0,True,
+capacity to activity,use|EPB01_05,1.0,capacity,35.0,0,True,stock|EPB01_05
+maximum stock,stock|EPB01_06,0.5,upper,86.0,0,True,
+capacity to activity,use|EPB01_06,1.0,capacity,35.0,0,True,stock|EPB01_06
+maximum stock,stock|EPB01_07,48.8,upper,86.0,0,True,
+capacity to activity,use|EPB01_07,1.0,capacity,35.0,0,True,stock|EPB01_07
+maximum stock,stock|EPB01_08,14.4,upper,86.0,0,True,
+capacity to activity,use|EPB01_08,1.0,capacity,35.0,0,True,stock|EPB01_08
+capacity to activity,use|EPB01_09,1.0,capacity,35.0,0,True,stock|EPB01_09
+maximum stock,stock|EPB01_10,0.1,upper,86.0,0,True,
+capacity to activity,use|EPB01_10,1.0,capacity,35.0,0,True,stock|EPB01_10
+maximum stock,stock|EPB01_11,38.199999999999996,upper,86.0,0,True,
+capacity to activity,use|EPB01_11,1.0,capacity,35.0,0,True,stock|EPB01_11
+maximum stock,stock|EPR01_01,1000.0,upper,86.0,0,True,
+capacity to activity,use|EPR01_01,1.0,capacity,35.0,0,True,stock|EPR01_01
+maximum stock,stock|EPR01_02,1000.0,upper,86.0,0,True,
+capacity to activity,use|EPR01_02,1.0,capacity,35.0,0,True,stock|EPR01_02
+maximum stock,stock|EPR01_03,1000.0,upper,86.0,0,True,
+capacity to activity,use|EPR01_03,1.0,capacity,35.0,0,True,stock|EPR01_03
+maximum stock,stock|EPR01_04,200.0,upper,86.0,0,True,
+capacity to activity,use|EPR01_04,1.0,capacity,35.0,0,True,stock|EPR01_04
+maximum stock,stock|EPR01_05,500.0,upper,86.0,0,True,
+capacity to activity,use|EPR01_05,1.0,capacity,35.0,0,True,stock|EPR01_05
+maximum stock,stock|EPM01_01,500.0,upper,86.0,0,True,
+capacity to activity,use|EPM01_01,1.0,capacity,35.0,0,True,stock|EPM01_01
+maximum stock,stock|EPM01_02,500.0,upper,86.0,0,True,
+capacity to activity,use|EPM01_02,1.0,capacity,35.0,0,True,stock|EPM01_02
+maximum stock,stock|neE02_01,15.0,upper,86.0,0,True,
+capacity to activity,use|neE02_01,1.0,capacity,35.0,0,True,stock|neE02_01
+maximum stock,stock|neE02_02,5.0,upper,86.0,0,True,
+capacity to activity,use|neE02_02,1.0,capacity,35.0,0,True,stock|neE02_02
+maximum stock,stock|neE02_03,20.0,upper,86.0,0,True,
+capacity to activity,use|neE02_03,1.0,capacity,35.0,0,True,stock|neE02_03
+maximum stock,stock|neE02_04,6.666666666666667,upper,86.0,0,True,
+capacity to activity,use|neE02_04,1.0,capacity,35.0,0,True,stock|neE02_04
+maximum stock,stock|neE02_05,15.0,upper,86.0,0,True,
+capacity to activity,use|neE02_05,1.0,capacity,35.0,0,True,stock|neE02_05
+maximum stock,stock|neE02_06,5.0,upper,86.0,0,True,
+capacity to activity,use|neE02_06,1.0,capacity,35.0,0,True,stock|neE02_06
+maximum stock,stock|neE02_07,20.0,upper,86.0,0,True,
+capacity to activity,use|neE02_07,1.0,capacity,35.0,0,True,stock|neE02_07
+maximum stock,stock|neE02_08,0.46,upper,86.0,0,True,
+capacity to activity,use|neE02_08,1.0,capacity,35.0,0,True,stock|neE02_08
+maximum stock,stock|neE02_09,0.36,upper,86.0,0,True,
+capacity to activity,use|neE02_09,1.0,capacity,35.0,0,True,stock|neE02_09
+maximum stock,stock|neE02_10,0.2,upper,86.0,0,True,
+capacity to activity,use|neE02_10,1.0,capacity,35.0,0,True,stock|neE02_10
+maximum stock,stock|neE02_11,0.4,upper,86.0,0,True,
+capacity to activity,use|neE02_11,1.0,capacity,35.0,0,True,stock|neE02_11
+maximum stock,stock|neE02_12,0.3,upper,86.0,0,True,
+capacity to activity,use|neE02_12,1.0,capacity,35.0,0,True,stock|neE02_12
+maximum stock,stock|neE02_13,0.1,upper,86.0,0,True,
+capacity to activity,use|neE02_13,1.0,capacity,35.0,0,True,stock|neE02_13
+maximum stock,stock|neE02_14,10.0,upper,86.0,0,True,
+capacity to activity,use|neE02_14,1.0,capacity,35.0,0,True,stock|neE02_14
+maximum stock,stock|neE02_15,0.08,upper,86.0,0,True,
+capacity to activity,use|neE02_15,1.0,capacity,35.0,0,True,stock|neE02_15
+maximum stock,stock|neE02_16,0.17,upper,86.0,0,True,
+capacity to activity,use|neE02_16,1.0,capacity,35.0,0,True,stock|neE02_16
+maximum stock,stock|neE02_17,0.04,upper,86.0,0,True,
+capacity to activity,use|neE02_17,1.0,capacity,35.0,0,True,stock|neE02_17
+maximum stock,stock|neE02_18,0.04,upper,86.0,0,True,
+capacity to activity,use|neE02_18,1.0,capacity,35.0,0,True,stock|neE02_18
+maximum stock,stock|neE02_19,0.03,upper,86.0,0,True,
+capacity to activity,use|neE02_19,1.0,capacity,35.0,0,True,stock|neE02_19
+maximum stock,stock|neE02_20,0.02,upper,86.0,0,True,
+capacity to activity,use|neE02_20,1.0,capacity,35.0,0,True,stock|neE02_20
+maximum stock,stock|neE02_21,0.1,upper,86.0,0,True,
+capacity to activity,use|neE02_21,1.0,capacity,35.0,0,True,stock|neE02_21
+maximum stock,stock|neE02_22,15.0,upper,86.0,0,True,
+capacity to activity,use|neE02_22,1.0,capacity,35.0,0,True,stock|neE02_22
+maximum stock,stock|neE02_23,0.7395833333333334,upper,86.0,0,True,
+capacity to activity,use|neE02_23,1.0,capacity,35.0,0,True,stock|neE02_23
+maximum stock,stock|neE02_24,20.0,upper,86.0,0,True,
+capacity to activity,use|neE02_24,1.0,capacity,35.0,0,True,stock|neE02_24
+maximum stock,stock|neE02_25,1.345,upper,86.0,0,True,
+capacity to activity,use|neE02_25,1.0,capacity,35.0,0,True,stock|neE02_25
+maximum stock,stock|neE02_26,10.0,upper,86.0,0,True,
+capacity to activity,use|neE02_26,1.0,capacity,35.0,0,True,stock|neE02_26
+maximum stock,stock|neE02_27,0.359,upper,86.0,0,True,
+capacity to activity,use|neE02_27,1.0,capacity,35.0,0,True,stock|neE02_27
+maximum stock,stock|neE02_28,5.0,upper,86.0,0,True,
+capacity to activity,use|neE02_28,1.0,capacity,35.0,0,True,stock|neE02_28
+maximum stock,stock|neE02_29,1.0875,upper,86.0,0,True,
+capacity to activity,use|neE02_29,1.0,capacity,35.0,0,True,stock|neE02_29
+maximum stock,stock|neE02_30,0.15750000000000003,upper,86.0,0,True,
+capacity to activity,use|neE02_30,1.0,capacity,35.0,0,True,stock|neE02_30
+maximum stock,stock|neE02_31,0.30000000000000004,upper,86.0,0,True,
+capacity to activity,use|neE02_31,1.0,capacity,35.0,0,True,stock|neE02_31
+maximum stock,stock|neE02_32,20.0,upper,86.0,0,True,
+capacity to activity,use|neE02_32,1.0,capacity,35.0,0,True,stock|neE02_32
+maximum stock,stock|neE02_33,0.8545833333333335,upper,86.0,0,True,
+capacity to activity,use|neE02_33,1.0,capacity,35.0,0,True,stock|neE02_33
+maximum stock,stock|neE02_34,10.0,upper,86.0,0,True,
+capacity to activity,use|neE02_34,1.0,capacity,35.0,0,True,stock|neE02_34
+maximum stock,stock|neE02_35,0.9533333333333334,upper,86.0,0,True,
+capacity to activity,use|neE02_35,1.0,capacity,35.0,0,True,stock|neE02_35
+maximum stock,stock|neE02_36,5.0,upper,86.0,0,True,
+capacity to activity,use|neE02_36,1.0,capacity,35.0,0,True,stock|neE02_36
+maximum stock,stock|neE02_37,0.30000000000000004,upper,86.0,0,True,
+capacity to activity,use|neE02_37,1.0,capacity,35.0,0,True,stock|neE02_37
+maximum stock,stock|neE02_38,15.0,upper,86.0,0,True,
+capacity to activity,use|neE02_38,1.0,capacity,35.0,0,True,stock|neE02_38
+maximum stock,stock|neE02_39,1.604,upper,86.0,0,True,
+capacity to activity,use|neE02_39,1.0,capacity,35.0,0,True,stock|neE02_39
+maximum stock,stock|Emi01_01,50.0,upper,86.0,0,True,
+capacity to activity,use|Emi01_01,1.0,capacity,35.0,0,True,stock|Emi01_01
+maximum stock,stock|Emi01_02,10.0,upper,86.0,0,True,
+capacity to activity,use|Emi01_02,1.0,capacity,35.0,0,True,stock|Emi01_02
+maximum stock,stock|Emi01_03,10.0,upper,86.0,0,True,
+capacity to activity,use|Emi01_03,1.0,capacity,35.0,0,True,stock|Emi01_03
+maximum stock,stock|Emi01_04,100.0,upper,86.0,0,True,
+capacity to activity,use|Emi01_04,0.365,capacity,35.0,0,True,stock|Emi01_04
+maximum stock,stock|Emi02_01,0.0,upper,86.0,0,True,
+capacity to activity,use|Emi02_01,1.0,capacity,35.0,0,True,stock|Emi02_01
+maximum stock,stock|Emi02_02,0.0,upper,86.0,0,True,
+capacity to activity,use|Emi02_02,1.0,capacity,35.0,0,True,stock|Emi02_02
+capacity to activity,use|Emi02_03,1.0,capacity,35.0,0,True,stock|Emi02_03
+capacity to activity,use|Emi02_04,1.0,capacity,35.0,0,True,stock|Emi02_04
+non-negativity,stock|Agr01_01,0.0,lower,,0,True,
+non-negativity,stock|Agr02_01,0.0,lower,,0,True,
+non-negativity,stock|Agr04_01,0.0,lower,,0,True,
+non-negativity,stock|Agr04_02,0.0,lower,,0,True,
+non-negativity,stock|Agr05_01,0.0,lower,,0,True,
+non-negativity,stock|Agr05_02,0.0,lower,,0,True,
+non-negativity,stock|Agr05_03,0.0,lower,,0,True,
+non-negativity,stock|Agr05_04,0.0,lower,,0,True,
+non-negativity,stock|Agr05_05,0.0,lower,,0,True,
+non-negativity,stock|Agr05_06,0.0,lower,,0,True,
+non-negativity,stock|Agr05_07,0.0,lower,,0,True,
+non-negativity,stock|Amm01_01,0.0,lower,,0,True,
+non-negativity,stock|Amm01_02,0.0,lower,,0,True,
+non-negativity,stock|Amm01_03,0.0,lower,,0,True,
+non-negativity,stock|Amm01_04,0.0,lower,,0,True,
+non-negativity,stock|Amm01_05,0.0,lower,,0,True,
+non-negativity,stock|Amm01_06,0.0,lower,,0,True,
+non-negativity,stock|Amm01_07,0.0,lower,,0,True,
+non-negativity,stock|Amm01_08,0.0,lower,,0,True,
+non-negativity,stock|Bio01_01,0.0,lower,,0,True,
+non-negativity,stock|Bio01_02,0.0,lower,,0,True,
+non-negativity,stock|Bio01_03,0.0,lower,,0,True,
+non-negativity,stock|EPB01_01,0.0,lower,,0,True,
+non-negativity,stock|EPB01_02,0.0,lower,,0,True,
+non-negativity,stock|EPB01_03,0.0,lower,,0,True,
+non-negativity,stock|EPB01_04,0.0,lower,,0,True,
+non-negativity,stock|EPB01_05,0.0,lower,,0,True,
+non-negativity,stock|EPB01_06,0.0,lower,,0,True,
+non-negativity,stock|EPB01_07,0.0,lower,,0,True,
+non-negativity,stock|EPB01_08,0.0,lower,,0,True,
+non-negativity,stock|EPB01_09,0.0,lower,,0,True,
+non-negativity,stock|EPB01_10,0.0,lower,,0,True,
+non-negativity,stock|EPB01_11,0.0,lower,,0,True,
+non-negativity,stock|EPF01_01,0.0,lower,,0,True,
+non-negativity,stock|EPF01_02,0.0,lower,,0,True,
+non-negativity,stock|EPF01_04,0.0,lower,,0,True,
+non-negativity,stock|EPM01_01,0.0,lower,,0,True,
+non-negativity,stock|EPM01_02,0.0,lower,,0,True,
+non-negativity,stock|EPO01_01,0.0,lower,,0,True,
+non-negativity,stock|EPR01_01,0.0,lower,,0,True,
+non-negativity,stock|EPR01_02,0.0,lower,,0,True,
+non-negativity,stock|EPR01_03,0.0,lower,,0,True,
+non-negativity,stock|EPR01_04,0.0,lower,,0,True,
+non-negativity,stock|EPR01_05,0.0,lower,,0,True,
+non-negativity,stock|Emi01_01,0.0,lower,,0,True,
+non-negativity,stock|Emi01_02,0.0,lower,,0,True,
+non-negativity,stock|Emi01_03,0.0,lower,,0,True,
+non-negativity,stock|Emi01_04,0.0,lower,,0,True,
+non-negativity,stock|Emi02_01,0.0,lower,,0,True,
+non-negativity,stock|Emi02_02,0.0,lower,,0,True,
+non-negativity,stock|Emi02_03,0.0,lower,,0,True,
+non-negativity,stock|Emi02_04,0.0,lower,,0,True,
+non-negativity,stock|FHI01_01,0.0,lower,,0,True,
+non-negativity,stock|FHI01_02,0.0,lower,,0,True,
+non-negativity,stock|FHI01_03,0.0,lower,,0,True,
+non-negativity,stock|FHI01_04,0.0,lower,,0,True,
+non-negativity,stock|FHI01_05,0.0,lower,,0,True,
+non-negativity,stock|FHI01_06,0.0,lower,,0,True,
+non-negativity,stock|Gas01_01,0.0,lower,,0,True,
+non-negativity,stock|Gas01_02,0.0,lower,,0,True,
+non-negativity,stock|Gas01_03,0.0,lower,,0,True,
+non-negativity,stock|Gas01_04,0.0,lower,,0,True,
+non-negativity,stock|Gas02_01,0.0,lower,,0,True,
+non-negativity,stock|Gas02_02,0.0,lower,,0,True,
+non-negativity,stock|Gas03_01,0.0,lower,,0,True,
+non-negativity,stock|Gas04_01,0.0,lower,,0,True,
+non-negativity,stock|Gas04_02,0.0,lower,,0,True,
+non-negativity,stock|Gas04_03,0.0,lower,,0,True,
+non-negativity,stock|Gas04_04,0.0,lower,,0,True,
+non-negativity,stock|Gas05_01,0.0,lower,,0,True,
+non-negativity,stock|Gas06_01,0.0,lower,,0,True,
+non-negativity,stock|HTI01_01,0.0,lower,,0,True,
+non-negativity,stock|HTI01_02,0.0,lower,,0,True,
+non-negativity,stock|HTI01_03,0.0,lower,,0,True,
+non-negativity,stock|HTI01_04,0.0,lower,,0,True,
+non-negativity,stock|HTI01_07,0.0,lower,,0,True,
+non-negativity,stock|HTI01_08,0.0,lower,,0,True,
+non-negativity,stock|HTI01_09,0.0,lower,,0,True,
+non-negativity,stock|HTI01_10,0.0,lower,,0,True,
+non-negativity,stock|HTI01_13,0.0,lower,,0,True,
+non-negativity,stock|HTI01_14,0.0,lower,,0,True,
+non-negativity,stock|HTI01_15,0.0,lower,,0,True,
+non-negativity,stock|HTI01_16,0.0,lower,,0,True,
+non-negativity,stock|HTI01_17,0.0,lower,,0,True,
+non-negativity,stock|HTI01_18,0.0,lower,,0,True,
+non-negativity,stock|HTI01_19,0.0,lower,,0,True,
+non-negativity,stock|Hyd01_01,0.0,lower,,0,True,
+non-negativity,stock|Hyd01_02,0.0,lower,,0,True,
+non-negativity,stock|Hyd01_03,0.0,lower,,0,True,
+non-negativity,stock|Hyd01_04,0.0,lower,,0,True,
+non-negativity,stock|Hyd01_05,0.0,lower,,0,True,
+non-negativity,stock|Hyd01_06,0.0,lower,,0,True,
+non-negativity,stock|Hyd01_07,0.0,lower,,0,True,
+non-negativity,stock|Hyd02_01,0.0,lower,,0,True,
+non-negativity,stock|Hyd02_02,0.0,lower,,0,True,
+non-negativity,stock|Hyd03_01,0.0,lower,,0,True,
+non-negativity,stock|Hyd03_02,0.0,lower,,0,True,
+non-negativity,stock|Hyd04_01,0.0,lower,,0,True,
+non-negativity,stock|Hyd04_02,0.0,lower,,0,True,
+non-negativity,stock|IBM01_01,0.0,lower,,0,True,
+non-negativity,stock|IBM01_02,0.0,lower,,0,True,
+non-negativity,stock|IBM01_03,0.0,lower,,0,True,
+non-negativity,stock|IBM01_04,0.0,lower,,0,True,
+non-negativity,stock|IBM01_05,0.0,lower,,0,True,
+non-negativity,stock|IBM01_06,0.0,lower,,0,True,
+non-negativity,stock|IBM01_07,0.0,lower,,0,True,
+non-negativity,stock|IBM01_08,0.0,lower,,0,True,
+non-negativity,stock|IBM01_09,0.0,lower,,0,True,
+non-negativity,stock|IBM01_10,0.0,lower,,0,True,
+non-negativity,stock|IBM01_11,0.0,lower,,0,True,
+non-negativity,stock|IBM01_12,0.0,lower,,0,True,
+non-negativity,stock|IBM01_13,0.0,lower,,0,True,
+non-negativity,stock|IBM01_15,0.0,lower,,0,True,
+non-negativity,stock|IBM01_16,0.0,lower,,0,True,
+non-negativity,stock|IBM01_17,0.0,lower,,0,True,
+non-negativity,stock|ICH01_01,0.0,lower,,0,True,
+non-negativity,stock|ICH01_02,0.0,lower,,0,True,
+non-negativity,stock|ICH01_03,0.0,lower,,0,True,
+non-negativity,stock|ICH01_04,0.0,lower,,0,True,
+non-negativity,stock|ICH01_05,0.0,lower,,0,True,
+non-negativity,stock|ICH01_06,0.0,lower,,0,True,
+non-negativity,stock|ICH01_07,0.0,lower,,0,True,
+non-negativity,stock|ICH01_08,0.0,lower,,0,True,
+non-negativity,stock|ICH01_09,0.0,lower,,0,True,
+non-negativity,stock|ICH01_10,0.0,lower,,0,True,
+non-negativity,stock|ICH01_11,0.0,lower,,0,True,
+non-negativity,stock|ICH01_12,0.0,lower,,0,True,
+non-negativity,stock|ICH01_13,0.0,lower,,0,True,
+non-negativity,stock|ICH01_14,0.0,lower,,0,True,
+non-negativity,stock|ICH01_15,0.0,lower,,0,True,
+non-negativity,stock|ICH01_16,0.0,lower,,0,True,
+non-negativity,stock|ICH01_17,0.0,lower,,0,True,
+non-negativity,stock|ICH01_29,0.0,lower,,0,True,
+non-negativity,stock|ICH01_30,0.0,lower,,0,True,
+non-negativity,stock|ICH01_37,0.0,lower,,0,True,
+non-negativity,stock|ICH01_38,0.0,lower,,0,True,
+non-negativity,stock|ICH01_39,0.0,lower,,0,True,
+non-negativity,stock|ICH01_40,0.0,lower,,0,True,
+non-negativity,stock|ICH01_41,0.0,lower,,0,True,
+non-negativity,stock|ICH01_42,0.0,lower,,0,True,
+non-negativity,stock|ICL01_01,0.0,lower,,0,True,
+non-negativity,stock|ICR01_01,0.0,lower,,0,True,
+non-negativity,stock|ICS01_01,0.0,lower,,0,True,
+non-negativity,stock|ICS01_02,0.0,lower,,0,True,
+non-negativity,stock|IFC01_01,0.0,lower,,0,True,
+non-negativity,stock|IFD01_01,0.0,lower,,0,True,
+non-negativity,stock|IFD01_02,0.0,lower,,0,True,
+non-negativity,stock|IFE01_01,0.0,lower,,0,True,
+non-negativity,stock|IFE02_02,0.0,lower,,0,True,
+non-negativity,stock|IFE03_01,0.0,lower,,0,True,
+non-negativity,stock|IFG01_01,0.0,lower,,0,True,
+non-negativity,stock|IFG01_02,0.0,lower,,0,True,
+non-negativity,stock|IFH01_01,0.0,lower,,0,True,
+non-negativity,stock|IFH01_02,0.0,lower,,0,True,
+non-negativity,stock|IFL01_01,0.0,lower,,0,True,
+non-negativity,stock|IFP01_01,0.0,lower,,0,True,
+non-negativity,stock|IFP01_02,0.0,lower,,0,True,
+non-negativity,stock|IGS01_01,0.0,lower,,0,True,
+non-negativity,stock|IGS01_02,0.0,lower,,0,True,
+non-negativity,stock|IGS01_03,0.0,lower,,0,True,
+non-negativity,stock|IMM01_01,0.0,lower,,0,True,
+non-negativity,stock|IMM01_02,0.0,lower,,0,True,
+non-negativity,stock|IMM01_03,0.0,lower,,0,True,
+non-negativity,stock|IOC01_01,0.0,lower,,0,True,
+non-negativity,stock|IOC01_02,0.0,lower,,0,True,
+non-negativity,stock|IOC01_03,0.0,lower,,0,True,
+non-negativity,stock|IOE01_01,0.0,lower,,0,True,
+non-negativity,stock|IOE01_02,0.0,lower,,0,True,
+non-negativity,stock|ION01_01,0.0,lower,,0,True,
+non-negativity,stock|ION01_02,0.0,lower,,0,True,
+non-negativity,stock|ION01_03,0.0,lower,,0,True,
+non-negativity,stock|IPP01_01,0.0,lower,,0,True,
+non-negativity,stock|IPP01_02,0.0,lower,,0,True,
+non-negativity,stock|IPP01_03,0.0,lower,,0,True,
+non-negativity,stock|IPP01_04,0.0,lower,,0,True,
+non-negativity,stock|IPP01_05,0.0,lower,,0,True,
+non-negativity,stock|LTI01_01,0.0,lower,,0,True,
+non-negativity,stock|LTI01_02,0.0,lower,,0,True,
+non-negativity,stock|LTI01_03,0.0,lower,,0,True,
+non-negativity,stock|LTI01_04,0.0,lower,,0,True,
+non-negativity,stock|LTI01_05,0.0,lower,,0,True,
+non-negativity,stock|LTN01_01,0.0,lower,,0,True,
+non-negativity,stock|LTN01_02,0.0,lower,,0,True,
+non-negativity,stock|LTN01_03,0.0,lower,,0,True,
+non-negativity,stock|LTN01_04,0.0,lower,,0,True,
+non-negativity,stock|LTN01_05,0.0,lower,,0,True,
+non-negativity,stock|LTN01_06,0.0,lower,,0,True,
+non-negativity,stock|LTN01_07,0.0,lower,,0,True,
+non-negativity,stock|LTN01_08,0.0,lower,,0,True,
+non-negativity,stock|LTR01_01,0.0,lower,,0,True,
+non-negativity,stock|LTR01_02,0.0,lower,,0,True,
+non-negativity,stock|LTR01_03,0.0,lower,,0,True,
+non-negativity,stock|LTR01_04,0.0,lower,,0,True,
+non-negativity,stock|LTR01_05,0.0,lower,,0,True,
+non-negativity,stock|LTR01_06,0.0,lower,,0,True,
+non-negativity,stock|LTR02_01,0.0,lower,,0,True,
+non-negativity,stock|LTR02_02,0.0,lower,,0,True,
+non-negativity,stock|LTR02_03,0.0,lower,,0,True,
+non-negativity,stock|LTR02_04,0.0,lower,,0,True,
+non-negativity,stock|LTR02_05,0.0,lower,,0,True,
+non-negativity,stock|LTS01_01,0.0,lower,,0,True,
+non-negativity,stock|LTS01_03,0.0,lower,,0,True,
+non-negativity,stock|LTS01_04,0.0,lower,,0,True,
+non-negativity,stock|LTS01_05,0.0,lower,,0,True,
+non-negativity,stock|LTS01_06,0.0,lower,,0,True,
+non-negativity,stock|LTS01_07,0.0,lower,,0,True,
+non-negativity,stock|LTS01_08,0.0,lower,,0,True,
+non-negativity,stock|LTS01_09,0.0,lower,,0,True,
+non-negativity,stock|LTS01_10,0.0,lower,,0,True,
+non-negativity,stock|PEU01_01,0.0,lower,,0,True,
+non-negativity,stock|PEU01_02,0.0,lower,,0,True,
+non-negativity,stock|PEU01_03,0.0,lower,,0,True,
+non-negativity,stock|PNL01_01,0.0,lower,,0,True,
+non-negativity,stock|PNL01_02,0.0,lower,,0,True,
+non-negativity,stock|PNL01_03,0.0,lower,,0,True,
+non-negativity,stock|PNL01_04,0.0,lower,,0,True,
+non-negativity,stock|PNL01_05,0.0,lower,,0,True,
+non-negativity,stock|PNL01_06,0.0,lower,,0,True,
+non-negativity,stock|PNL01_07,0.0,lower,,0,True,
+non-negativity,stock|PNL01_08,0.0,lower,,0,True,
+non-negativity,stock|PNL01_09,0.0,lower,,0,True,
+non-negativity,stock|PNL01_10,0.0,lower,,0,True,
+non-negativity,stock|PNL01_11,0.0,lower,,0,True,
+non-negativity,stock|PNL01_12,0.0,lower,,0,True,
+non-negativity,stock|PNL01_13,0.0,lower,,0,True,
+non-negativity,stock|PNL01_14,0.0,lower,,0,True,
+non-negativity,stock|PNL01_15,0.0,lower,,0,True,
+non-negativity,stock|PNL01_16,0.0,lower,,0,True,
+non-negativity,stock|PNL01_17,0.0,lower,,0,True,
+non-negativity,stock|PNL01_18,0.0,lower,,0,True,
+non-negativity,stock|PNL03_01,0.0,lower,,0,True,
+non-negativity,stock|PNL03_02,0.0,lower,,0,True,
+non-negativity,stock|PNL03_03,0.0,lower,,0,True,
+non-negativity,stock|PNL03_04,0.0,lower,,0,True,
+non-negativity,stock|PNL04_01,0.0,lower,,0,True,
+non-negativity,stock|PNL05_01,0.0,lower,,0,True,
+non-negativity,stock|PNL06_01,0.0,lower,,0,True,
+non-negativity,stock|PNL_UD,0.0,lower,,0,True,
+non-negativity,stock|RFB00_01,0.0,lower,,0,True,
+non-negativity,stock|RFB01_01,0.0,lower,,0,True,
+non-negativity,stock|RFB01_02,0.0,lower,,0,True,
+non-negativity,stock|RFB01_03,0.0,lower,,0,True,
+non-negativity,stock|RFB01_04,0.0,lower,,0,True,
+non-negativity,stock|RFB02_01,0.0,lower,,0,True,
+non-negativity,stock|RFB02_02,0.0,lower,,0,True,
+non-negativity,stock|RFB02_03,0.0,lower,,0,True,
+non-negativity,stock|RFB03_01,0.0,lower,,0,True,
+non-negativity,stock|RFB03_02,0.0,lower,,0,True,
+non-negativity,stock|RFB03_03,0.0,lower,,0,True,
+non-negativity,stock|RFB03_04,0.0,lower,,0,True,
+non-negativity,stock|RFP01_01,0.0,lower,,0,True,
+non-negativity,stock|RFP02_01,0.0,lower,,0,True,
+non-negativity,stock|RFP03_01,0.0,lower,,0,True,
+non-negativity,stock|RFP03_02,0.0,lower,,0,True,
+non-negativity,stock|RFP03_03,0.0,lower,,0,True,
+non-negativity,stock|RFP03_04,0.0,lower,,0,True,
+non-negativity,stock|RFP03_05,0.0,lower,,0,True,
+non-negativity,stock|RFP03_06,0.0,lower,,0,True,
+non-negativity,stock|RFP03_13,0.0,lower,,0,True,
+non-negativity,stock|RFP04_01,0.0,lower,,0,True,
+non-negativity,stock|RFP05_01,0.0,lower,,0,True,
+non-negativity,stock|RFP06_01,0.0,lower,,0,True,
+non-negativity,stock|RFS01_01,0.0,lower,,0,True,
+non-negativity,stock|RFS01_02,0.0,lower,,0,True,
+non-negativity,stock|RFS02_01,0.0,lower,,0,True,
+non-negativity,stock|RFS02_02,0.0,lower,,0,True,
+non-negativity,stock|RFS02_03,0.0,lower,,0,True,
+non-negativity,stock|RFS02_04,0.0,lower,,0,True,
+non-negativity,stock|RFS03_01,0.0,lower,,0,True,
+non-negativity,stock|RFS03_02,0.0,lower,,0,True,
+non-negativity,stock|RFS03_03,0.0,lower,,0,True,
+non-negativity,stock|RFS03_04,0.0,lower,,0,True,
+non-negativity,stock|RFS03_05,0.0,lower,,0,True,
+non-negativity,stock|RFS04_01,0.0,lower,,0,True,
+non-negativity,stock|RFS04_02,0.0,lower,,0,True,
+non-negativity,stock|RFS04_03,0.0,lower,,0,True,
+non-negativity,stock|Res01_01,0.0,lower,,0,True,
+non-negativity,stock|Res01_02,0.0,lower,,0,True,
+non-negativity,stock|Res02_01,0.0,lower,,0,True,
+non-negativity,stock|Res02_02,0.0,lower,,0,True,
+non-negativity,stock|Res02_03,0.0,lower,,0,True,
+non-negativity,stock|Res02_04,0.0,lower,,0,True,
+non-negativity,stock|Res02_05,0.0,lower,,0,True,
+non-negativity,stock|Res03_01,0.0,lower,,0,True,
+non-negativity,stock|Res03_02,0.0,lower,,0,True,
+non-negativity,stock|Res03_03,0.0,lower,,0,True,
+non-negativity,stock|Res03_04,0.0,lower,,0,True,
+non-negativity,stock|Res03_05,0.0,lower,,0,True,
+non-negativity,stock|Res04_01,0.0,lower,,0,True,
+non-negativity,stock|Res04_02,0.0,lower,,0,True,
+non-negativity,stock|Res04_03,0.0,lower,,0,True,
+non-negativity,stock|Res04_04,0.0,lower,,0,True,
+non-negativity,stock|Res04_05,0.0,lower,,0,True,
+non-negativity,stock|Ser01_01,0.0,lower,,0,True,
+non-negativity,stock|Ser01_02,0.0,lower,,0,True,
+non-negativity,stock|Ser02_01,0.0,lower,,0,True,
+non-negativity,stock|Ser02_02,0.0,lower,,0,True,
+non-negativity,stock|Ser02_03,0.0,lower,,0,True,
+non-negativity,stock|Ser02_04,0.0,lower,,0,True,
+non-negativity,stock|Ser02_05,0.0,lower,,0,True,
+non-negativity,stock|TAI01_01,0.0,lower,,0,True,
+non-negativity,stock|TAI01_02,0.0,lower,,0,True,
+non-negativity,stock|TAI01_03,0.0,lower,,0,True,
+non-negativity,stock|TAI01_05,0.0,lower,,0,True,
+non-negativity,stock|TAI01_06,0.0,lower,,0,True,
+non-negativity,stock|TAI01_07,0.0,lower,,0,True,
+non-negativity,stock|TNB01_01,0.0,lower,,0,True,
+non-negativity,stock|TNB01_02,0.0,lower,,0,True,
+non-negativity,stock|TNB01_03,0.0,lower,,0,True,
+non-negativity,stock|TNB01_04,0.0,lower,,0,True,
+non-negativity,stock|TNB01_05,0.0,lower,,0,True,
+non-negativity,stock|TNB01_06,0.0,lower,,0,True,
+non-negativity,stock|TNB01_07,0.0,lower,,0,True,
+non-negativity,stock|TNB01_08,0.0,lower,,0,True,
+non-negativity,stock|TNB01_09,0.0,lower,,0,True,
+non-negativity,stock|TNB01_10,0.0,lower,,0,True,
+non-negativity,stock|TNI01_01,0.0,lower,,0,True,
+non-negativity,stock|TNI01_02,0.0,lower,,0,True,
+non-negativity,stock|TNI01_03,0.0,lower,,0,True,
+non-negativity,stock|TNI01_04,0.0,lower,,0,True,
+non-negativity,stock|TNI01_05,0.0,lower,,0,True,
+non-negativity,stock|TNI01_06,0.0,lower,,0,True,
+non-negativity,stock|TNI01_07,0.0,lower,,0,True,
+non-negativity,stock|TOT01_01,0.0,lower,,0,True,
+non-negativity,stock|TOT01_02,0.0,lower,,0,True,
+non-negativity,stock|TOT01_03,0.0,lower,,0,True,
+non-negativity,stock|TRB01_01,0.0,lower,,0,True,
+non-negativity,stock|TRB01_02,0.0,lower,,0,True,
+non-negativity,stock|TRB01_03,0.0,lower,,0,True,
+non-negativity,stock|TRB01_04,0.0,lower,,0,True,
+non-negativity,stock|TRB01_06,0.0,lower,,0,True,
+non-negativity,stock|TRB01_07,0.0,lower,,0,True,
+non-negativity,stock|TRC01_02,0.0,lower,,0,True,
+non-negativity,stock|TRC01_03,0.0,lower,,0,True,
+non-negativity,stock|TRC01_04,0.0,lower,,0,True,
+non-negativity,stock|TRC01_08,0.0,lower,,0,True,
+non-negativity,stock|TRC01_09,0.0,lower,,0,True,
+non-negativity,stock|TRC01_10,0.0,lower,,0,True,
+non-negativity,stock|TRC01_11,0.0,lower,,0,True,
+non-negativity,stock|TRD01_02,0.0,lower,,0,True,
+non-negativity,stock|TRH01_02,0.0,lower,,0,True,
+non-negativity,stock|TRH01_03,0.0,lower,,0,True,
+non-negativity,stock|TRH01_04,0.0,lower,,0,True,
+non-negativity,stock|TRH01_05,0.0,lower,,0,True,
+non-negativity,stock|TRH01_06,0.0,lower,,0,True,
+non-negativity,stock|TRH01_07,0.0,lower,,0,True,
+non-negativity,stock|TRH01_08,0.0,lower,,0,True,
+non-negativity,stock|TRL01_02,0.0,lower,,0,True,
+non-negativity,stock|TRL01_03,0.0,lower,,0,True,
+non-negativity,stock|TRL01_04,0.0,lower,,0,True,
+non-negativity,stock|TRL01_06,0.0,lower,,0,True,
+non-negativity,stock|TRL01_07,0.0,lower,,0,True,
+non-negativity,stock|TRL01_08,0.0,lower,,0,True,
+non-negativity,stock|TRR01_01,0.0,lower,,0,True,
+non-negativity,stock|TRR01_02,0.0,lower,,0,True,
+non-negativity,stock|neE01_01,0.0,lower,,0,True,
+non-negativity,stock|neE01_02,0.0,lower,,0,True,
+non-negativity,stock|neE01_03,0.0,lower,,0,True,
+non-negativity,stock|neE01_04,0.0,lower,,0,True,
+non-negativity,stock|neE01_05,0.0,lower,,0,True,
+non-negativity,stock|neE01_06,0.0,lower,,0,True,
+non-negativity,stock|neE01_07,0.0,lower,,0,True,
+non-negativity,stock|neE01_08,0.0,lower,,0,True,
+non-negativity,stock|neE01_09,0.0,lower,,0,True,
+non-negativity,stock|neE01_10,0.0,lower,,0,True,
+non-negativity,stock|neE01_11,0.0,lower,,0,True,
+non-negativity,stock|neE01_12,0.0,lower,,0,True,
+non-negativity,stock|neE01_13,0.0,lower,,0,True,
+non-negativity,stock|neE01_14,0.0,lower,,0,True,
+non-negativity,stock|neE02_01,0.0,lower,,0,True,
+non-negativity,stock|neE02_02,0.0,lower,,0,True,
+non-negativity,stock|neE02_03,0.0,lower,,0,True,
+non-negativity,stock|neE02_04,0.0,lower,,0,True,
+non-negativity,stock|neE02_05,0.0,lower,,0,True,
+non-negativity,stock|neE02_06,0.0,lower,,0,True,
+non-negativity,stock|neE02_07,0.0,lower,,0,True,
+non-negativity,stock|neE02_08,0.0,lower,,0,True,
+non-negativity,stock|neE02_09,0.0,lower,,0,True,
+non-negativity,stock|neE02_10,0.0,lower,,0,True,
+non-negativity,stock|neE02_11,0.0,lower,,0,True,
+non-negativity,stock|neE02_12,0.0,lower,,0,True,
+non-negativity,stock|neE02_13,0.0,lower,,0,True,
+non-negativity,stock|neE02_14,0.0,lower,,0,True,
+non-negativity,stock|neE02_15,0.0,lower,,0,True,
+non-negativity,stock|neE02_16,0.0,lower,,0,True,
+non-negativity,stock|neE02_17,0.0,lower,,0,True,
+non-negativity,stock|neE02_18,0.0,lower,,0,True,
+non-negativity,stock|neE02_19,0.0,lower,,0,True,
+non-negativity,stock|neE02_20,0.0,lower,,0,True,
+non-negativity,stock|neE02_21,0.0,lower,,0,True,
+non-negativity,stock|neE02_22,0.0,lower,,0,True,
+non-negativity,stock|neE02_23,0.0,lower,,0,True,
+non-negativity,stock|neE02_24,0.0,lower,,0,True,
+non-negativity,stock|neE02_25,0.0,lower,,0,True,
+non-negativity,stock|neE02_26,0.0,lower,,0,True,
+non-negativity,stock|neE02_27,0.0,lower,,0,True,
+non-negativity,stock|neE02_28,0.0,lower,,0,True,
+non-negativity,stock|neE02_29,0.0,lower,,0,True,
+non-negativity,stock|neE02_30,0.0,lower,,0,True,
+non-negativity,stock|neE02_31,0.0,lower,,0,True,
+non-negativity,stock|neE02_32,0.0,lower,,0,True,
+non-negativity,stock|neE02_33,0.0,lower,,0,True,
+non-negativity,stock|neE02_34,0.0,lower,,0,True,
+non-negativity,stock|neE02_35,0.0,lower,,0,True,
+non-negativity,stock|neE02_36,0.0,lower,,0,True,
+non-negativity,stock|neE02_37,0.0,lower,,0,True,
+non-negativity,stock|neE02_38,0.0,lower,,0,True,
+non-negativity,stock|neE02_39,0.0,lower,,0,True,
+non-negativity,use|Agr01_01,0.0,lower,,0,True,
+non-negativity,use|Agr02_01,0.0,lower,,0,True,
+non-negativity,use|Agr04_01,0.0,lower,,0,True,
+non-negativity,use|Agr04_02,0.0,lower,,0,True,
+non-negativity,use|Agr05_01,0.0,lower,,6,False,
+non-negativity,use|Agr05_02,0.0,lower,,0,True,
+non-negativity,use|Agr05_03,0.0,lower,,0,True,
+non-negativity,use|Agr05_04,0.0,lower,,0,True,
+non-negativity,use|Agr05_05,0.0,lower,,0,True,
+non-negativity,use|Agr05_06,0.0,lower,,0,True,
+non-negativity,use|Agr05_07,0.0,lower,,0,True,
+non-negativity,use|Amm01_01,0.0,lower,,0,True,
+non-negativity,use|Amm01_02,0.0,lower,,0,True,
+non-negativity,use|Amm01_03,0.0,lower,,0,True,
+non-negativity,use|Amm01_04,0.0,lower,,0,True,
+non-negativity,use|Amm01_05,0.0,lower,,0,True,
+non-negativity,use|Amm01_06,0.0,lower,,0,True,
+non-negativity,use|Amm01_07,0.0,lower,,0,True,
+non-negativity,use|Amm01_08,0.0,lower,,0,True,
+non-negativity,use|Bio01_01,0.0,lower,,0,True,
+non-negativity,use|Bio01_02,0.0,lower,,0,True,
+non-negativity,use|Bio01_03,0.0,lower,,0,True,
+non-negativity,use|EPB01_01,0.0,lower,,0,True,
+non-negativity,use|EPB01_02,0.0,lower,,0,True,
+non-negativity,use|EPB01_03,0.0,lower,,0,True,
+non-negativity,use|EPB01_04,0.0,lower,,0,True,
+non-negativity,use|EPB01_05,0.0,lower,,0,True,
+non-negativity,use|EPB01_06,0.0,lower,,0,True,
+non-negativity,use|EPB01_07,0.0,lower,,0,True,
+non-negativity,use|EPB01_08,0.0,lower,,0,True,
+non-negativity,use|EPB01_09,0.0,lower,,0,True,
+non-negativity,use|EPB01_10,0.0,lower,,0,True,
+non-negativity,use|EPB01_11,0.0,lower,,0,True,
+non-negativity,use|EPF01_01,0.0,lower,,0,True,
+non-negativity,use|EPF01_02,0.0,lower,,0,True,
+non-negativity,use|EPF01_04,0.0,lower,,0,True,
+non-negativity,use|EPM01_01,0.0,lower,,0,True,
+non-negativity,use|EPM01_02,0.0,lower,,0,True,
+non-negativity,use|EPO01_01,0.0,lower,,0,True,
+non-negativity,use|EPR01_01,0.0,lower,,0,True,
+non-negativity,use|EPR01_02,0.0,lower,,0,True,
+non-negativity,use|EPR01_03,0.0,lower,,0,True,
+non-negativity,use|EPR01_04,0.0,lower,,0,True,
+non-negativity,use|EPR01_05,0.0,lower,,0,True,
+non-negativity,use|Emi01_01,0.0,lower,,0,True,
+non-negativity,use|Emi01_02,0.0,lower,,0,True,
+non-negativity,use|Emi01_03,0.0,lower,,0,True,
+non-negativity,use|Emi01_04,0.0,lower,,0,True,
+non-negativity,use|Emi02_01,0.0,lower,,0,True,
+non-negativity,use|Emi02_02,0.0,lower,,0,True,
+non-negativity,use|Emi02_03,0.0,lower,,0,True,
+non-negativity,use|Emi02_04,0.0,lower,,0,True,
+non-negativity,use|FHI01_01,0.0,lower,,0,True,
+non-negativity,use|FHI01_02,0.0,lower,,0,True,
+non-negativity,use|FHI01_03,0.0,lower,,0,True,
+non-negativity,use|FHI01_04,0.0,lower,,0,True,
+non-negativity,use|FHI01_05,0.0,lower,,0,True,
+non-negativity,use|FHI01_06,0.0,lower,,0,True,
+non-negativity,use|Gas01_01,0.0,lower,,0,True,
+non-negativity,use|Gas01_02,0.0,lower,,0,True,
+non-negativity,use|Gas01_03,0.0,lower,,0,True,
+non-negativity,use|Gas01_04,0.0,lower,,0,True,
+non-negativity,use|Gas02_01,0.0,lower,,0,True,
+non-negativity,use|Gas02_02,0.0,lower,,0,True,
+non-negativity,use|Gas03_01,0.0,lower,,0,True,
+non-negativity,use|Gas04_01,0.0,lower,,0,True,
+non-negativity,use|Gas04_02,0.0,lower,,0,True,
+non-negativity,use|Gas04_03,0.0,lower,,0,True,
+non-negativity,use|Gas04_04,0.0,lower,,0,True,
+non-negativity,use|Gas05_01,0.0,lower,,0,True,
+non-negativity,use|Gas06_01,0.0,lower,,0,True,
+non-negativity,use|HTI01_01,0.0,lower,,0,True,
+non-negativity,use|HTI01_02,0.0,lower,,0,True,
+non-negativity,use|HTI01_03,0.0,lower,,0,True,
+non-negativity,use|HTI01_04,0.0,lower,,0,True,
+non-negativity,use|HTI01_07,0.0,lower,,0,True,
+non-negativity,use|HTI01_08,0.0,lower,,0,True,
+non-negativity,use|HTI01_09,0.0,lower,,0,True,
+non-negativity,use|HTI01_10,0.0,lower,,7,False,
+non-negativity,use|HTI01_13,0.0,lower,,0,True,
+non-negativity,use|HTI01_14,0.0,lower,,0,True,
+non-negativity,use|HTI01_15,0.0,lower,,0,True,
+non-negativity,use|HTI01_16,0.0,lower,,0,True,
+non-negativity,use|HTI01_17,0.0,lower,,0,True,
+non-negativity,use|HTI01_18,0.0,lower,,0,True,
+non-negativity,use|HTI01_19,0.0,lower,,0,True,
+non-negativity,use|Hyd01_01,0.0,lower,,0,True,
+non-negativity,use|Hyd01_02,0.0,lower,,0,True,
+non-negativity,use|Hyd01_03,0.0,lower,,0,True,
+non-negativity,use|Hyd01_04,0.0,lower,,0,True,
+non-negativity,use|Hyd01_05,0.0,lower,,0,True,
+non-negativity,use|Hyd01_06,0.0,lower,,0,True,
+non-negativity,use|Hyd01_07,0.0,lower,,0,True,
+non-negativity,use|Hyd02_01,0.0,lower,,0,True,
+non-negativity,use|Hyd02_02,0.0,lower,,0,True,
+non-negativity,use|Hyd03_01,0.0,lower,,0,True,
+non-negativity,use|Hyd03_02,0.0,lower,,0,True,
+non-negativity,use|Hyd04_01,0.0,lower,,0,True,
+non-negativity,use|Hyd04_02,0.0,lower,,0,True,
+non-negativity,use|IBM01_01,0.0,lower,,0,True,
+non-negativity,use|IBM01_02,0.0,lower,,0,True,
+non-negativity,use|IBM01_03,0.0,lower,,0,True,
+non-negativity,use|IBM01_04,0.0,lower,,0,True,
+non-negativity,use|IBM01_05,0.0,lower,,0,True,
+non-negativity,use|IBM01_06,0.0,lower,,0,True,
+non-negativity,use|IBM01_07,0.0,lower,,0,True,
+non-negativity,use|IBM01_08,0.0,lower,,0,True,
+non-negativity,use|IBM01_09,0.0,lower,,0,True,
+non-negativity,use|IBM01_10,0.0,lower,,0,True,
+non-negativity,use|IBM01_11,0.0,lower,,0,True,
+non-negativity,use|IBM01_12,0.0,lower,,0,True,
+non-negativity,use|IBM01_13,0.0,lower,,0,True,
+non-negativity,use|IBM01_15,0.0,lower,,0,True,
+non-negativity,use|IBM01_16,0.0,lower,,0,True,
+non-negativity,use|IBM01_17,0.0,lower,,0,True,
+non-negativity,use|ICH01_01,0.0,lower,,0,True,
+non-negativity,use|ICH01_02,0.0,lower,,0,True,
+non-negativity,use|ICH01_03,0.0,lower,,0,True,
+non-negativity,use|ICH01_04,0.0,lower,,0,True,
+non-negativity,use|ICH01_05,0.0,lower,,2,False,
+non-negativity,use|ICH01_06,0.0,lower,,0,True,
+non-negativity,use|ICH01_07,0.0,lower,,0,True,
+non-negativity,use|ICH01_08,0.0,lower,,0,True,
+non-negativity,use|ICH01_09,0.0,lower,,0,True,
+non-negativity,use|ICH01_10,0.0,lower,,0,True,
+non-negativity,use|ICH01_11,0.0,lower,,0,True,
+non-negativity,use|ICH01_12,0.0,lower,,0,True,
+non-negativity,use|ICH01_13,0.0,lower,,0,True,
+non-negativity,use|ICH01_14,0.0,lower,,0,True,
+non-negativity,use|ICH01_15,0.0,lower,,0,True,
+non-negativity,use|ICH01_16,0.0,lower,,0,True,
+non-negativity,use|ICH01_17,0.0,lower,,0,True,
+non-negativity,use|ICH01_29,0.0,lower,,0,True,
+non-negativity,use|ICH01_30,0.0,lower,,0,True,
+non-negativity,use|ICH01_37,0.0,lower,,0,True,
+non-negativity,use|ICH01_38,0.0,lower,,0,True,
+non-negativity,use|ICH01_39,0.0,lower,,0,True,
+non-negativity,use|ICH01_40,0.0,lower,,0,True,
+non-negativity,use|ICH01_41,0.0,lower,,0,True,
+non-negativity,use|ICH01_42,0.0,lower,,0,True,
+non-negativity,use|ICL01_01,0.0,lower,,0,True,
+non-negativity,use|ICR01_01,0.0,lower,,0,True,
+non-negativity,use|ICS01_01,0.0,lower,,0,True,
+non-negativity,use|ICS01_02,0.0,lower,,0,True,
+non-negativity,use|IFD01_01,0.0,lower,,0,True,
+non-negativity,use|IFD01_02,0.0,lower,,0,True,
+non-negativity,use|IFE01_01,0.0,lower,,0,True,
+non-negativity,use|IFE02_02,0.0,lower,,0,True,
+non-negativity,use|IFE03_01,0.0,lower,,0,True,
+non-negativity,use|IGS01_01,0.0,lower,,0,True,
+non-negativity,use|IGS01_02,0.0,lower,,0,True,
+non-negativity,use|IGS01_03,0.0,lower,,0,True,
+non-negativity,use|IMM01_01,0.0,lower,,0,True,
+non-negativity,use|IMM01_02,0.0,lower,,0,True,
+non-negativity,use|IMM01_03,0.0,lower,,0,True,
+non-negativity,use|IOC01_01,0.0,lower,,0,True,
+non-negativity,use|IOC01_02,0.0,lower,,0,True,
+non-negativity,use|IOC01_03,0.0,lower,,0,True,
+non-negativity,use|IOE01_01,0.0,lower,,0,True,
+non-negativity,use|IOE01_02,0.0,lower,,0,True,
+non-negativity,use|ION01_01,0.0,lower,,0,True,
+non-negativity,use|ION01_02,0.0,lower,,0,True,
+non-negativity,use|ION01_03,0.0,lower,,0,True,
+non-negativity,use|IPP01_01,0.0,lower,,0,True,
+non-negativity,use|IPP01_02,0.0,lower,,0,True,
+non-negativity,use|IPP01_03,0.0,lower,,0,True,
+non-negativity,use|IPP01_04,0.0,lower,,0,True,
+non-negativity,use|IPP01_05,0.0,lower,,0,True,
+non-negativity,use|LTI01_01,0.0,lower,,0,True,
+non-negativity,use|LTI01_02,0.0,lower,,0,True,
+non-negativity,use|LTI01_03,0.0,lower,,0,True,
+non-negativity,use|LTI01_04,0.0,lower,,0,True,
+non-negativity,use|LTI01_05,0.0,lower,,0,True,
+non-negativity,use|LTN01_01,0.0,lower,,0,True,
+non-negativity,use|LTN01_02,0.0,lower,,0,True,
+non-negativity,use|LTN01_03,0.0,lower,,0,True,
+non-negativity,use|LTN01_04,0.0,lower,,0,True,
+non-negativity,use|LTN01_05,0.0,lower,,0,True,
+non-negativity,use|LTN01_06,0.0,lower,,0,True,
+non-negativity,use|LTN01_07,0.0,lower,,0,True,
+non-negativity,use|LTN01_08,0.0,lower,,0,True,
+non-negativity,use|LTR01_01,0.0,lower,,0,True,
+non-negativity,use|LTR01_02,0.0,lower,,0,True,
+non-negativity,use|LTR01_03,0.0,lower,,0,True,
+non-negativity,use|LTR01_04,0.0,lower,,0,True,
+non-negativity,use|LTR01_05,0.0,lower,,0,True,
+non-negativity,use|LTR01_06,0.0,lower,,0,True,
+non-negativity,use|LTR02_01,0.0,lower,,0,True,
+non-negativity,use|LTR02_02,0.0,lower,,0,True,
+non-negativity,use|LTR02_03,0.0,lower,,0,True,
+non-negativity,use|LTR02_04,0.0,lower,,0,True,
+non-negativity,use|LTR02_05,0.0,lower,,0,True,
+non-negativity,use|LTS01_01,0.0,lower,,0,True,
+non-negativity,use|LTS01_03,0.0,lower,,0,True,
+non-negativity,use|LTS01_04,0.0,lower,,0,True,
+non-negativity,use|LTS01_05,0.0,lower,,0,True,
+non-negativity,use|LTS01_06,0.0,lower,,0,True,
+non-negativity,use|LTS01_07,0.0,lower,,0,True,
+non-negativity,use|LTS01_08,0.0,lower,,1,False,
+non-negativity,use|LTS01_09,0.0,lower,,2,False,
+non-negativity,use|LTS01_10,0.0,lower,,0,True,
+non-negativity,use|PEU01_01,0.0,lower,,0,True,
+non-negativity,use|PEU01_02,0.0,lower,,0,True,
+non-negativity,use|PEU01_03,0.0,lower,,0,True,
+non-negativity,use|PNL01_01,0.0,lower,,0,True,
+non-negativity,use|PNL01_02,0.0,lower,,0,True,
+non-negativity,use|PNL01_03,0.0,lower,,0,True,
+non-negativity,use|PNL01_04,0.0,lower,,0,True,
+non-negativity,use|PNL01_05,0.0,lower,,0,True,
+non-negativity,use|PNL01_06,0.0,lower,,0,True,
+non-negativity,use|PNL01_07,0.0,lower,,0,True,
+non-negativity,use|PNL01_08,0.0,lower,,0,True,
+non-negativity,use|PNL01_09,0.0,lower,,0,True,
+non-negativity,use|PNL01_10,0.0,lower,,0,True,
+non-negativity,use|PNL01_11,0.0,lower,,0,True,
+non-negativity,use|PNL01_12,0.0,lower,,0,True,
+non-negativity,use|PNL01_13,0.0,lower,,0,True,
+non-negativity,use|PNL01_14,0.0,lower,,0,True,
+non-negativity,use|PNL01_15,0.0,lower,,0,True,
+non-negativity,use|PNL01_16,0.0,lower,,0,True,
+non-negativity,use|PNL01_17,0.0,lower,,0,True,
+non-negativity,use|PNL01_18,0.0,lower,,0,True,
+non-negativity,use|PNL03_01,0.0,lower,,0,True,
+non-negativity,use|PNL03_02,0.0,lower,,0,True,
+non-negativity,use|PNL03_03,0.0,lower,,0,True,
+non-negativity,use|PNL03_04,0.0,lower,,0,True,
+non-negativity,use|PNL04_01,0.0,lower,,0,True,
+non-negativity,use|PNL05_01,0.0,lower,,0,True,
+non-negativity,use|PNL06_01,0.0,lower,,0,True,
+non-negativity,use|PNL_UD,0.0,lower,,0,True,
+non-negativity,use|RFB00_01,0.0,lower,,0,True,
+non-negativity,use|RFB01_01,0.0,lower,,0,True,
+non-negativity,use|RFB01_02,0.0,lower,,0,True,
+non-negativity,use|RFB01_03,0.0,lower,,0,True,
+non-negativity,use|RFB01_04,0.0,lower,,0,True,
+non-negativity,use|RFB02_01,0.0,lower,,0,True,
+non-negativity,use|RFB02_02,0.0,lower,,0,True,
+non-negativity,use|RFB02_03,0.0,lower,,0,True,
+non-negativity,use|RFB03_01,0.0,lower,,0,True,
+non-negativity,use|RFB03_02,0.0,lower,,0,True,
+non-negativity,use|RFB03_03,0.0,lower,,0,True,
+non-negativity,use|RFB03_04,0.0,lower,,0,True,
+non-negativity,use|RFP01_01,0.0,lower,,0,True,
+non-negativity,use|RFP02_01,0.0,lower,,0,True,
+non-negativity,use|RFP03_01,0.0,lower,,0,True,
+non-negativity,use|RFP03_02,0.0,lower,,0,True,
+non-negativity,use|RFP03_03,0.0,lower,,0,True,
+non-negativity,use|RFP03_04,0.0,lower,,0,True,
+non-negativity,use|RFP03_05,0.0,lower,,0,True,
+non-negativity,use|RFP03_06,0.0,lower,,0,True,
+non-negativity,use|RFP03_13,0.0,lower,,0,True,
+non-negativity,use|RFP04_01,0.0,lower,,0,True,
+non-negativity,use|RFP05_01,0.0,lower,,0,True,
+non-negativity,use|RFP06_01,0.0,lower,,0,True,
+non-negativity,use|RFS01_01,0.0,lower,,0,True,
+non-negativity,use|RFS01_02,0.0,lower,,0,True,
+non-negativity,use|RFS02_01,0.0,lower,,0,True,
+non-negativity,use|RFS02_02,0.0,lower,,0,True,
+non-negativity,use|RFS02_03,0.0,lower,,0,True,
+non-negativity,use|RFS02_04,0.0,lower,,0,True,
+non-negativity,use|RFS03_01,0.0,lower,,0,True,
+non-negativity,use|RFS03_02,0.0,lower,,0,True,
+non-negativity,use|RFS03_03,0.0,lower,,0,True,
+non-negativity,use|RFS03_04,0.0,lower,,0,True,
+non-negativity,use|RFS03_05,0.0,lower,,0,True,
+non-negativity,use|RFS04_01,0.0,lower,,0,True,
+non-negativity,use|RFS04_02,0.0,lower,,0,True,
+non-negativity,use|RFS04_03,0.0,lower,,0,True,
+non-negativity,use|Res01_01,0.0,lower,,0,True,
+non-negativity,use|Res01_02,0.0,lower,,0,True,
+non-negativity,use|Res02_01,0.0,lower,,0,True,
+non-negativity,use|Res02_02,0.0,lower,,0,True,
+non-negativity,use|Res02_03,0.0,lower,,0,True,
+non-negativity,use|Res02_04,0.0,lower,,0,True,
+non-negativity,use|Res02_05,0.0,lower,,0,True,
+non-negativity,use|Res03_01,0.0,lower,,0,True,
+non-negativity,use|Res03_02,0.0,lower,,0,True,
+non-negativity,use|Res03_03,0.0,lower,,0,True,
+non-negativity,use|Res03_04,0.0,lower,,0,True,
+non-negativity,use|Res03_05,0.0,lower,,0,True,
+non-negativity,use|Res04_01,0.0,lower,,0,True,
+non-negativity,use|Res04_02,0.0,lower,,0,True,
+non-negativity,use|Res04_03,0.0,lower,,0,True,
+non-negativity,use|Res04_04,0.0,lower,,0,True,
+non-negativity,use|Res04_05,0.0,lower,,0,True,
+non-negativity,use|Ser01_01,0.0,lower,,0,True,
+non-negativity,use|Ser01_02,0.0,lower,,0,True,
+non-negativity,use|Ser02_01,0.0,lower,,0,True,
+non-negativity,use|Ser02_02,0.0,lower,,0,True,
+non-negativity,use|Ser02_03,0.0,lower,,0,True,
+non-negativity,use|Ser02_04,0.0,lower,,0,True,
+non-negativity,use|Ser02_05,0.0,lower,,0,True,
+non-negativity,use|TAI01_01,0.0,lower,,0,True,
+non-negativity,use|TAI01_02,0.0,lower,,0,True,
+non-negativity,use|TAI01_03,0.0,lower,,0,True,
+non-negativity,use|TAI01_05,0.0,lower,,0,True,
+non-negativity,use|TAI01_06,0.0,lower,,0,True,
+non-negativity,use|TAI01_07,0.0,lower,,0,True,
+non-negativity,use|TNB01_01,0.0,lower,,0,True,
+non-negativity,use|TNB01_02,0.0,lower,,0,True,
+non-negativity,use|TNB01_03,0.0,lower,,0,True,
+non-negativity,use|TNB01_04,0.0,lower,,0,True,
+non-negativity,use|TNB01_05,0.0,lower,,0,True,
+non-negativity,use|TNB01_06,0.0,lower,,0,True,
+non-negativity,use|TNB01_07,0.0,lower,,0,True,
+non-negativity,use|TNB01_08,0.0,lower,,0,True,
+non-negativity,use|TNB01_09,0.0,lower,,0,True,
+non-negativity,use|TNB01_10,0.0,lower,,0,True,
+non-negativity,use|TNI01_01,0.0,lower,,0,True,
+non-negativity,use|TNI01_02,0.0,lower,,0,True,
+non-negativity,use|TNI01_03,0.0,lower,,0,True,
+non-negativity,use|TNI01_04,0.0,lower,,0,True,
+non-negativity,use|TNI01_05,0.0,lower,,0,True,
+non-negativity,use|TNI01_06,0.0,lower,,0,True,
+non-negativity,use|TNI01_07,0.0,lower,,0,True,
+non-negativity,use|TOT01_01,0.0,lower,,0,True,
+non-negativity,use|TOT01_02,0.0,lower,,0,True,
+non-negativity,use|TOT01_03,0.0,lower,,0,True,
+non-negativity,use|TRB01_01,0.0,lower,,0,True,
+non-negativity,use|TRB01_02,0.0,lower,,0,True,
+non-negativity,use|TRB01_03,0.0,lower,,0,True,
+non-negativity,use|TRB01_04,0.0,lower,,0,True,
+non-negativity,use|TRB01_06,0.0,lower,,0,True,
+non-negativity,use|TRB01_07,0.0,lower,,0,True,
+non-negativity,use|TRC01_02,0.0,lower,,0,True,
+non-negativity,use|TRC01_03,0.0,lower,,0,True,
+non-negativity,use|TRC01_04,0.0,lower,,0,True,
+non-negativity,use|TRC01_08,0.0,lower,,0,True,
+non-negativity,use|TRC01_09,0.0,lower,,0,True,
+non-negativity,use|TRC01_10,0.0,lower,,0,True,
+non-negativity,use|TRC01_11,0.0,lower,,0,True,
+non-negativity,use|TRD01_02,0.0,lower,,0,True,
+non-negativity,use|TRH01_02,0.0,lower,,0,True,
+non-negativity,use|TRH01_03,0.0,lower,,0,True,
+non-negativity,use|TRH01_04,0.0,lower,,0,True,
+non-negativity,use|TRH01_05,0.0,lower,,0,True,
+non-negativity,use|TRH01_06,0.0,lower,,0,True,
+non-negativity,use|TRH01_07,0.0,lower,,0,True,
+non-negativity,use|TRH01_08,0.0,lower,,0,True,
+non-negativity,use|TRL01_02,0.0,lower,,0,True,
+non-negativity,use|TRL01_03,0.0,lower,,0,True,
+non-negativity,use|TRL01_04,0.0,lower,,0,True,
+non-negativity,use|TRL01_06,0.0,lower,,0,True,
+non-negativity,use|TRL01_07,0.0,lower,,0,True,
+non-negativity,use|TRL01_08,0.0,lower,,0,True,
+non-negativity,use|TRR01_01,0.0,lower,,0,True,
+non-negativity,use|TRR01_02,0.0,lower,,0,True,
+non-negativity,use|neE01_01,0.0,lower,,0,True,
+non-negativity,use|neE01_02,0.0,lower,,0,True,
+non-negativity,use|neE01_03,0.0,lower,,0,True,
+non-negativity,use|neE01_04,0.0,lower,,0,True,
+non-negativity,use|neE01_05,0.0,lower,,0,True,
+non-negativity,use|neE01_06,0.0,lower,,0,True,
+non-negativity,use|neE01_07,0.0,lower,,0,True,
+non-negativity,use|neE01_08,0.0,lower,,0,True,
+non-negativity,use|neE01_09,0.0,lower,,0,True,
+non-negativity,use|neE01_10,0.0,lower,,0,True,
+non-negativity,use|neE01_11,0.0,lower,,0,True,
+non-negativity,use|neE01_12,0.0,lower,,0,True,
+non-negativity,use|neE01_13,0.0,lower,,0,True,
+non-negativity,use|neE01_14,0.0,lower,,0,True,
+non-negativity,use|neE02_01,0.0,lower,,0,True,
+non-negativity,use|neE02_02,0.0,lower,,0,True,
+non-negativity,use|neE02_03,0.0,lower,,0,True,
+non-negativity,use|neE02_04,0.0,lower,,0,True,
+non-negativity,use|neE02_05,0.0,lower,,0,True,
+non-negativity,use|neE02_06,0.0,lower,,0,True,
+non-negativity,use|neE02_07,0.0,lower,,0,True,
+non-negativity,use|neE02_08,0.0,lower,,0,True,
+non-negativity,use|neE02_09,0.0,lower,,0,True,
+non-negativity,use|neE02_10,0.0,lower,,0,True,
+non-negativity,use|neE02_11,0.0,lower,,0,True,
+non-negativity,use|neE02_12,0.0,lower,,0,True,
+non-negativity,use|neE02_13,0.0,lower,,0,True,
+non-negativity,use|neE02_14,0.0,lower,,0,True,
+non-negativity,use|neE02_15,0.0,lower,,0,True,
+non-negativity,use|neE02_16,0.0,lower,,0,True,
+non-negativity,use|neE02_17,0.0,lower,,0,True,
+non-negativity,use|neE02_18,0.0,lower,,0,True,
+non-negativity,use|neE02_19,0.0,lower,,0,True,
+non-negativity,use|neE02_20,0.0,lower,,0,True,
+non-negativity,use|neE02_21,0.0,lower,,0,True,
+non-negativity,use|neE02_22,0.0,lower,,0,True,
+non-negativity,use|neE02_23,0.0,lower,,0,True,
+non-negativity,use|neE02_24,0.0,lower,,0,True,
+non-negativity,use|neE02_25,0.0,lower,,0,True,
+non-negativity,use|neE02_26,0.0,lower,,0,True,
+non-negativity,use|neE02_27,0.0,lower,,0,True,
+non-negativity,use|neE02_28,0.0,lower,,0,True,
+non-negativity,use|neE02_29,0.0,lower,,0,True,
+non-negativity,use|neE02_30,0.0,lower,,0,True,
+non-negativity,use|neE02_31,0.0,lower,,0,True,
+non-negativity,use|neE02_32,0.0,lower,,0,True,
+non-negativity,use|neE02_33,0.0,lower,,0,True,
+non-negativity,use|neE02_34,0.0,lower,,0,True,
+non-negativity,use|neE02_35,0.0,lower,,0,True,
+non-negativity,use|neE02_36,0.0,lower,,0,True,
+non-negativity,use|neE02_37,0.0,lower,,0,True,
+non-negativity,use|neE02_38,0.0,lower,,0,True,
+non-negativity,use|neE02_39,0.0,lower,,0,True,

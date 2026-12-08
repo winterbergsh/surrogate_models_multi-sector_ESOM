@@ -1,0 +1,35 @@
+{
+  "model_fits": 0,
+  "source": "saved predictions and the existing archive only",
+  "python": "3.11.14",
+  "threads": 1,
+  "inputs": {
+    "informed_log": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\Single_target\\outputs\\joint learning models\\joint_learning_informed_classifier_run_log.csv",
+    "original_direct_log": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\Single_target\\outputs\\test regression methods\\surrogate_run_log.csv",
+    "original_classreg_log": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\Single_target\\outputs\\effect adding classifier\\surrogate_run_log.csv",
+    "main_predictions": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\extended",
+    "fixed_predictions": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1",
+    "feedback2_system_outputs": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback2"
+  },
+  "outputs": [
+    "system_feedback3_balance_overlap.csv",
+    "system_feedback3_capacity_metrics.csv",
+    "system_feedback3_combined_sensitivity.csv",
+    "system_feedback3_diagnostic_extended145_capacity.csv",
+    "system_feedback3_diagnostic_extended145_roster.csv",
+    "system_feedback3_facts.csv",
+    "system_feedback3_informed_roster.csv",
+    "system_feedback3_informed_technology_checks.csv",
+    "system_feedback3_main_modelled_pairs.csv",
+    "system_feedback3_main_tuning_capacity.csv",
+    "system_feedback3_original_logged_pair_provenance.csv",
+    "system_feedback3_prediction_coverage.csv"
+  ],
+  "counts": {
+    "informed_roster": 87,
+    "aligned": 82,
+    "unaligned": 5,
+    "main_modelled_pairs": 98,
+    "main_true_valid_pairs": 83
+  }
+}

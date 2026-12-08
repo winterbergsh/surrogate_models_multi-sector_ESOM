@@ -1,0 +1,354 @@
+figure,panel,group,series,statistic,value,interval_low,interval_high,n,unit,note
+X,nmae,CatBoost,CatBoost | Individual (one model per output),mean over five splits,0.2337057942030229,0.216066020457854,0.2513455679481918,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nmae,CatBoost,CatBoost | Individual (one model per output),split seed 7,0.23197470472487755,,,1,fraction,
+X,nmae,CatBoost,CatBoost | Individual (one model per output),split seed 17,0.22329206702067433,,,1,fraction,
+X,nmae,CatBoost,CatBoost | Individual (one model per output),split seed 27,0.26442146146851586,,,1,fraction,
+X,nmae,CatBoost,CatBoost | Individual (one model per output),split seed 37,0.22736261505373684,,,1,fraction,
+X,nmae,CatBoost,CatBoost | Individual (one model per output),split seed 47,0.22147812274731,,,1,fraction,
+X,nmae,CatBoost,CatBoost | Joint stock + use (one model per technology),mean over five splits,0.23532715800047516,0.21895794072278796,0.25169637527816235,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nmae,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 7,0.23389147209784625,,,1,fraction,
+X,nmae,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 17,0.2259447163031995,,,1,fraction,
+X,nmae,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 27,0.263408595014503,,,1,fraction,
+X,nmae,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 37,0.23139314420061688,,,1,fraction,
+X,nmae,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 47,0.22199786238621028,,,1,fraction,
+X,nmae,CatBoost,"CatBoost | Joint, all 16 outputs",mean over five splits,0.27600902822580026,0.25935736762689154,0.29266068882470897,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nmae,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 7,0.2730085828505171,,,1,fraction,
+X,nmae,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 17,0.2651358357429183,,,1,fraction,
+X,nmae,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 27,0.30520603470928975,,,1,fraction,
+X,nmae,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 37,0.2707982840362763,,,1,fraction,
+X,nmae,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 47,0.2658964037899998,,,1,fraction,
+X,nmae,MLP,MLP | Individual (one model per output),mean over five splits,0.2794417146060031,0.25972025944177796,0.2991631697702282,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nmae,MLP,MLP | Individual (one model per output),split seed 7,0.2748592723395271,,,1,fraction,
+X,nmae,MLP,MLP | Individual (one model per output),split seed 17,0.2861282355498997,,,1,fraction,
+X,nmae,MLP,MLP | Individual (one model per output),split seed 27,0.31022574851062107,,,1,fraction,
+X,nmae,MLP,MLP | Individual (one model per output),split seed 37,0.2621133174094738,,,1,fraction,
+X,nmae,MLP,MLP | Individual (one model per output),split seed 47,0.2638819992204936,,,1,fraction,
+X,nmae,MLP,MLP | Joint stock + use (one model per technology),mean over five splits,0.26646282193692744,0.23865475175139278,0.2942708921224621,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nmae,MLP,MLP | Joint stock + use (one model per technology),split seed 7,0.26522841443089973,,,1,fraction,
+X,nmae,MLP,MLP | Joint stock + use (one model per technology),split seed 17,0.2446235403884198,,,1,fraction,
+X,nmae,MLP,MLP | Joint stock + use (one model per technology),split seed 27,0.31439065061573007,,,1,fraction,
+X,nmae,MLP,MLP | Joint stock + use (one model per technology),split seed 37,0.25194575221658594,,,1,fraction,
+X,nmae,MLP,MLP | Joint stock + use (one model per technology),split seed 47,0.2561257520330016,,,1,fraction,
+X,nmae,MLP,"MLP | Joint, all 16 outputs",mean over five splits,0.3260902471956274,0.30690480036071494,0.34527569403053987,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nmae,MLP,"MLP | Joint, all 16 outputs",split seed 7,0.3291342687709728,,,1,fraction,
+X,nmae,MLP,"MLP | Joint, all 16 outputs",split seed 17,0.3240267624132035,,,1,fraction,
+X,nmae,MLP,"MLP | Joint, all 16 outputs",split seed 27,0.35680787649915807,,,1,fraction,
+X,nmae,MLP,"MLP | Joint, all 16 outputs",split seed 37,0.3077072119720154,,,1,fraction,
+X,nmae,MLP,"MLP | Joint, all 16 outputs",split seed 47,0.3127751163227872,,,1,fraction,
+X,nmae,GP,GP | Individual (one model per output),mean over five splits,0.3586263181436068,0.33368175299279385,0.38357088329441974,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nmae,GP,GP | Individual (one model per output),split seed 7,0.369027577050376,,,1,fraction,
+X,nmae,GP,GP | Individual (one model per output),split seed 17,0.32752314732914173,,,1,fraction,
+X,nmae,GP,GP | Individual (one model per output),split seed 27,0.35507358638033387,,,1,fraction,
+X,nmae,GP,GP | Individual (one model per output),split seed 37,0.34723167016459056,,,1,fraction,
+X,nmae,GP,GP | Individual (one model per output),split seed 47,0.39427560979359194,,,1,fraction,
+X,nmae,GP,GP | Joint stock + use (one model per technology),mean over five splits,0.37767142054671526,0.35540224956315664,0.3999405915302739,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nmae,GP,GP | Joint stock + use (one model per technology),split seed 7,0.39298275767823787,,,1,fraction,
+X,nmae,GP,GP | Joint stock + use (one model per technology),split seed 17,0.36745750443141273,,,1,fraction,
+X,nmae,GP,GP | Joint stock + use (one model per technology),split seed 27,0.34356215767520554,,,1,fraction,
+X,nmae,GP,GP | Joint stock + use (one model per technology),split seed 37,0.3866720040433582,,,1,fraction,
+X,nmae,GP,GP | Joint stock + use (one model per technology),split seed 47,0.3976826789053619,,,1,fraction,
+X,nmae,GP,"GP | Joint, all 16 outputs",mean over five splits,0.3454900832873212,0.26900535151922655,0.4219748150554159,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nmae,GP,"GP | Joint, all 16 outputs",split seed 7,0.366055039319702,,,1,fraction,
+X,nmae,GP,"GP | Joint, all 16 outputs",split seed 17,0.2665304923816253,,,1,fraction,
+X,nmae,GP,"GP | Joint, all 16 outputs",split seed 27,0.4611929471320192,,,1,fraction,
+X,nmae,GP,"GP | Joint, all 16 outputs",split seed 37,0.3461007352124348,,,1,fraction,
+X,nmae,GP,"GP | Joint, all 16 outputs",split seed 47,0.28757120239082457,,,1,fraction,
+X,nmae,reference,XGBoost | individual (fixed configuration of the pilot),mean over five splits,0.2668607467578277,0.24998160906528277,0.2837398844503727,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nmae,reference,XGBoost | individual (fixed configuration of the pilot),split seed 7,0.26834226077982215,,,1,fraction,
+X,nmae,reference,XGBoost | individual (fixed configuration of the pilot),split seed 17,0.25827585656776114,,,1,fraction,
+X,nmae,reference,XGBoost | individual (fixed configuration of the pilot),split seed 27,0.2949072072302442,,,1,fraction,
+X,nmae,reference,XGBoost | individual (fixed configuration of the pilot),split seed 37,0.2617658019721337,,,1,fraction,
+X,nmae,reference,XGBoost | individual (fixed configuration of the pilot),split seed 47,0.2510126072391773,,,1,fraction,
+X,nrmse,CatBoost,CatBoost | Individual (one model per output),mean over five splits,0.821544045991651,0.6288502171050262,1.0142378748782757,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nrmse,CatBoost,CatBoost | Individual (one model per output),split seed 7,0.7899463056918627,,,1,fraction,
+X,nrmse,CatBoost,CatBoost | Individual (one model per output),split seed 17,0.7037067444086628,,,1,fraction,
+X,nrmse,CatBoost,CatBoost | Individual (one model per output),split seed 27,1.1613281643048425,,,1,fraction,
+X,nrmse,CatBoost,CatBoost | Individual (one model per output),split seed 37,0.7204548048798761,,,1,fraction,
+X,nrmse,CatBoost,CatBoost | Individual (one model per output),split seed 47,0.7322842106730104,,,1,fraction,
+X,nrmse,CatBoost,CatBoost | Joint stock + use (one model per technology),mean over five splits,0.8203143028326808,0.6384501715953657,1.002178434069996,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nrmse,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 7,0.7913479455555125,,,1,fraction,
+X,nrmse,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 17,0.7015812080596618,,,1,fraction,
+X,nrmse,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 27,1.140459353265052,,,1,fraction,
+X,nrmse,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 37,0.7342584729295143,,,1,fraction,
+X,nrmse,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 47,0.7339245343536638,,,1,fraction,
+X,nrmse,CatBoost,"CatBoost | Joint, all 16 outputs",mean over five splits,0.8288582765142941,0.6418236046368555,1.0158929483917327,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nrmse,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 7,0.7969518815559745,,,1,fraction,
+X,nrmse,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 17,0.6946567749510414,,,1,fraction,
+X,nrmse,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 27,1.1569592692046433,,,1,fraction,
+X,nrmse,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 37,0.7398408223535771,,,1,fraction,
+X,nrmse,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 47,0.7558826345062343,,,1,fraction,
+X,nrmse,MLP,MLP | Individual (one model per output),mean over five splits,0.8234271388636666,0.6411785005805384,1.0056757771467948,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nrmse,MLP,MLP | Individual (one model per output),split seed 7,0.8035636498562855,,,1,fraction,
+X,nrmse,MLP,MLP | Individual (one model per output),split seed 17,0.6861522098910803,,,1,fraction,
+X,nrmse,MLP,MLP | Individual (one model per output),split seed 27,1.13992606307999,,,1,fraction,
+X,nrmse,MLP,MLP | Individual (one model per output),split seed 37,0.7243839598276514,,,1,fraction,
+X,nrmse,MLP,MLP | Individual (one model per output),split seed 47,0.7631098116633256,,,1,fraction,
+X,nrmse,MLP,MLP | Joint stock + use (one model per technology),mean over five splits,0.8254030673539205,0.637417202181895,1.0133889325259462,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nrmse,MLP,MLP | Joint stock + use (one model per technology),split seed 7,0.8251658571972871,,,1,fraction,
+X,nrmse,MLP,MLP | Joint stock + use (one model per technology),split seed 17,0.6779739038051649,,,1,fraction,
+X,nrmse,MLP,MLP | Joint stock + use (one model per technology),split seed 27,1.146924910963963,,,1,fraction,
+X,nrmse,MLP,MLP | Joint stock + use (one model per technology),split seed 37,0.7147038225813152,,,1,fraction,
+X,nrmse,MLP,MLP | Joint stock + use (one model per technology),split seed 47,0.7622468422218722,,,1,fraction,
+X,nrmse,MLP,"MLP | Joint, all 16 outputs",mean over five splits,0.8507174268433374,0.6554418296463235,1.0459930240403512,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nrmse,MLP,"MLP | Joint, all 16 outputs",split seed 7,0.8343040852053999,,,1,fraction,
+X,nrmse,MLP,"MLP | Joint, all 16 outputs",split seed 17,0.7199012862385088,,,1,fraction,
+X,nrmse,MLP,"MLP | Joint, all 16 outputs",split seed 27,1.1901661348138508,,,1,fraction,
+X,nrmse,MLP,"MLP | Joint, all 16 outputs",split seed 37,0.727696530996321,,,1,fraction,
+X,nrmse,MLP,"MLP | Joint, all 16 outputs",split seed 47,0.7815190969626068,,,1,fraction,
+X,nrmse,GP,GP | Individual (one model per output),mean over five splits,0.9767415025493287,0.7915074051009571,1.1619755999977002,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nrmse,GP,GP | Individual (one model per output),split seed 7,0.9629549315289613,,,1,fraction,
+X,nrmse,GP,GP | Individual (one model per output),split seed 17,0.7899748952508943,,,1,fraction,
+X,nrmse,GP,GP | Individual (one model per output),split seed 27,1.2797548876249079,,,1,fraction,
+X,nrmse,GP,GP | Individual (one model per output),split seed 37,0.8749708720243917,,,1,fraction,
+X,nrmse,GP,GP | Individual (one model per output),split seed 47,0.9760519263174886,,,1,fraction,
+X,nrmse,GP,GP | Joint stock + use (one model per technology),mean over five splits,1.0172509548528894,0.8683880787223304,1.1661138309834485,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nrmse,GP,GP | Joint stock + use (one model per technology),split seed 7,0.9921575682427174,,,1,fraction,
+X,nrmse,GP,GP | Joint stock + use (one model per technology),split seed 17,0.86762314061828,,,1,fraction,
+X,nrmse,GP,GP | Joint stock + use (one model per technology),split seed 27,1.2673658624183084,,,1,fraction,
+X,nrmse,GP,GP | Joint stock + use (one model per technology),split seed 37,0.9689973448349237,,,1,fraction,
+X,nrmse,GP,GP | Joint stock + use (one model per technology),split seed 47,0.9901108581502175,,,1,fraction,
+X,nrmse,GP,"GP | Joint, all 16 outputs",mean over five splits,0.8942033456357856,0.680048186483048,1.1083585047885234,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nrmse,GP,"GP | Joint, all 16 outputs",split seed 7,0.8977224069243581,,,1,fraction,
+X,nrmse,GP,"GP | Joint, all 16 outputs",split seed 17,0.6770757915761597,,,1,fraction,
+X,nrmse,GP,"GP | Joint, all 16 outputs",split seed 27,1.2488869531358289,,,1,fraction,
+X,nrmse,GP,"GP | Joint, all 16 outputs",split seed 37,0.8401189766481014,,,1,fraction,
+X,nrmse,GP,"GP | Joint, all 16 outputs",split seed 47,0.8072125998944805,,,1,fraction,
+X,nrmse,reference,XGBoost | individual (fixed configuration of the pilot),mean over five splits,0.831262491028111,0.6549929284763419,1.00753205357988,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+X,nrmse,reference,XGBoost | individual (fixed configuration of the pilot),split seed 7,0.806021167417814,,,1,fraction,
+X,nrmse,reference,XGBoost | individual (fixed configuration of the pilot),split seed 17,0.7175292892003983,,,1,fraction,
+X,nrmse,reference,XGBoost | individual (fixed configuration of the pilot),split seed 27,1.1412319998657716,,,1,fraction,
+X,nrmse,reference,XGBoost | individual (fixed configuration of the pilot),split seed 37,0.7434486951382852,,,1,fraction,
+X,nrmse,reference,XGBoost | individual (fixed configuration of the pilot),split seed 47,0.7480813035182866,,,1,fraction,
+X,violation_rate,CatBoost,CatBoost | Individual (one model per output),mean over five splits,12.178571428571427,9.564717846507314,14.79242501063554,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+X,violation_rate,CatBoost,CatBoost | Individual (one model per output),split seed 7,16.848214285714285,,,1,%,
+X,violation_rate,CatBoost,CatBoost | Individual (one model per output),split seed 17,11.089285714285712,,,1,%,
+X,violation_rate,CatBoost,CatBoost | Individual (one model per output),split seed 27,10.803571428571427,,,1,%,
+X,violation_rate,CatBoost,CatBoost | Individual (one model per output),split seed 37,11.160714285714283,,,1,%,
+X,violation_rate,CatBoost,CatBoost | Individual (one model per output),split seed 47,10.991071428571427,,,1,%,
+X,violation_rate,CatBoost,CatBoost | Joint stock + use (one model per technology),mean over five splits,10.258928571428571,10.022279316416096,10.495577826441046,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+X,violation_rate,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 7,10.08035714285714,,,1,%,
+X,violation_rate,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 17,10.366071428571427,,,1,%,
+X,violation_rate,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 27,10.017857142857142,,,1,%,
+X,violation_rate,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 37,10.607142857142856,,,1,%,
+X,violation_rate,CatBoost,CatBoost | Joint stock + use (one model per technology),split seed 47,10.223214285714285,,,1,%,
+X,violation_rate,CatBoost,"CatBoost | Joint, all 16 outputs",mean over five splits,10.566071428571428,10.318748388349759,10.813394468793097,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+X,violation_rate,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 7,10.312499999999998,,,1,%,
+X,violation_rate,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 17,10.419642857142856,,,1,%,
+X,violation_rate,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 27,10.580357142857142,,,1,%,
+X,violation_rate,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 37,10.964285714285712,,,1,%,
+X,violation_rate,CatBoost,"CatBoost | Joint, all 16 outputs",split seed 47,10.553571428571427,,,1,%,
+X,violation_rate,MLP,MLP | Individual (one model per output),mean over five splits,13.3875,9.536466271497844,17.238533728502155,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+X,violation_rate,MLP,MLP | Individual (one model per output),split seed 7,11.026785714285714,,,1,%,
+X,violation_rate,MLP,MLP | Individual (one model per output),split seed 17,17.25,,,1,%,
+X,violation_rate,MLP,MLP | Individual (one model per output),split seed 27,10.946428571428571,,,1,%,
+X,violation_rate,MLP,MLP | Individual (one model per output),split seed 37,9.830357142857144,,,1,%,
+X,violation_rate,MLP,MLP | Individual (one model per output),split seed 47,17.88392857142857,,,1,%,
+X,violation_rate,MLP,MLP | Joint stock + use (one model per technology),mean over five splits,48.6625,45.16679951583377,52.15820048416623,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+X,violation_rate,MLP,MLP | Joint stock + use (one model per technology),split seed 7,45.76785714285714,,,1,%,
+X,violation_rate,MLP,MLP | Joint stock + use (one model per technology),split seed 17,52.1875,,,1,%,
+X,violation_rate,MLP,MLP | Joint stock + use (one model per technology),split seed 27,44.660714285714285,,,1,%,
+X,violation_rate,MLP,MLP | Joint stock + use (one model per technology),split seed 37,52.13392857142857,,,1,%,
+X,violation_rate,MLP,MLP | Joint stock + use (one model per technology),split seed 47,48.5625,,,1,%,
+X,violation_rate,MLP,"MLP | Joint, all 16 outputs",mean over five splits,46.125,44.43956806617074,47.81043193382926,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+X,violation_rate,MLP,"MLP | Joint, all 16 outputs",split seed 7,47.62499999999999,,,1,%,
+X,violation_rate,MLP,"MLP | Joint, all 16 outputs",split seed 17,44.473214285714285,,,1,%,
+X,violation_rate,MLP,"MLP | Joint, all 16 outputs",split seed 27,47.64285714285714,,,1,%,
+X,violation_rate,MLP,"MLP | Joint, all 16 outputs",split seed 37,46.69642857142857,,,1,%,
+X,violation_rate,MLP,"MLP | Joint, all 16 outputs",split seed 47,44.18749999999999,,,1,%,
+X,violation_rate,GP,GP | Individual (one model per output),mean over five splits,16.76607142857143,13.297597800125555,20.234545057017304,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+X,violation_rate,GP,GP | Individual (one model per output),split seed 7,19.339285714285715,,,1,%,
+X,violation_rate,GP,GP | Individual (one model per output),split seed 17,19.321428571428573,,,1,%,
+X,violation_rate,GP,GP | Individual (one model per output),split seed 27,12.285714285714286,,,1,%,
+X,violation_rate,GP,GP | Individual (one model per output),split seed 37,13.732142857142856,,,1,%,
+X,violation_rate,GP,GP | Individual (one model per output),split seed 47,19.15178571428571,,,1,%,
+X,violation_rate,GP,GP | Joint stock + use (one model per technology),mean over five splits,10.742857142857142,4.9798000678760355,16.50591421783825,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+X,violation_rate,GP,GP | Joint stock + use (one model per technology),split seed 7,13.25892857142857,,,1,%,
+X,violation_rate,GP,GP | Joint stock + use (one model per technology),split seed 17,13.714285714285712,,,1,%,
+X,violation_rate,GP,GP | Joint stock + use (one model per technology),split seed 27,0.44642857142857123,,,1,%,
+X,violation_rate,GP,GP | Joint stock + use (one model per technology),split seed 37,12.910714285714283,,,1,%,
+X,violation_rate,GP,GP | Joint stock + use (one model per technology),split seed 47,13.383928571428571,,,1,%,
+X,violation_rate,GP,"GP | Joint, all 16 outputs",mean over five splits,13.132142857142856,12.524166800703062,13.74011891358265,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+X,violation_rate,GP,"GP | Joint, all 16 outputs",split seed 7,13.419642857142858,,,1,%,
+X,violation_rate,GP,"GP | Joint, all 16 outputs",split seed 17,12.089285714285712,,,1,%,
+X,violation_rate,GP,"GP | Joint, all 16 outputs",split seed 27,13.482142857142856,,,1,%,
+X,violation_rate,GP,"GP | Joint, all 16 outputs",split seed 37,13.5625,,,1,%,
+X,violation_rate,GP,"GP | Joint, all 16 outputs",split seed 47,13.107142857142856,,,1,%,
+X,violation_rate,reference,XGBoost | individual (fixed configuration of the pilot),mean over five splits,15.158928571428572,14.945911493450762,15.371945649406381,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+X,violation_rate,reference,XGBoost | individual (fixed configuration of the pilot),split seed 7,15.0,,,1,%,
+X,violation_rate,reference,XGBoost | individual (fixed configuration of the pilot),split seed 17,15.446428571428573,,,1,%,
+X,violation_rate,reference,XGBoost | individual (fixed configuration of the pilot),split seed 27,14.964285714285714,,,1,%,
+X,violation_rate,reference,XGBoost | individual (fixed configuration of the pilot),split seed 37,15.062499999999998,,,1,%,
+X,violation_rate,reference,XGBoost | individual (fixed configuration of the pilot),split seed 47,15.321428571428571,,,1,%,
+Y,a,"Stock/use
+145 pairs",Individual,mean,0.25336857166803767,,,145,NMAE,
+Y,a,"Stock/use
+145 pairs","Joint, two outputs per model",mean,0.25530813236519745,,,145,NMAE,
+Y,a,"Validated
+119 pairs",Individual,mean,0.2544923138463006,,,119,NMAE,
+Y,a,"Validated
+119 pairs","Joint, two outputs per model",mean,0.25602613763792004,,,119,NMAE,
+Y,a,"Electricity
+22 pairs",Individual,mean,0.30505239895378067,,,22,NMAE,
+Y,a,"Electricity
+22 pairs","Joint, two outputs per model",mean,0.30856640333592217,,,22,NMAE,
+Y,b,"Stock/use
+145 pairs",Individual,mean,0.16722217144493665,,,145,NMAE,
+Y,b,"Stock/use
+145 pairs","Joint, two outputs per model",mean,0.16974341135316798,,,145,NMAE,
+Y,b,"Validated
+119 pairs",Individual,mean,0.16430119292214637,,,119,NMAE,
+Y,b,"Validated
+119 pairs","Joint, two outputs per model",mean,0.16714133357160857,,,119,NMAE,
+Y,c,CatBoost stock/use 145 pairs,joint minus individual NMAE per pair,mean over pairs,0.0019395606971598141,0.0011111975194805165,0.002780717239774742,145,NMAE,"95% bootstrap interval over pairs (4000 resamples, seed 7); pairs lower 44, higher 101, unchanged 0; largest +0.0176, smallest -0.0162"
+Y,c,CatBoost electricity 22 pairs,joint minus individual NMAE per pair,mean over pairs,0.0035140043821415834,0.0019765242342734903,0.005108324325284263,22,NMAE,"95% bootstrap interval over pairs (4000 resamples, seed 7); pairs lower 2, higher 20, unchanged 0; largest +0.0123, smallest -0.0045"
+Y,c,Classifier- regressor 145 pairs,joint minus individual NMAE per pair,mean over pairs,0.0025212399082312916,0.0011447507008479206,0.004318577647057036,145,NMAE,"95% bootstrap interval over pairs (4000 resamples, seed 7); pairs lower 24, higher 76, unchanged 45; largest +0.0862, smallest -0.0053"
+Y,d,"All pairs
+145",Individual,mean,8.263546798029555,,,145,%,
+Y,d,"All pairs
+145","Joint, two outputs per model",mean,6.350246305418719,,,145,%,
+Y,d,"Validated
+119",Individual,mean,4.672869147659063,,,119,%,
+Y,d,"Validated
+119","Joint, two outputs per model",mean,3.638655462184874,,,119,%,
+Y,e,"All pairs
+145",Individual,mean,3.213300492610837,,,145,%,
+Y,e,"All pairs
+145","Joint, two outputs per model",mean,1.9113300492610836,,,145,%,
+Y,e,"Validated
+119",Individual,mean,2.2010804321728688,,,119,%,
+Y,e,"Validated
+119","Joint, two outputs per model",mean,1.0900360144057621,,,119,%,
+Y,f,Classifier-regressor validated 119,pairs with violation rate lower under joint training,number of pairs,16.0,,,119,pairs,
+Y,f,Classifier-regressor validated 119,pairs with violation rate unchanged under joint training,number of pairs,102.0,,,119,pairs,
+Y,f,Classifier-regressor validated 119,pairs with violation rate higher under joint training,number of pairs,1.0,,,119,pairs,
+Y,f,Classifier-regressor all 145 pairs,pairs with violation rate lower under joint training,number of pairs,28.0,,,145,pairs,
+Y,f,Classifier-regressor all 145 pairs,pairs with violation rate unchanged under joint training,number of pairs,114.0,,,145,pairs,
+Y,f,Classifier-regressor all 145 pairs,pairs with violation rate higher under joint training,number of pairs,3.0,,,145,pairs,
+Y,f,CatBoost validated 119,pairs with violation rate lower under joint training,number of pairs,13.0,,,119,pairs,
+Y,f,CatBoost validated 119,pairs with violation rate unchanged under joint training,number of pairs,102.0,,,119,pairs,
+Y,f,CatBoost validated 119,pairs with violation rate higher under joint training,number of pairs,4.0,,,119,pairs,
+Y,f,CatBoost all 145 pairs,pairs with violation rate lower under joint training,number of pairs,23.0,,,145,pairs,
+Y,f,CatBoost all 145 pairs,pairs with violation rate unchanged under joint training,number of pairs,111.0,,,145,pairs,
+Y,f,CatBoost all 145 pairs,pairs with violation rate higher under joint training,number of pairs,11.0,,,145,pairs,
+Z,nmae,XGBoost arms,"Individual, fixed configuration (existing pilot)",mean over five splits,0.2668607467578277,0.24998160906528277,0.2837398844503727,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+Z,nmae,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 7,0.26834226077982215,,,1,fraction,
+Z,nmae,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 17,0.25827585656776114,,,1,fraction,
+Z,nmae,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 27,0.2949072072302442,,,1,fraction,
+Z,nmae,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 37,0.2617658019721337,,,1,fraction,
+Z,nmae,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 47,0.2510126072391773,,,1,fraction,
+Z,nmae,XGBoost arms,"Individual, main-results settings",mean over five splits,0.2540495434943098,0.23789967422103203,0.2701994127675876,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+Z,nmae,XGBoost arms,"Individual, main-results settings",split seed 7,0.25278491998665226,,,1,fraction,
+Z,nmae,XGBoost arms,"Individual, main-results settings",split seed 17,0.24241306844481705,,,1,fraction,
+Z,nmae,XGBoost arms,"Individual, main-results settings",split seed 27,0.2815898179187734,,,1,fraction,
+Z,nmae,XGBoost arms,"Individual, main-results settings",split seed 37,0.2512381057117923,,,1,fraction,
+Z,nmae,XGBoost arms,"Individual, main-results settings",split seed 47,0.24222180540951405,,,1,fraction,
+Z,nmae,XGBoost arms,"Individual, retuned like the joint models",mean over five splits,0.26138651932510293,0.24560631464211288,0.277166724008093,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+Z,nmae,XGBoost arms,"Individual, retuned like the joint models",split seed 7,0.2594166033519201,,,1,fraction,
+Z,nmae,XGBoost arms,"Individual, retuned like the joint models",split seed 17,0.2504515309081169,,,1,fraction,
+Z,nmae,XGBoost arms,"Individual, retuned like the joint models",split seed 27,0.288160072584627,,,1,fraction,
+Z,nmae,XGBoost arms,"Individual, retuned like the joint models",split seed 37,0.2599116835961524,,,1,fraction,
+Z,nmae,XGBoost arms,"Individual, retuned like the joint models",split seed 47,0.24899270618469838,,,1,fraction,
+Z,nmae,XGBoost arms,"Joint stock + use, tuned once",mean over five splits,0.2645851090979194,0.24901601515101157,0.2801542030448272,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+Z,nmae,XGBoost arms,"Joint stock + use, tuned once",split seed 7,0.2646885323001746,,,1,fraction,
+Z,nmae,XGBoost arms,"Joint stock + use, tuned once",split seed 17,0.25259889741760005,,,1,fraction,
+Z,nmae,XGBoost arms,"Joint stock + use, tuned once",split seed 27,0.2906655511010484,,,1,fraction,
+Z,nmae,XGBoost arms,"Joint stock + use, tuned once",split seed 37,0.26222604185560033,,,1,fraction,
+Z,nmae,XGBoost arms,"Joint stock + use, tuned once",split seed 47,0.25274652281517357,,,1,fraction,
+Z,nmae,XGBoost arms,"Joint, all 16 outputs, tuned once",mean over five splits,0.2739440603025389,0.25712696660953754,0.2907611539955403,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+Z,nmae,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 7,0.27083871454535335,,,1,fraction,
+Z,nmae,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 17,0.2609968022427716,,,1,fraction,
+Z,nmae,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 27,0.30269023851345167,,,1,fraction,
+Z,nmae,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 37,0.27244895943083886,,,1,fraction,
+Z,nmae,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 47,0.262745586780279,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, fixed configuration (existing pilot)",mean over five splits,0.831262491028111,0.6549929284763419,1.00753205357988,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+Z,nrmse,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 7,0.806021167417814,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 17,0.7175292892003983,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 27,1.1412319998657716,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 37,0.7434486951382852,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 47,0.7480813035182866,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, main-results settings",mean over five splits,0.788916703870526,0.5948900337057962,0.9829433740352559,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+Z,nrmse,XGBoost arms,"Individual, main-results settings",split seed 7,0.7496726973748878,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, main-results settings",split seed 17,0.650554445480468,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, main-results settings",split seed 27,1.1299856170138156,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, main-results settings",split seed 37,0.6968614718627594,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, main-results settings",split seed 47,0.7175092876206994,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, retuned like the joint models",mean over five splits,0.8085616814027953,0.6272803416214624,0.9898430211841281,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+Z,nrmse,XGBoost arms,"Individual, retuned like the joint models",split seed 7,0.7751648634879756,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, retuned like the joint models",split seed 17,0.6765011798931008,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, retuned like the joint models",split seed 27,1.1266590895733744,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, retuned like the joint models",split seed 37,0.7267228656633583,,,1,fraction,
+Z,nrmse,XGBoost arms,"Individual, retuned like the joint models",split seed 47,0.7377604083961673,,,1,fraction,
+Z,nrmse,XGBoost arms,"Joint stock + use, tuned once",mean over five splits,0.8129987517199728,0.6353303525279388,0.9906671509120069,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+Z,nrmse,XGBoost arms,"Joint stock + use, tuned once",split seed 7,0.7816273980625497,,,1,fraction,
+Z,nrmse,XGBoost arms,"Joint stock + use, tuned once",split seed 17,0.6900145559422249,,,1,fraction,
+Z,nrmse,XGBoost arms,"Joint stock + use, tuned once",split seed 27,1.1254672309854594,,,1,fraction,
+Z,nrmse,XGBoost arms,"Joint stock + use, tuned once",split seed 37,0.7308954671356976,,,1,fraction,
+Z,nrmse,XGBoost arms,"Joint stock + use, tuned once",split seed 47,0.7369891064739326,,,1,fraction,
+Z,nrmse,XGBoost arms,"Joint, all 16 outputs, tuned once",mean over five splits,0.8031671599993577,0.6147086353876994,0.9916256846110161,5,fraction,interval = mean +- 1 SD over splits (ddof = 1)
+Z,nrmse,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 7,0.7725898210939646,,,1,fraction,
+Z,nrmse,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 17,0.663074594415147,,,1,fraction,
+Z,nrmse,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 27,1.132747603823565,,,1,fraction,
+Z,nrmse,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 37,0.7123979011694793,,,1,fraction,
+Z,nrmse,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 47,0.7350258794946327,,,1,fraction,
+Z,violation_rate,XGBoost arms,"Individual, fixed configuration (existing pilot)",mean over five splits,15.158928571428572,14.945911493450762,15.371945649406381,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+Z,violation_rate,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 7,15.0,,,1,%,
+Z,violation_rate,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 17,15.446428571428573,,,1,%,
+Z,violation_rate,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 27,14.964285714285714,,,1,%,
+Z,violation_rate,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 37,15.062499999999998,,,1,%,
+Z,violation_rate,XGBoost arms,"Individual, fixed configuration (existing pilot)",split seed 47,15.321428571428571,,,1,%,
+Z,violation_rate,XGBoost arms,"Individual, main-results settings",mean over five splits,16.191071428571426,14.28848315056374,18.09365970657911,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+Z,violation_rate,XGBoost arms,"Individual, main-results settings",split seed 7,15.526785714285712,,,1,%,
+Z,violation_rate,XGBoost arms,"Individual, main-results settings",split seed 17,19.544642857142858,,,1,%,
+Z,violation_rate,XGBoost arms,"Individual, main-results settings",split seed 27,15.758928571428571,,,1,%,
+Z,violation_rate,XGBoost arms,"Individual, main-results settings",split seed 37,15.232142857142856,,,1,%,
+Z,violation_rate,XGBoost arms,"Individual, main-results settings",split seed 47,14.89285714285714,,,1,%,
+Z,violation_rate,XGBoost arms,"Individual, retuned like the joint models",mean over five splits,14.332142857142856,14.050475083526706,14.613810630759005,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+Z,violation_rate,XGBoost arms,"Individual, retuned like the joint models",split seed 7,14.044642857142856,,,1,%,
+Z,violation_rate,XGBoost arms,"Individual, retuned like the joint models",split seed 17,14.499999999999998,,,1,%,
+Z,violation_rate,XGBoost arms,"Individual, retuned like the joint models",split seed 27,14.508928571428573,,,1,%,
+Z,violation_rate,XGBoost arms,"Individual, retuned like the joint models",split seed 37,14.00892857142857,,,1,%,
+Z,violation_rate,XGBoost arms,"Individual, retuned like the joint models",split seed 47,14.598214285714285,,,1,%,
+Z,violation_rate,XGBoost arms,"Joint stock + use, tuned once",mean over five splits,14.698214285714286,14.572039954986147,14.824388616442425,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+Z,violation_rate,XGBoost arms,"Joint stock + use, tuned once",split seed 7,14.491071428571429,,,1,%,
+Z,violation_rate,XGBoost arms,"Joint stock + use, tuned once",split seed 17,14.785714285714285,,,1,%,
+Z,violation_rate,XGBoost arms,"Joint stock + use, tuned once",split seed 27,14.696428571428571,,,1,%,
+Z,violation_rate,XGBoost arms,"Joint stock + use, tuned once",split seed 37,14.8125,,,1,%,
+Z,violation_rate,XGBoost arms,"Joint stock + use, tuned once",split seed 47,14.705357142857142,,,1,%,
+Z,violation_rate,XGBoost arms,"Joint, all 16 outputs, tuned once",mean over five splits,13.673214285714286,13.35380096030506,13.992627611123511,5,%,interval = mean +- 1 SD over splits (ddof = 1)
+Z,violation_rate,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 7,13.32142857142857,,,1,%,
+Z,violation_rate,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 17,13.624999999999998,,,1,%,
+Z,violation_rate,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 27,13.910714285714285,,,1,%,
+Z,violation_rate,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 37,14.080357142857142,,,1,%,
+Z,violation_rate,XGBoost arms,"Joint, all 16 outputs, tuned once",split seed 47,13.428571428571429,,,1,%,
+W,a,NMAE,"Individual, main-results settings",mean over pairs,0.1625328102507105,,,12,fraction,
+W,a,NMAE,"Individual, retuned like the joint model",mean over pairs,0.16539738538142015,,,12,fraction,
+W,a,NMAE,"Joint stock + use, tuned once",mean over pairs,0.16596858121483435,,,12,fraction,
+W,b,joint minus individual,"Joint vs individual, main-results settings",mean over pairs,0.0034357709641238,-0.003189814372618,0.0108140328117434,12,fraction,"interval = 95% pair bootstrap (4000 resamples, seed 7), copied from joint_v2_xgb_pairs_summary.csv"
+W,b,joint minus individual,"Joint vs individual, main-results settings",pair 2,-0.00033473698758629267,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, main-results settings",pair 44,0.008798583262025428,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, main-results settings",pair 48,0.0016868210075626916,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, main-results settings",pair 67,0.026317842842648348,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, main-results settings",pair 77,0.029851560948474496,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, main-results settings",pair 78,0.0026442654630817464,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, main-results settings",pair 93,0.000575973007843622,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, main-results settings",pair 94,-0.0006732665961947659,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, main-results settings",pair 106,4.450672086019937e-05,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, main-results settings",pair 114,-0.016289805307082683,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, main-results settings",pair 115,-0.011413320646748382,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, main-results settings",pair 138,2.0827854601999582e-05,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, retuned like the joint model",mean over pairs,0.0005711958334142,-0.0023874490100108,0.0036992412193085,12,fraction,"interval = 95% pair bootstrap (4000 resamples, seed 7), copied from joint_v2_xgb_pairs_summary.csv"
+W,b,joint minus individual,"Joint vs individual, retuned like the joint model",pair 2,-0.0006009423561587068,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, retuned like the joint model",pair 44,0.0061749212842644174,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, retuned like the joint model",pair 48,4.14457621317893e-05,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, retuned like the joint model",pair 67,-0.003221463326517404,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, retuned like the joint model",pair 77,0.012508436274237197,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, retuned like the joint model",pair 78,0.0029347573014623513,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, retuned like the joint model",pair 93,0.0011022065166657324,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, retuned like the joint model",pair 94,-0.0007967056684200502,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, retuned like the joint model",pair 106,1.1733128008999116e-06,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, retuned like the joint model",pair 114,-0.00039440899694193066,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, retuned like the joint model",pair 115,-0.010901721738628078,,,1,fraction,
+W,b,joint minus individual,"Joint vs individual, retuned like the joint model",pair 138,6.651636074199267e-06,,,1,fraction,
+W,c,violation rate,"Individual, main-results settings",mean over pairs,4.922619047619048,,,12,%,pairs with a violation: 1
+W,c,violation rate,"Individual, retuned like the joint model",mean over pairs,4.982142857142857,,,12,%,pairs with a violation: 1
+W,c,violation rate,"Joint stock + use, tuned once",mean over pairs,6.011904761904762,,,12,%,pairs with a violation: 1

@@ -1,0 +1,278 @@
+target
+BioFuel Imports 2050
+DR Flexibility Capacity 2050
+Electricity capacity_Carrier_share 2050 Biomass
+Electricity capacity_Carrier_share 2050 Gas
+Electricity capacity_Carrier_share 2050 Hydro
+Electricity capacity_Carrier_share 2050 Hydrogen
+Electricity capacity_Carrier_share 2050 Nuclear
+Electricity capacity_Carrier_share 2050 Wind onshore
+Electricity capacity_Carrier_sum 2050 Biomass
+Electricity capacity_Carrier_sum 2050 Gas
+Electricity capacity_Carrier_sum 2050 Hydro
+Electricity capacity_Carrier_sum 2050 Hydrogen
+Electricity capacity_Carrier_sum 2050 Nuclear
+Electricity capacity_Carrier_sum 2050 Wind onshore
+Electricity capacity_Dispatch_share 2050 Dispatch
+Electricity capacity_Dispatch_sum 2050 Dispatch
+Electricity capacity_Fossil_share 2050 Fossil
+Electricity capacity_Fossil_sum 2050 Fossil
+Electricity capacity_Renewable_share 2050 Renewable
+Electricity generation_Carrier_share 2050 Biomass
+Electricity generation_Carrier_share 2050 Gas
+Electricity generation_Carrier_share 2050 Hydrogen
+Electricity generation_Carrier_share 2050 Nuclear
+Electricity generation_Carrier_share 2050 Wind onshore
+Electricity generation_Carrier_sum 2050 Biomass
+Electricity generation_Carrier_sum 2050 Gas
+Electricity generation_Carrier_sum 2050 Hydrogen
+Electricity generation_Carrier_sum 2050 Nuclear
+Electricity generation_Dispatch_share 2050 Dispatch
+Electricity generation_Dispatch_sum 2050 Dispatch
+Electricity generation_Fossil_share 2050 Fossil
+Electricity generation_Fossil_sum 2050 Fossil
+Electricity generation_Renewable_share 2050 Renewable
+Hourly Flexibility Capacity 2050
+Hydrogen Production 2050
+Methanol Production 2050
+Shedding Flexibility Capacity 2050
+Storage Flexibility Capacity 2050
+SynFuel Production 2050
+Weekly Flexibility Capacity 2050
+comPrices 2050 BTX aromatics production - Chemical Industry
+comPrices 2050 Butadiene production - Chemical Industry
+comPrices 2050 Coal
+comPrices 2050 Fuel Oil
+comPrices 2050 Kerosene
+comPrices 2050 LPG
+comPrices 2050 Manure
+comPrices 2050 Naphtha
+comPrices 2050 Other Oil Products
+comPrices 2050 Road Fuel
+comPrices 2050 Vegetable Oil
+techStocks 2050 Agr04_01
+techStocks 2050 Agr04_02
+techStocks 2050 Amm01_02
+techStocks 2050 Amm01_05
+techStocks 2050 Amm01_08
+techStocks 2050 EPR01_04
+techStocks 2050 Emi01_02
+techStocks 2050 Emi01_03
+techStocks 2050 FHI01_02
+techStocks 2050 FHI01_04
+techStocks 2050 FHI01_05
+techStocks 2050 FHI01_06
+techStocks 2050 Gas01_04
+techStocks 2050 Gas04_01
+techStocks 2050 Gas05_01
+techStocks 2050 HTI01_02
+techStocks 2050 HTI01_08
+techStocks 2050 HTI01_10
+techStocks 2050 HTI01_15
+techStocks 2050 HTI01_16
+techStocks 2050 HTI01_17
+techStocks 2050 Hyd01_01
+techStocks 2050 Hyd01_04
+techStocks 2050 Hyd01_06
+techStocks 2050 Hyd04_02
+techStocks 2050 IBM01_06
+techStocks 2050 IBM01_07
+techStocks 2050 IBM01_09
+techStocks 2050 IBM01_10
+techStocks 2050 ICH01_01
+techStocks 2050 ICH01_03
+techStocks 2050 ICH01_04
+techStocks 2050 ICH01_05
+techStocks 2050 ICH01_11
+techStocks 2050 ICH01_14
+techStocks 2050 ICH01_38
+techStocks 2050 ICH01_41
+techStocks 2050 ICH01_42
+techStocks 2050 ICL01_01
+techStocks 2050 ICS01_01
+techStocks 2050 ICS01_02
+techStocks 2050 IFG01_02
+techStocks 2050 IGS01_01
+techStocks 2050 IGS01_03
+techStocks 2050 LTN01_02
+techStocks 2050 LTN01_04
+techStocks 2050 LTN01_06
+techStocks 2050 LTN01_07
+techStocks 2050 LTR01_02
+techStocks 2050 LTR01_03
+techStocks 2050 LTR02_04
+techStocks 2050 LTS01_03
+techStocks 2050 PEU01_03
+techStocks 2050 PNL01_03
+techStocks 2050 PNL01_06
+techStocks 2050 PNL01_08
+techStocks 2050 PNL01_10
+techStocks 2050 PNL01_11
+techStocks 2050 PNL01_12
+techStocks 2050 PNL01_13
+techStocks 2050 PNL01_14
+techStocks 2050 PNL03_02
+techStocks 2050 PNL03_03
+techStocks 2050 PNL03_04
+techStocks 2050 PNL04_01
+techStocks 2050 RFB02_02
+techStocks 2050 RFB03_01
+techStocks 2050 RFB03_03
+techStocks 2050 RFP03_01
+techStocks 2050 RFS01_01
+techStocks 2050 RFS02_04
+techStocks 2050 RFS03_01
+techStocks 2050 RFS03_02
+techStocks 2050 RFS03_04
+techStocks 2050 RFS03_05
+techStocks 2050 RFS04_01
+techStocks 2050 Res01_01
+techStocks 2050 Res02_05
+techStocks 2050 Res03_05
+techStocks 2050 Res04_04
+techStocks 2050 Res04_05
+techStocks 2050 Ser01_01
+techStocks 2050 Ser02_02
+techStocks 2050 Ser02_03
+techStocks 2050 Ser02_05
+techStocks 2050 TAI01_01
+techStocks 2050 TAI01_05
+techStocks 2050 TNB01_01
+techStocks 2050 TNB01_02
+techStocks 2050 TNB01_03
+techStocks 2050 TNB01_04
+techStocks 2050 TNB01_06
+techStocks 2050 TNI01_01
+techStocks 2050 TNI01_03
+techStocks 2050 TNI01_06
+techStocks 2050 TNI01_07
+techStocks 2050 TOT01_01
+techStocks 2050 TOT01_02
+techStocks 2050 TRB01_01
+techStocks 2050 TRB01_06
+techStocks 2050 TRH01_02
+techStocks 2050 TRH01_06
+techStocks 2050 TRH01_08
+techStocks 2050 neE02_10
+techStocks 2050 neE02_12
+techStocks 2050 neE02_17
+techStocks 2050 neE02_20
+techUseNet 2050 Agr04_02
+techUseNet 2050 Amm01_02
+techUseNet 2050 Amm01_05
+techUseNet 2050 Amm01_07
+techUseNet 2050 Amm01_08
+techUseNet 2050 Bio01_03
+techUseNet 2050 EPB01_05
+techUseNet 2050 EPB01_07
+techUseNet 2050 EPB01_10
+techUseNet 2050 EPB01_11
+techUseNet 2050 EPF01_01
+techUseNet 2050 EPF01_02
+techUseNet 2050 EPO01_01
+techUseNet 2050 EPR01_01
+techUseNet 2050 EPR01_04
+techUseNet 2050 Emi01_02
+techUseNet 2050 Emi01_03
+techUseNet 2050 FHI01_02
+techUseNet 2050 FHI01_04
+techUseNet 2050 FHI01_05
+techUseNet 2050 FHI01_06
+techUseNet 2050 Gas01_04
+techUseNet 2050 Gas03_01
+techUseNet 2050 Gas04_01
+techUseNet 2050 Gas05_01
+techUseNet 2050 Gas06_01
+techUseNet 2050 HTI01_02
+techUseNet 2050 HTI01_08
+techUseNet 2050 HTI01_10
+techUseNet 2050 HTI01_16
+techUseNet 2050 HTI01_17
+techUseNet 2050 Hyd01_01
+techUseNet 2050 Hyd01_04
+techUseNet 2050 Hyd04_02
+techUseNet 2050 IBM01_06
+techUseNet 2050 IBM01_07
+techUseNet 2050 IBM01_09
+techUseNet 2050 ICH01_01
+techUseNet 2050 ICH01_03
+techUseNet 2050 ICH01_04
+techUseNet 2050 ICH01_05
+techUseNet 2050 ICH01_12
+techUseNet 2050 ICH01_14
+techUseNet 2050 ICH01_17
+techUseNet 2050 ICH01_38
+techUseNet 2050 ICH01_39
+techUseNet 2050 ICH01_41
+techUseNet 2050 ICH01_42
+techUseNet 2050 ICS01_01
+techUseNet 2050 ICS01_02
+techUseNet 2050 IGS01_01
+techUseNet 2050 IGS01_03
+techUseNet 2050 IMM01_01
+techUseNet 2050 IMM01_03
+techUseNet 2050 IOC01_01
+techUseNet 2050 IOC01_02
+techUseNet 2050 IOC01_03
+techUseNet 2050 ION01_01
+techUseNet 2050 ION01_02
+techUseNet 2050 ION01_03
+techUseNet 2050 LTN01_04
+techUseNet 2050 LTN01_05
+techUseNet 2050 LTN01_07
+techUseNet 2050 LTR01_01
+techUseNet 2050 LTR01_03
+techUseNet 2050 LTR02_01
+techUseNet 2050 LTR02_04
+techUseNet 2050 LTS01_03
+techUseNet 2050 PNL01_03
+techUseNet 2050 PNL01_06
+techUseNet 2050 PNL01_10
+techUseNet 2050 PNL01_11
+techUseNet 2050 PNL01_12
+techUseNet 2050 PNL_UD
+techUseNet 2050 RFB02_02
+techUseNet 2050 RFB03_01
+techUseNet 2050 RFB03_03
+techUseNet 2050 RFB03_04
+techUseNet 2050 RFP03_01
+techUseNet 2050 RFP04_01
+techUseNet 2050 RFP06_01
+techUseNet 2050 RFS01_01
+techUseNet 2050 RFS02_04
+techUseNet 2050 RFS03_01
+techUseNet 2050 RFS03_02
+techUseNet 2050 RFS03_04
+techUseNet 2050 RFS03_05
+techUseNet 2050 RFS04_01
+techUseNet 2050 Res01_01
+techUseNet 2050 Res02_05
+techUseNet 2050 Res03_05
+techUseNet 2050 Res04_04
+techUseNet 2050 Res04_05
+techUseNet 2050 Ser01_01
+techUseNet 2050 Ser02_02
+techUseNet 2050 Ser02_03
+techUseNet 2050 Ser02_05
+techUseNet 2050 TAI01_01
+techUseNet 2050 TAI01_05
+techUseNet 2050 TNB01_01
+techUseNet 2050 TNB01_02
+techUseNet 2050 TNB01_03
+techUseNet 2050 TNB01_04
+techUseNet 2050 TNB01_06
+techUseNet 2050 TNI01_01
+techUseNet 2050 TNI01_03
+techUseNet 2050 TNI01_06
+techUseNet 2050 TNI01_07
+techUseNet 2050 TOT01_01
+techUseNet 2050 TOT01_02
+techUseNet 2050 TRB01_01
+techUseNet 2050 TRB01_07
+techUseNet 2050 TRH01_02
+techUseNet 2050 TRH01_06
+techUseNet 2050 TRH01_08
+techUseNet 2050 neE02_10
+techUseNet 2050 neE02_12
+techUseNet 2050 neE02_17
+techUseNet 2050 neE02_20

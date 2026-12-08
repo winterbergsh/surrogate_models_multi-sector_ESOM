@@ -1,0 +1,206 @@
+{
+  "protocol": {
+    "targets": 123,
+    "target_type": "continuous",
+    "sizes": [
+      500,
+      1000,
+      2000,
+      3000,
+      4000,
+      5000,
+      6000,
+      7000,
+      7931
+    ],
+    "expected_target_size_rows": 1107,
+    "train_scenarios": 7931,
+    "test_scenarios": 1400,
+    "split_seed": 7,
+    "test_fraction": 0.15,
+    "nested_subset_seed": 707,
+    "nested_subset": "train[default_rng(707).permutation(7931)[:size]]",
+    "feature_preprocessing": "fb.scale_x: standardise numeric features using the complete 7,931-row development split; never fit on test rows",
+    "missing_output_policy": "zero-filled after pivot, as in fb_common.build_cohort",
+    "metric_scale": "population SD of each target over all 7,931 development scenarios",
+    "random_search_draws": 10,
+    "cv_folds": 6,
+    "random_state": 7,
+    "recurring_value_threshold": "max(5, round(20 * size / 7931)); halve once if fewer than 10 REST rows remain",
+    "training_timer": "sum of category preparation + RandomizedSearchCV fit/refit for classifier and regressor, excluding feature/data preparation and test prediction; for one-class continuous fits add the main pipeline's one-class classifier search/refit",
+    "main_timer_alignment": "same start-before-classifier / end-after-regressor-refit boundary as Single_target/XGB+classifier.py; the curve's binary RobustXGBC classifier remains the existing learning-curve implementation when two classes occur",
+    "no_prior_timing_rows_reused": true,
+    "no_esom_simulations": true
+  },
+  "reproducibility": {
+    "python": "C:\\Users\\fattahia\\AppData\\Local\\miniconda3\\envs\\p311\\python.exe",
+    "python_version": "3.11.14",
+    "platform": "Windows-10-10.0.26100-SP0",
+    "numpy": "2.4.1",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.5.2",
+    "xgboost": "3.1.3",
+    "pyarrow": "22.0.0",
+    "psutil": "7.2.1",
+    "processor_layout": {
+      "logical_processors": 96,
+      "physical_cores": 48,
+      "process_affinity_api_cpus": 64,
+      "processor_groups": [
+        {
+          "group": 0,
+          "logical_processors": 64
+        },
+        {
+          "group": 1,
+          "logical_processors": 32
+        }
+      ],
+      "current_process_groups": [
+        0,
+        1
+      ]
+    },
+    "hardware": {
+      "processor_name": "AMD64 Family 26 Model 2 Stepping 1, AuthenticAMD",
+      "physical_memory_gb": 383.7,
+      "gpu": "CPU-only experiment"
+    },
+    "thread_limits": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "EXT_THREADS": "1",
+      "xgboost_n_jobs": 1,
+      "RandomizedSearchCV_n_jobs": 1
+    },
+    "worker_pools": {
+      "total_workers": 96,
+      "pool_plan": [
+        {
+          "workers": 48,
+          "processor_group": 0
+        },
+        {
+          "workers": 16,
+          "processor_group": 0
+        },
+        {
+          "workers": 32,
+          "processor_group": 1
+        }
+      ],
+      "threads_per_fit": 1,
+      "pool_isolation": "separate ProcessPoolExecutor instances to respect the Windows 61-worker per-pool limit",
+      "windows_group_affinity": "each worker's compute thread is assigned to its pool's processor group"
+    },
+    "cohort_order_sha256": "b62a1e1b16d086de861a8d31bdc419c14c962eca24da76eef8d0b3e8121e7c56",
+    "fixed_test_ids_sha256": "f27dc6c95bfb3e93ca477e0b92a1ebf31fc14b5f19152a87730dba00d19dc95f",
+    "training_permutation_sha256": "cc1b58019ce9713a9eeeb77776faa3287cf5105b1b473784f676e55f04c849e3",
+    "target_roster_sha256": "b4c351b04b192d2dae4fe45cc27cd861ddbe08f537ff0828c8fd66022b151965",
+    "source_files": {
+      "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\data\\SSEREP 10K\\lookup_table_parameters.parquet": {
+        "bytes": 1655794,
+        "sha256": "f15f4f7dc10dd0889cb74475549cd4de2f029513cd4bc0f214b97358bf2913b6"
+      },
+      "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\data\\SSEREP 10K\\Model_Results.parquet": {
+        "bytes": 35424496,
+        "sha256": "eb494b2a9dbb9278b75c3340c52455b535bbf5660cab9da29a029c6718c0f440"
+      },
+      "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\target_support_10k.csv": {
+        "bytes": 80738,
+        "sha256": "4536f89ead950a4eb970142d7bb5d8a8078f825e40dc5ebaf78a9f6b9ae6fcdc"
+      },
+      "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\fb4_lc_continuous_R1.py": {
+        "bytes": 37045,
+        "sha256": "afe864c1023b98a1b27dc3b2f7e8c3ae6514acfe9cb903d6c93a76e398846003"
+      },
+      "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\fb_common.py": {
+        "bytes": 8226,
+        "sha256": "d204e9d38357abcca638488eadc6bdcaae55091b673b4da3a2449453e3143d8c"
+      },
+      "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\fb2_lc_run.py": {
+        "bytes": 16259,
+        "sha256": "514db1af872ce54f3b388f3174053e1e95e18812a99b1edcd3b9d5597b42c0db"
+      },
+      "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\Single_target\\XGB+classifier.py": {
+        "bytes": 49082,
+        "sha256": "70433f9e08413c7cec7d5d586854988eb403f50dcc198c33d15943e4bb5fdd5e"
+      },
+      "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\Single_target\\settings_single.py": {
+        "bytes": 14219,
+        "sha256": "0bb377da680244c1600a0ce00ae4ab1c52e2b3e58cb6c23eb82bb361068f2945"
+      },
+      "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\_cache\\cohort_R1.npz": {
+        "bytes": 13911953,
+        "sha256": "caacbe301c9b7233c9b938ed1db5a849f7ad9c676479359600934d5453b1c93f"
+      }
+    },
+    "reproduction_command": "\"C:\\Users\\fattahia\\AppData\\Local\\miniconda3\\envs\\p311\\python.exe\" \"C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\fb4_lc_continuous_R1.py\" --workers-total 96",
+    "worktree_commit": "bdc08fdf26ee404b3ccbe085ddc1becbff0b5443",
+    "post_run_metadata_correction": {
+      "file": "paper revision 1\\analysis\\fb4_lc_continuous_R1.py",
+      "run_source_sha256": "afe864c1023b98a1b27dc3b2f7e8c3ae6514acfe9cb903d6c93a76e398846003",
+      "current_source_sha256": "a97ad8fe277933732e9134176f2fc48ec712c1aeddccd20900a15434cae0dae2",
+      "description": "The run used fb.SEED + 700 = 707, matching the original curve driver and the recorded permutation hash. After completion, only the descriptive nested_subset string was corrected from default_rng(14) to default_rng(707); executable fit logic and results are unchanged."
+    }
+  },
+  "run": {
+    "start_utc": "2026-11-15T19:31:26.976+00:00",
+    "requested_worker_count": 96,
+    "already_completed_rows": 0,
+    "fits_remaining": 1107,
+    "resume_used": false,
+    "status": "complete",
+    "actual_worker_pool_plan": [
+      {
+        "workers": 48,
+        "processor_group": 0
+      },
+      {
+        "workers": 16,
+        "processor_group": 0
+      },
+      {
+        "workers": 32,
+        "processor_group": 1
+      }
+    ],
+    "pre_run_load": {
+      "baseline_seconds": 10,
+      "system_cpu_percent": 0.3,
+      "available_ram_gb": 352.42
+    },
+    "end_utc": "2026-11-15T22:38:04.304+00:00",
+    "wall_seconds": 11197.324636220932,
+    "completed_fits": 1107,
+    "failed_fits": 0,
+    "peak_fit_overlap": 96,
+    "distinct_worker_pids": 96,
+    "fit_start_to_last_end_seconds": 11190.946936368942,
+    "system_load_samples": 360,
+    "system_cpu_percent_median": 100.0,
+    "system_cpu_percent_p90": 100.0,
+    "other_cpu_logical_equivalent_median": 1.71,
+    "available_ram_gb_min": 330.1,
+    "independent_aggregation_check": "passed",
+    "outputs": {
+      "raw_jsonl": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123\\per_target_size_raw.jsonl",
+      "per_target_csv": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123\\learning_curve_continuous_123_per_target.csv",
+      "summary_csv": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123\\learning_curve_continuous_123_summary.csv",
+      "figure": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123\\figures\\learning_curve_continuous_123.png",
+      "resource_log": "C:\\Users\\fattahia\\Documents\\GitHub\\surrogate_test_sabine\\paper revision 1\\analysis\\reviewer_runs_R1\\feedback4\\learning_curve_continuous_123\\system_load.csv"
+    }
+  },
+  "delivery": {
+    "standalone_figure": "R1\\Supplementary figures\\Figure_S33_learning_curve_continuous_123_R1.png",
+    "standalone_figure_sha256": "b655c406768952354e1296d97e7f08f8b0d0f3e1ac4cc5bd2960d2c867b53f35",
+    "same_as_packaged_figure": false,
+    "montage_components": [
+      "R1\\Supplementary figures\\Figure_S4_training_time_continuous_123_R1.png",
+      "R1\\Supplementary figures\\Figure_S34_NRMSE_continuous_123_R1.png",
+      "R1\\Supplementary figures\\Figure_S35_NMAE_continuous_123_R1.png"
+    ]
+  }
+}
